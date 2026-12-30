@@ -1,0 +1,5966 @@
+{
+ "run_date": "2026-12-29",
+ "regime": {
+  "label": "Risk-off",
+  "spy_close": 736.27,
+  "spy_sma50": 737.41,
+  "spy_sma200": 737.77
+ },
+ "universe_size": 5845,
+ "analyzed": 237,
+ "liquid": 208,
+ "counts": {
+  "Confirmed Buy": 0,
+  "Early Entry": 0,
+  "Watch": 49,
+  "None": 159
+ },
+ "top": [
+  {
+   "close": 9.9399995803833,
+   "rsi": 68.04374013467849,
+   "macd": 0.3129360887425694,
+   "macd_sig": 0.2567187790081113,
+   "macd_hist": 0.0562173097344581,
+   "pctb": 1.031160823570188,
+   "bw": 0.14878227740259292,
+   "sma20": 9.211999940872193,
+   "sma50": 8.741399974822999,
+   "sma200": 7.948699994087219,
+   "ema9": 9.490993933458327,
+   "ema21": 9.175592577394786,
+   "st": 8.66260719423821,
+   "chand_long": 8.796809892962175,
+   "atr": 0.3684969345097842,
+   "rvol": 1.4129894515933064,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 5.63,
+   "atr_pct": 3.7072127773226167,
+   "avg_dollar_vol": 3426595.672287941,
+   "ret63": 0.17772512731948242,
+   "rs63": 0.21427314122898056,
+   "high52": 11.920000076293945,
+   "dist_52w_pct": -16.6,
+   "ad_pct": 0.05899318952756732,
+   "ad_divergence": false,
+   "hist_up": true,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 1.4129894515933064,
+   "breakout_today": true,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 7.21,
+    "swing_high": 9.94,
+    "depth": 0.0,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 8.9,
+     "50.0%": 8.57,
+     "61.8%": 8.25
+    },
+    "extensions": {
+     "127.2%": 10.68,
+     "161.8%": 11.63,
+     "200.0%": 12.67
+    }
+   },
+   "patterns": [],
+   "ext20": 1.9755921185058816,
+   "bar_date": "2026-12-29",
+   "symbol": "ALLT",
+   "name": "Allot Ltd.",
+   "signal": "Watch",
+   "score": 60.0,
+   "parts": {
+    "trend": 25,
+    "momentum": 20,
+    "volume": 12,
+    "patterns": 3,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 9.96,
+    "stop": 9.22,
+    "stop_pct": 7.4,
+    "t1": 10.68,
+    "t2": 10.87,
+    "t3": 11.63,
+    "rr_t1": 0.98,
+    "rr_t2": 1.24,
+    "rr_t3": 2.27,
+    "target_basis": [
+     "Fibonacci 127.2%",
+     "swing highs x2",
+     "Fibonacci 161.8%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 68"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD histogram rising"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +21 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 3,
+     "text": "up day on 1.4x volume"
+    },
+    {
+     "cat": "Volume",
+     "pts": 3,
+     "text": "20-day accumulation/distribution +0.06"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day breakout on volume"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 60, needs 68",
+    "reward/risk of 1 to T1 and 2 to T2 (now 1.0 and 1.3)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-02-25",
+     "days_to": 57,
+     "last_date": "2026-11-12",
+     "last_surprise_pct": 0.0
+    },
+    "news": {
+     "items": [
+      {
+       "title": "Allot's Q3 Call: 3 Things Investors Should Know",
+       "link": "https://www.fool.com/earnings/takeaways/2026/12/23/allot-3-key-takeaways-for-long-term-investors/",
+       "publisher": "Motley Fool",
+       "age_days": 7,
+       "sentiment": 0
+      },
+      {
+       "title": "Six Flags and 4 More Stocks See Action From Activist Investors",
+       "link": "https://www.barrons.com/articles/six-flags-and-4-more-stocks-see-action-from-activist-investors-d293c77f?siteid=yhoof2&yptr=yahoo",
+       "publisher": "Barrons.com",
+       "age_days": 40,
+       "sentiment": 0
+      },
+      {
+       "title": "Allot Ltd (ALLT) (Q3 2026) Earnings Call Highlights: Fifth Straight Quarter of Double-Digit ...",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/allot-ltd-allt-q3-2026-010104379.html",
+       "publisher": "GuruFocus.com",
+       "age_days": 40,
+       "sentiment": 0
+      },
+      {
+       "title": "Allot Ltd. Q3 2026 Earnings Call Summary",
+       "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-allot-ltd-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+       "publisher": "Moby",
+       "age_days": 47,
+       "sentiment": 0
+      },
+      {
+       "title": "Allot Ltd. (ALLT) Q3 2026 Earnings Call Transcript",
+       "link": "https://www.fool.com/earnings/call-transcripts/2026/11/12/allot-ltd-allt-q3-2026-earnings-call-transcript/",
+       "publisher": "Motley Fool",
+       "age_days": 48,
+       "sentiment": 0
+      },
+      {
+       "title": "What Allot (ALLT) Said on Its Q3 Earnings Call",
+       "link": "https://www.marketbeat.com/instant-alerts/transcript-what-allot-allt-said-on-its-q3-earnings-call-2026-11-12/?utm_source=yahoofinance&utm_medium=yahoofinance",
+       "publisher": "MarketBeat",
+       "age_days": 48,
+       "sentiment": 0
+      },
+      {
+       "title": "Allot Communications (ALLT) Q3 Earnings and Revenues Surpass Estimates",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/allot-communications-allt-q3-earnings-114501325.html",
+       "publisher": "Zacks",
+       "age_days": 48,
+       "sentiment": 0
+      },
+      {
+       "title": "Bentley Systems, Incorporated (BSY) Q3 Earnings and Revenues Surpass Estimates",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/bentley-systems-incorporated-bsy-q3-133510926.html",
+       "publisher": "Zacks",
+       "age_days": 55,
+       "sentiment": 0
+      },
+      {
+       "title": "DoubleVerify Holdings (DV) Lags Q3 Earnings Estimates",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/doubleverify-holdings-dv-lags-q3-201501168.html",
+       "publisher": "Zacks",
+       "age_days": 61,
+       "sentiment": 0
+      },
+      {
+       "title": "Allot (ALLT) Q2 2026 Earnings Call Transcript",
+       "link": "https://www.fool.com/earnings/call-transcripts/2026/08/19/allot-allt-q2-2026-earnings-call-transcript/",
+       "publisher": "Motley Fool",
+       "age_days": 133,
+       "sentiment": 0
+      },
+      {
+       "title": "Allot Ltd (ALLT) (Q2 2026) Earnings Call Highlights: Revenue Surges 15% as ...",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/allot-ltd-allt-q2-2026-010644954.html",
+       "publisher": "GuruFocus.com",
+       "age_days": 138,
+       "sentiment": 1
+      },
+      {
+       "title": "Allot Ltd. Q2 2026 Earnings Call Summary",
+       "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-allot-ltd-q2-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+       "publisher": "Moby",
+       "age_days": 139,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Thin trading: $3.4M a day",
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 1,
+   "tier": 1
+  },
+  {
+   "close": 273.989990234375,
+   "rsi": 63.40941198422137,
+   "macd": 4.5276697967769906,
+   "macd_sig": 2.4471723300706167,
+   "macd_hist": 2.080497466706374,
+   "pctb": 0.8669580957703278,
+   "bw": 0.13073230574394298,
+   "sma20": 261.4474967956543,
+   "sma50": 258.5635986328125,
+   "sma200": 251.54249954223633,
+   "ema9": 268.98046924985795,
+   "ema21": 263.6387005804072,
+   "st": 255.90982528470911,
+   "chand_long": 253.9063258296659,
+   "atr": 6.570480226503446,
+   "rvol": 0.4705489767355673,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": -0.02,
+   "atr_pct": 2.3980730905107017,
+   "avg_dollar_vol": 10025152322.75055,
+   "ret63": 0.11075522871945753,
+   "rs63": 0.14730324262895567,
+   "high52": 287.20001220703125,
+   "dist_52w_pct": -4.6,
+   "ad_pct": 0.1638011291187933,
+   "ad_divergence": false,
+   "hist_up": false,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 0.9156034536044017,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 226.16,
+    "swing_high": 287.2,
+    "depth": 0.216,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 263.88,
+     "50.0%": 256.68,
+     "61.8%": 249.48
+    },
+    "extensions": {
+     "127.2%": 303.8,
+     "161.8%": 324.92,
+     "200.0%": 348.24
+    }
+   },
+   "patterns": [],
+   "ext20": 1.9089157879401082,
+   "bar_date": "2026-12-29",
+   "symbol": "AMZN",
+   "name": "Amazon.com, Inc.",
+   "signal": "Watch",
+   "score": 55.5,
+   "parts": {
+    "trend": 25,
+    "momentum": 18,
+    "volume": 6,
+    "patterns": 5,
+    "catalyst": 1.5
+   },
+   "plan": {
+    "entry": 275.93,
+    "stop": 262.79,
+    "stop_pct": 4.76,
+    "t1": 287.2,
+    "t2": 303.8,
+    "t3": 324.92,
+    "rr_t1": 0.86,
+    "rr_t2": 2.12,
+    "rr_t3": 3.73,
+    "target_basis": [
+     "52-week high",
+     "Fibonacci 127.2%",
+     "Fibonacci 161.8%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 63"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +15 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day accumulation/distribution +0.16"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 2,
+     "text": "within 5% of the 52-week high"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 56, needs 68",
+    "volume confirmation"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-02-04",
+     "days_to": 36,
+     "last_date": "2026-10-29",
+     "last_surprise_pct": -3.6
+    },
+    "news": {
+     "items": [
+      {
+       "title": "The AI trade has swallowed the stock market. Investors are barely noticing — yet.",
+       "link": "https://finance.yahoo.com/markets/article/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html",
+       "publisher": "Yahoo Finance",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "Apple and Amazon Went From Worst to First in the \"Magnificent Seven\"",
+       "link": "https://www.fool.com/investing/2026/12/30/apple-and-amazon-went-from-worst-to-first-in-the-magnificent-seven/",
+       "publisher": "Motley Fool",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Morgan Stanley Says Oracle Would Crack First if AI Spending Stops. Our Model Still Sees 44% Upside",
+       "link": "https://247wallst.com/investing/2026/12/30/morgan-stanley-says-oracle-would-crack-first-if-ai-spending-stops-our-model-still-sees-44-upside/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Tesla Is Down 11% in 2026 While Amazon Is Up 21%: Which Is the Better Buy?",
+       "link": "https://www.tikr.com/blog/tesla-is-down-11-in-2026-while-amazon-is-up-21-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-rgm77h46",
+       "publisher": "TIKR",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Jeff Bezos Says His AI Startup Does in 12 Hours What Takes a Team of Engineers 6 to 9 Months",
+       "link": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-says-ai-startup-150006752.html",
+       "publisher": "Benzinga",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Trainers Earn $47,160. NFL Stars Earn Millions. Will AI Split Office Pay Too?",
+       "link": "https://www.trefis.com/stock/spy/articles/638881/trainers-earn-47-160-nfl-stars-earn-millions-will-ai-split-office-pay-too/2026-12-30",
+       "publisher": "Trefis",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Nvidia Is Down 41%. Still Hold It For Heirs?",
+       "link": "https://www.trefis.com/stock/nvda/articles/629917/nvidia-is-down-41-still-hold-it-for-heirs/2026-12-30",
+       "publisher": "Trefis",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Nvidia “Has Been Losing Market Share,” per Dan Niles. Evercore Sees Its Share Above 65% in 2028. Who’s Right?",
+       "link": "https://www.tikr.com/blog/nvidia-market-share-dan-niles-vs-evercore?ref=yahoofinance&tlnk=yf-261230-396vq2g4",
+       "publisher": "TIKR",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Apple Handed Shareholders $102.1 Billion in Fiscal 2026",
+       "link": "https://www.fool.com/investing/2026/12/30/apple-handed-shareholders-usd102-1-billion-in-fiscal-2026/",
+       "publisher": "Motley Fool",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Constellation Energy's Best Case Is Power It Already Makes",
+       "link": "https://www.trefis.com/stock/ceg/articles/640174/constellation-energy-s-best-case-is-power-it-already-makes/2026-12-30",
+       "publisher": "Trefis",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "‘That Could Be Very Bad for Anthropic,’ Says Ed Yardeni. The Stock Has Soared 67% in a Month. Here’s the New Threat He Sees",
+       "link": "https://247wallst.com/investing/2026/12/30/that-could-be-very-bad-for-anthropic-says-ed-yardeni-the-stock-has-soared-67-in-a-month-heres-the-new-threat-he-sees/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Opinion: AI Will Create Companies “Bigger Than Apple, Bigger Than NVIDIA.” Today’s Giants Aren’t Guaranteed to Stay on Top",
+       "link": "https://www.tikr.com/blog/opinion-ai-will-create-companies-bigger-than-apple-bigger-than-nvidia-todays-giants-arent-guaranteed-to-stay-on-top?ref=yahoofinance&tlnk=yf-261230-xw64hxpr",
+       "publisher": "TIKR",
+       "age_days": 0,
+       "sentiment": 1
+      }
+     ],
+     "net_3d": 1
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 1.5,
+    "summary": "news tone +1",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 2,
+   "tier": 1
+  },
+  {
+   "close": 63.599998474121094,
+   "rsi": 69.9286943051849,
+   "macd": 1.6049356343358525,
+   "macd_sig": 1.4047999833332947,
+   "macd_hist": 0.2001356510025578,
+   "pctb": 0.7983631350384488,
+   "bw": 0.1580741406638371,
+   "sma20": 60.735499954223634,
+   "sma50": 58.03690010070801,
+   "sma200": 55.22587495803833,
+   "ema9": 62.698568741911664,
+   "ema21": 61.14732661962579,
+   "st": 60.12707792988015,
+   "chand_long": 60.20854131595638,
+   "atr": 1.267245044959459,
+   "rvol": 0.5380794701986755,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": -0.08,
+   "atr_pct": 1.9925237034008774,
+   "avg_dollar_vol": 3545804.7395706177,
+   "ret63": 0.07052682439775326,
+   "rs63": 0.1070748383072514,
+   "high52": 64.11000061035156,
+   "dist_52w_pct": -0.8,
+   "ad_pct": 0.19193066053535315,
+   "ad_divergence": false,
+   "hist_up": false,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 0.962240135765804,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 50.98,
+    "swing_high": 64.11,
+    "depth": 0.039,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 59.09,
+     "50.0%": 57.55,
+     "61.8%": 56.0
+    },
+    "extensions": {
+     "127.2%": 67.68,
+     "161.8%": 72.22,
+     "200.0%": 77.24
+    }
+   },
+   "patterns": [],
+   "ext20": 2.2604140622140676,
+   "bar_date": "2026-12-29",
+   "symbol": "BATRA",
+   "name": "Atlanta Braves Holdings, Inc.",
+   "signal": "Watch",
+   "score": 54.0,
+   "parts": {
+    "trend": 25,
+    "momentum": 18,
+    "volume": 6,
+    "patterns": 5,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 64.17,
+    "stop": 61.64,
+    "stop_pct": 3.95,
+    "t1": 67.68,
+    "t2": 72.22,
+    "t3": 77.24,
+    "rr_t1": 1.38,
+    "rr_t2": 3.17,
+    "rr_t3": 5.16,
+    "target_basis": [
+     "Fibonacci 127.2%",
+     "Fibonacci 161.8%",
+     "Fibonacci 200.0%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 70"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +11 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day accumulation/distribution +0.19"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 2,
+     "text": "within 5% of the 52-week high"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 54, needs 68",
+    "volume confirmation",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.2 and 1.6)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-02-24",
+     "days_to": 56
+    },
+    "news": {
+     "items": [
+      {
+       "title": "Atlanta Braves Holdings (BATRK) Stock Looks Overvalued Against Current Sales",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/atlanta-braves-holdings-batrk-stock-100617145.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 5,
+       "sentiment": 0
+      },
+      {
+       "title": "Is Formula One Group (FWON.K) Undervalued After TKO Takeover Talks Surfaced?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/formula-one-group-fwon-k-180747615.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 10,
+       "sentiment": 0
+      },
+      {
+       "title": "Formula One Group (FWON.K) Stock Looks Stretched As Its 85% Run Continues",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/formula-one-group-fwon-k-090718293.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 10,
+       "sentiment": 0
+      },
+      {
+       "title": "Jimmie Johnson has a NASCAR team and investors are lining up",
+       "link": "https://finance.yahoo.com/video/jimmie-johnson-nascar-team-investors-120000738.html",
+       "publisher": "Yahoo Finance Video",
+       "age_days": 16,
+       "sentiment": 0
+      },
+      {
+       "title": "Why NASCAR's TV deal is worth more than all of F1's: Jimmie Johnson",
+       "link": "https://finance.yahoo.com/video/why-nascars-tv-deal-worth-110000400.html",
+       "publisher": "Yahoo Finance Video",
+       "age_days": 16,
+       "sentiment": 0
+      },
+      {
+       "title": "Pro Sports Team ETFs Could Be Coming. They Might Not Be a Win for Investors.",
+       "link": "https://www.barrons.com/articles/sports-etfs-mlb-nhl-nba-3d1f5fd3?siteid=yhoof2&yptr=yahoo",
+       "publisher": "Barrons.com",
+       "age_days": 16,
+       "sentiment": 1
+      },
+      {
+       "title": "Formula One Group (FWON.K) Draws Fresh Takeover Speculation",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/formula-one-group-fwon-k-210802743.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 17,
+       "sentiment": 0
+      },
+      {
+       "title": "Citi says F1 business may be sold, cuts rating amid ’a significant M&A premium’",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/citi-says-f1-business-may-131145194.html",
+       "publisher": "Investing.com",
+       "age_days": 19,
+       "sentiment": -1
+      },
+      {
+       "title": "TKO denies talks to acquire Formula 1",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/tko-denies-talks-acquire-formula-183031968.html",
+       "publisher": "Investing.com",
+       "age_days": 20,
+       "sentiment": 0
+      },
+      {
+       "title": "Revisiting Former Stock Picks Walmart, Armstrong World Industries, and Atlanta Braves Holdings",
+       "link": "https://www.barrons.com/articles/revisiting-stock-picks-armstrong-atlanta-braves-walmart-a827e699?siteid=yhoof2&yptr=yahoo",
+       "publisher": "Barrons.com",
+       "age_days": 20,
+       "sentiment": 0
+      },
+      {
+       "title": "Formula One Group (FWON.K) Is Tied To $5.4 Billion Average F1 Team Values",
+       "link": "https://finance.yahoo.com/media-advertising/articles/formula-one-group-fwon-k-010638653.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 23,
+       "sentiment": 0
+      },
+      {
+       "title": "Liberty Live Holdings (LLYV.K) Stock Looks Expensive After Its 236% Run",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/liberty-live-holdings-llyv-k-190444222.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 24,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Thin trading: $3.5M a day",
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 3,
+   "tier": 1
+  },
+  {
+   "close": 9.300000190734863,
+   "rsi": 63.92940238420841,
+   "macd": 0.4834421910656044,
+   "macd_sig": 0.39457356097931134,
+   "macd_hist": 0.08886863008629303,
+   "pctb": 0.9028667227032746,
+   "bw": 0.2848926286657529,
+   "sma20": 8.34250009059906,
+   "sma50": 7.607399997711181,
+   "sma200": 6.656699998378754,
+   "ema9": 8.876188484298023,
+   "ema21": 8.39577304100986,
+   "st": 7.6815875980783,
+   "chand_long": 8.004673080799662,
+   "atr": 0.5303393672676925,
+   "rvol": 0.508052900353542,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 1.31,
+   "atr_pct": 5.702573724633293,
+   "avg_dollar_vol": 3308326.7851877213,
+   "ret63": 0.6489362430658872,
+   "rs63": 0.6854842569753853,
+   "high52": 9.789999961853027,
+   "dist_52w_pct": -5.0,
+   "ad_pct": 0.3662981688870965,
+   "ad_divergence": false,
+   "hist_up": false,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 0.508052900353542,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 5.02,
+    "swing_high": 9.79,
+    "depth": 0.103,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 7.97,
+     "50.0%": 7.4,
+     "61.8%": 6.84
+    },
+    "extensions": {
+     "127.2%": 11.09,
+     "161.8%": 12.74,
+     "200.0%": 14.56
+    }
+   },
+   "patterns": [],
+   "ext20": 1.805447906062192,
+   "bar_date": "2026-12-29",
+   "symbol": "BOOM",
+   "name": "DMC Global Inc.",
+   "signal": "Watch",
+   "score": 54.0,
+   "parts": {
+    "trend": 25,
+    "momentum": 18,
+    "volume": 6,
+    "patterns": 5,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 9.6,
+    "stop": 8.54,
+    "stop_pct": 11.05,
+    "t1": 9.79,
+    "t2": 11.09,
+    "t3": 12.74,
+    "rr_t1": 0.18,
+    "rr_t2": 1.41,
+    "rr_t3": 2.96,
+    "target_basis": [
+     "52-week high",
+     "Fibonacci 127.2%",
+     "Fibonacci 161.8%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 64"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +69 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day accumulation/distribution +0.37"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 2,
+     "text": "within 5% of the 52-week high"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 54, needs 68",
+    "volume confirmation",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.4 and 1.7)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-02-23",
+     "days_to": 55,
+     "last_date": "2026-10-27",
+     "last_surprise_pct": 336.4
+    },
+    "news": {
+     "items": [
+      {
+       "title": "Are Industrial Products Stocks Lagging  DMC Global (BOOM) This Year?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/industrial-products-stocks-lagging-dmc-134002827.html",
+       "publisher": "Zacks",
+       "age_days": 8,
+       "sentiment": 0
+      },
+      {
+       "title": "Fast-paced Momentum Stock DMC Global (BOOM) Is Still Trading at a Bargain",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/fast-paced-momentum-stock-dmc-125501638.html",
+       "publisher": "Zacks",
+       "age_days": 13,
+       "sentiment": 0
+      },
+      {
+       "title": "Are Industrial Products Stocks Lagging  DMC Global (BOOM) This Year?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/industrial-products-stocks-lagging-dmc-134004935.html",
+       "publisher": "Zacks",
+       "age_days": 27,
+       "sentiment": 0
+      },
+      {
+       "title": "Zacks Industry Outlook Highlights DMC Global, ClearSign, W.W. Grainger, Fastenal and MSC Industrial",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-dmc-133300553.html",
+       "publisher": "Zacks",
+       "age_days": 27,
+       "sentiment": 0
+      },
+      {
+       "title": "5 Industrial Services Stocks to Watch Despite Industry Headwinds",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/5-industrial-services-stocks-watch-145300962.html",
+       "publisher": "Zacks",
+       "age_days": 28,
+       "sentiment": 0
+      },
+      {
+       "title": "DMC Global (BOOM) Just Flashed Golden Cross Signal: Do You Buy?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/dmc-global-boom-just-flashed-135501942.html",
+       "publisher": "Zacks",
+       "age_days": 40,
+       "sentiment": 0
+      },
+      {
+       "title": "Zacks.com featured highlights include NVIDIA, Avnet, Delek US Holdings, CVR Energy, Arrow Electronics and DMC Global",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-nvidia-095400070.html",
+       "publisher": "Zacks",
+       "age_days": 42,
+       "sentiment": 0
+      },
+      {
+       "title": "5 Stocks Adored by Brokers to Buy Amid the Current Turbulence",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-adored-brokers-buy-142500496.html",
+       "publisher": "Zacks",
+       "age_days": 43,
+       "sentiment": 0
+      },
+      {
+       "title": "Is DMC Global (BOOM) Stock Outpacing Its Industrial Products Peers This Year?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/dmc-global-boom-stock-outpacing-134004843.html",
+       "publisher": "Zacks",
+       "age_days": 43,
+       "sentiment": 0
+      },
+      {
+       "title": "Why Fast-paced Mover DMC Global (BOOM) Is a Great Choice for Value Investors",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/why-fast-paced-mover-dmc-125501395.html",
+       "publisher": "Zacks",
+       "age_days": 43,
+       "sentiment": 0
+      },
+      {
+       "title": "DMC Global: 3 Key Takeaways for Long-Term Investors",
+       "link": "https://www.fool.com/earnings/takeaways/2026/11/11/dmc-global-3-key-takeaways-for-long-term-investors/",
+       "publisher": "Motley Fool",
+       "age_days": 49,
+       "sentiment": 0
+      },
+      {
+       "title": "Zacks.com featured highlights include DMC Global, HF Sinclair, Cenovus Energy, ZIM Integrated Shipping and POSCO",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-dmc-092900036.html",
+       "publisher": "Zacks",
+       "age_days": 51,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Wide stop: 11.1% below entry",
+    "Thin trading: $3.3M a day",
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 4,
+   "tier": 1
+  },
+  {
+   "close": 57.880001068115234,
+   "rsi": 60.5437263386792,
+   "macd": 1.1573974272128922,
+   "macd_sig": 1.1866095633809277,
+   "macd_hist": -0.02921213616803553,
+   "pctb": 0.9415351890491823,
+   "bw": 0.078502322399051,
+   "sma20": 55.94099998474121,
+   "sma50": 53.43959991455078,
+   "sma200": 34.539774923324586,
+   "ema9": 56.56694791284723,
+   "ema21": 55.64742637093667,
+   "st": 50.00173996218102,
+   "chand_long": 50.699217054378025,
+   "atr": 2.571785245435517,
+   "rvol": 0.680498230680069,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 1.37,
+   "atr_pct": 4.443305456074455,
+   "avg_dollar_vol": 44480952.234363556,
+   "ret63": 0.6382677064352524,
+   "rs63": 0.6748157203447506,
+   "high52": 58.7599983215332,
+   "dist_52w_pct": -1.5,
+   "ad_pct": 0.2159430719264561,
+   "ad_divergence": false,
+   "hist_up": true,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 0.9095135773614305,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 21.94,
+    "swing_high": 58.76,
+    "depth": 0.024,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 44.69,
+     "50.0%": 40.35,
+     "61.8%": 36.01
+    },
+    "extensions": {
+     "127.2%": 68.78,
+     "161.8%": 81.51,
+     "200.0%": 95.58
+    }
+   },
+   "patterns": [],
+   "ext20": 0.7539513988640466,
+   "bar_date": "2026-12-29",
+   "symbol": "APPN",
+   "name": "Appian Corporation",
+   "signal": "Watch",
+   "score": 52.0,
+   "parts": {
+    "trend": 25,
+    "momentum": 16,
+    "volume": 6,
+    "patterns": 5,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 58.68,
+    "stop": 53.54,
+    "stop_pct": 8.77,
+    "t1": 68.78,
+    "t2": 81.51,
+    "t3": 95.58,
+    "rr_t1": 1.96,
+    "rr_t2": 4.44,
+    "rr_t3": 7.17,
+    "target_basis": [
+     "Fibonacci 127.2%",
+     "Fibonacci 161.8%",
+     "Fibonacci 200.0%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 61"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD histogram rising"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +67 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day accumulation/distribution +0.22"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 2,
+     "text": "within 5% of the 52-week high"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 52, needs 68",
+    "MACD above its signal line",
+    "volume confirmation",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.2 and 2.1)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-02-18",
+     "days_to": 50,
+     "last_date": "2026-11-05",
+     "last_surprise_pct": 54.5
+    },
+    "news": {
+     "items": [
+      {
+       "title": "Appian (APPN) Stock Looks Rich Despite Its 67% Run",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/appian-appn-stock-looks-rich-091115420.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 7,
+       "sentiment": 0
+      },
+      {
+       "title": "Bahia Metals Corp. (CSE:BMT) Appoints Jürgen Uhlmann to Board of Directors",
+       "link": "https://canadianmarkets.news/bahia-metals-corp-csebmt-appoints-jurgen-uhlmann-to-board-of-directors/",
+       "publisher": "CanadianMarkets.news",
+       "age_days": 11,
+       "sentiment": 0
+      },
+      {
+       "title": "Appian Forecasts 20% Revenue Growth as AI Demand Accelerates Cloud Business",
+       "link": "https://www.marketbeat.com/instant-alerts/event-appian-forecasts-20-revenue-growth-as-ai-demand-accelerates-cloud-business-2026-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance",
+       "publisher": "MarketBeat",
+       "age_days": 18,
+       "sentiment": 0
+      },
+      {
+       "title": "Appian Sees Strong AI Demand as Cloud Customers Expand Spending 20%",
+       "link": "https://www.marketbeat.com/instant-alerts/event-appian-sees-strong-ai-demand-as-cloud-customers-expand-spending-20-2026-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance",
+       "publisher": "MarketBeat",
+       "age_days": 18,
+       "sentiment": 1
+      },
+      {
+       "title": "The Business of Risk: Navigating Cyber, Human and AI Disruption | WSJLI",
+       "link": "https://finance.yahoo.com/video/business-risk-navigating-cyber-human-161900457.html",
+       "publisher": "WSJ",
+       "age_days": 21,
+       "sentiment": 0
+      },
+      {
+       "title": "Stock Market Today, Dec. 8: UiPath Edges Higher on Sovereign-Cloud Partnership",
+       "link": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-uipath-edges-higher-on-sovereign-cloud-partnership/",
+       "publisher": "Motley Fool",
+       "age_days": 22,
+       "sentiment": 1
+      },
+      {
+       "title": "Stock Market Today, Dec. 2: UiPath Slides Ahead of Earnings as Analysts Cut Price Targets",
+       "link": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-uipath-slides-ahead-of-earnings-as-analysts-cut-price-targets/",
+       "publisher": "Motley Fool",
+       "age_days": 28,
+       "sentiment": -1
+      },
+      {
+       "title": "Appian (APPN) Stock May Be 7% Overvalued As New AI Tools Roll Out",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/appian-appn-stock-may-7-080920155.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 35,
+       "sentiment": 0
+      },
+      {
+       "title": "Appian (APPN) Unveils New AI Tools, Is The Stock Now Fully Valued?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/appian-appn-unveils-ai-tools-070841420.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 35,
+       "sentiment": 0
+      },
+      {
+       "title": "Learn Why The Bull Case For Appian Stock Could Change Following Agent Management Launch",
+       "link": "https://finance.yahoo.com/technology/ai/articles/learn-why-bull-case-appian-061257978.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 35,
+       "sentiment": 0
+      },
+      {
+       "title": "Citi’s software stock picks: AI upside and a new contender enters the spotlight",
+       "link": "https://finance.yahoo.com/technology/ai/articles/citi-software-stock-picks-ai-060538183.html",
+       "publisher": "Investing.com",
+       "age_days": 43,
+       "sentiment": 0
+      },
+      {
+       "title": "Here’s Why William Blair Upgraded Appian (APPN) Stock",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/why-william-blair-upgraded-appian-171522406.html",
+       "publisher": "Insider Monkey",
+       "age_days": 51,
+       "sentiment": 1
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 5,
+   "tier": 1
+  },
+  {
+   "close": 33.02000045776367,
+   "rsi": 59.58985090822577,
+   "macd": 1.1554797265170436,
+   "macd_sig": 1.0954510869983651,
+   "macd_hist": 0.06002863951867843,
+   "pctb": 0.6851057176989409,
+   "bw": 0.20285229867626436,
+   "sma20": 31.824999713897704,
+   "sma50": 30.513099937438966,
+   "sma200": 26.116075019836426,
+   "ema9": 33.05034376227235,
+   "ema21": 31.98087448693973,
+   "st": 30.065307152360724,
+   "chand_long": 30.728305995171723,
+   "atr": 1.2994814153475405,
+   "rvol": 0.6063068215433767,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": -0.75,
+   "atr_pct": 3.9354373026424536,
+   "avg_dollar_vol": 39360751.11721039,
+   "ret63": 0.23439254047714653,
+   "rs63": 0.27094055438664466,
+   "high52": 34.79999923706055,
+   "dist_52w_pct": -5.1,
+   "ad_pct": 0.21590219392409551,
+   "ad_divergence": false,
+   "hist_up": false,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 0.19068559622419773,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 23.1,
+    "swing_high": 34.8,
+    "depth": 0.152,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 30.33,
+     "50.0%": 28.95,
+     "61.8%": 27.57
+    },
+    "extensions": {
+     "127.2%": 37.98,
+     "161.8%": 42.03,
+     "200.0%": 46.5
+    }
+   },
+   "patterns": [],
+   "ext20": 0.9195981795140723,
+   "bar_date": "2026-12-29",
+   "symbol": "ARQT",
+   "name": "Arcutis Biotherapeutics, Inc.",
+   "signal": "Watch",
+   "score": 52.0,
+   "parts": {
+    "trend": 25,
+    "momentum": 18,
+    "volume": 6,
+    "patterns": 3,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 34.85,
+    "stop": 32.26,
+    "stop_pct": 7.46,
+    "t1": 37.98,
+    "t2": 42.03,
+    "t3": 46.5,
+    "rr_t1": 1.2,
+    "rr_t2": 2.76,
+    "rr_t3": 4.48,
+    "target_basis": [
+     "Fibonacci 127.2%",
+     "Fibonacci 161.8%",
+     "Fibonacci 200.0%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 60"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +27 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day accumulation/distribution +0.22"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 52, needs 68",
+    "volume confirmation"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-02-24",
+     "days_to": 56,
+     "last_date": "2026-11-04",
+     "last_surprise_pct": -64.7
+    },
+    "news": {
+     "items": [
+      {
+       "title": "Is the Options Market Predicting a Spike in Arcutis Biotherapeutics Stock?",
+       "link": "https://finance.yahoo.com/markets/options/articles/options-market-predicting-spike-arcutis-131900681.html",
+       "publisher": "Zacks",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Tesla, Boeing, and 3 Under-the-Radar Stocks Set to Soar in 2027",
+       "link": "https://www.fool.com/investing/2026/12/23/tesla-boeing-and-3-under-the-radar-stocks-set-to-soar-in-2027/",
+       "publisher": "Motley Fool",
+       "age_days": 7,
+       "sentiment": 1
+      },
+      {
+       "title": "New Strong Sell Stocks for December 22nd",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/strong-sell-stocks-december-22nd-093100879.html",
+       "publisher": "Zacks",
+       "age_days": 8,
+       "sentiment": 1
+      },
+      {
+       "title": "Arcutis Biotherapeutics (ARQT) Moved Today, What Is Catching Investors' Attention?",
+       "link": "https://finance.yahoo.com/healthcare/articles/arcutis-biotherapeutics-arqt-moved-today-001337358.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 8,
+       "sentiment": 0
+      },
+      {
+       "title": "Meet Under-the-Radar Biotech Stock That Has More Than Doubled the S&P 500's Return in 2026",
+       "link": "https://www.fool.com/investing/2026/12/15/under-the-radar-biotech-stock-more-than-doubled-sp-500s-return-2026-arcutis/",
+       "publisher": "Motley Fool",
+       "age_days": 15,
+       "sentiment": 0
+      },
+      {
+       "title": "Top 3 Healthcare Stocks To Watch In November 2026",
+       "link": "https://finance.yahoo.com/healthcare/articles/top-3-healthcare-stocks-watch-001549105.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 31,
+       "sentiment": 1
+      },
+      {
+       "title": "Arcutis Biotherapeutics (ARQT) Stock Looks Expensive Despite Its Huge Three Year Run",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/arcutis-biotherapeutics-arqt-stock-looks-011610997.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 46,
+       "sentiment": 0
+      },
+      {
+       "title": "Arcutis Biotherapeutics Inc (ARQT) (Q3 2026) Earnings Call Highlights: Revenue Surges 45% to ...",
+       "link": "https://finance.yahoo.com/healthcare/articles/arcutis-biotherapeutics-inc-arqt-q3-230839811.html",
+       "publisher": "GuruFocus.com",
+       "age_days": 53,
+       "sentiment": 1
+      },
+      {
+       "title": "Arcutis Biotherapeutics (ARQT) Raised 2026 Sales Guidance, Is The Upside Already Priced In?",
+       "link": "https://finance.yahoo.com/healthcare/articles/arcutis-biotherapeutics-arqt-raised-2026-101436949.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 54,
+       "sentiment": 1
+      },
+      {
+       "title": "Biotech Earnings: Who Won, Who Lost And Who Pulled Off A 'Historic' Launch?",
+       "link": "https://www.investors.com/news/technology/biotech-stocks-earnings-q3-2026/?src=A00220&yptr=yahoo",
+       "publisher": "Investor's Business Daily",
+       "age_days": 55,
+       "sentiment": 0
+      },
+      {
+       "title": "Arcutis Biotherapeutics, Inc. Q3 2026 Earnings Call Summary",
+       "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-arcutis-biotherapeutics-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+       "publisher": "Moby",
+       "age_days": 55,
+       "sentiment": 0
+      },
+      {
+       "title": "Arcutis Biotherapeutics Q3 Earnings Call Highlights",
+       "link": "https://www.marketbeat.com/instant-alerts/transcript-arcutis-biotherapeutics-q3-earnings-call-highlights-2026-11-04/?utm_source=yahoofinance&utm_medium=yahoofinance",
+       "publisher": "MarketBeat",
+       "age_days": 55,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": [
+      {
+       "date": "2026-12-09",
+       "firm": "Guggenheim",
+       "action": "main",
+       "to": "Buy",
+       "was": "Buy"
+      }
+     ]
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 6,
+   "tier": 2
+  },
+  {
+   "close": 321.3599853515625,
+   "rsi": 61.67592880438846,
+   "macd": 2.7246709901390886,
+   "macd_sig": 2.349756155241166,
+   "macd_hist": 0.37491483489792277,
+   "pctb": 0.8080758386655728,
+   "bw": 0.07659127291556787,
+   "sma20": 313.9519989013672,
+   "sma50": 307.1973992919922,
+   "sma200": 256.60984954833987,
+   "ema9": 315.0213665995389,
+   "ema21": 312.63449558579333,
+   "st": 301.4798175787832,
+   "chand_long": 308.0704757251419,
+   "atr": 6.24624690878851,
+   "rvol": 0.5167003835059147,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 0.66,
+   "atr_pct": 1.9436915588464505,
+   "avg_dollar_vol": 655007931.2336731,
+   "ret63": 0.22750191113719143,
+   "rs63": 0.26404992504668956,
+   "high52": 327.2200012207031,
+   "dist_52w_pct": -1.8,
+   "ad_pct": -0.12092295748843253,
+   "ad_divergence": false,
+   "hist_up": true,
+   "macd_cross": true,
+   "st_flip": true,
+   "up_rvol": 0.9068826607165121,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 240.21,
+    "swing_high": 327.22,
+    "depth": 0.067,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 293.98,
+     "50.0%": 283.72,
+     "61.8%": 273.45
+    },
+    "extensions": {
+     "127.2%": 350.89,
+     "161.8%": 380.99,
+     "200.0%": 414.23
+    }
+   },
+   "patterns": [],
+   "ext20": 1.1859900126221776,
+   "bar_date": "2026-12-29",
+   "symbol": "ADP",
+   "name": "Automatic Data Processing, Inc.",
+   "signal": "Watch",
+   "score": 51.0,
+   "parts": {
+    "trend": 25,
+    "momentum": 20,
+    "volume": -4,
+    "patterns": 5,
+    "catalyst": 5.0
+   },
+   "plan": {
+    "entry": 321.82,
+    "stop": 309.33,
+    "stop_pct": 3.88,
+    "t1": 327.22,
+    "t2": 350.89,
+    "t3": 380.99,
+    "rr_t1": 0.43,
+    "rr_t2": 2.33,
+    "rr_t3": 4.74,
+    "target_basis": [
+     "52-week high",
+     "Fibonacci 127.2%",
+     "Fibonacci 161.8%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 62"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD histogram rising"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +26 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": -4,
+     "text": "20-day accumulation/distribution -0.12"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 2,
+     "text": "within 5% of the 52-week high"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 51, needs 68",
+    "volume confirmation",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.5 and 2.4)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-01-27",
+     "days_to": 28,
+     "last_date": "2026-10-28",
+     "last_surprise_pct": 1.8
+    },
+    "news": {
+     "items": [
+      {
+       "title": "Intuit Boosts Buybacks to $1.5B: Will Returns Improve?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/intuit-boosts-buybacks-1-5b-133600529.html",
+       "publisher": "Zacks",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Buying Intuit Cheap Only Works If QuickBooks Keeps Growing",
+       "link": "https://www.trefis.com/stock/intu/articles/640205/buying-intuit-cheap-only-works-if-quickbooks-keeps-growing/2026-12-30",
+       "publisher": "Trefis",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Paychex Stock Rises 14.7% in Three Months: How Should Investors Play?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/paychex-stock-rises-14-7-141700870.html",
+       "publisher": "Zacks",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "Is Automatic Data Processing (ADP) Outperforming Other Computer and Technology Stocks This Year?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/automatic-data-processing-adp-outperforming-134003131.html",
+       "publisher": "Zacks",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "3 U.S. Dividend Stocks That Look Stronger as Treasury Yields Stay Higher",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/3-u-dividend-stocks-look-050928704.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "Buy 3 Women-Led Companies With Stocks Poised to Soar in 2027",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/buy-3-women-led-companies-140000501.html",
+       "publisher": "Zacks",
+       "age_days": 2,
+       "sentiment": 1
+      },
+      {
+       "title": "Beat the Market the Zacks Way: LSCC, BR, ZIM in Focus",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/beat-market-zacks-way-lscc-130000664.html",
+       "publisher": "Zacks",
+       "age_days": 2,
+       "sentiment": 1
+      },
+      {
+       "title": "Global Hiring Launch Might Change The Case For Investing In ADP Stock",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/global-hiring-launch-might-change-220942594.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 7,
+       "sentiment": 0
+      },
+      {
+       "title": "ADP (ADP) Stock May Be 9% Undervalued On Global Hiring Expansion",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/adp-adp-stock-may-9-200641953.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 7,
+       "sentiment": 0
+      },
+      {
+       "title": "Automatic Data Processing (ADP), Why Is Its Latest Update Drawing Attention?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/automatic-data-processing-adp-why-181102745.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 7,
+       "sentiment": 0
+      },
+      {
+       "title": "Retirees Who Own Paychex and ADP Got Nearly Double the Dividends in 5 Years. The Stocks Didn’t Have to Move",
+       "link": "https://247wallst.com/investing/2026/12/23/retirees-who-own-paychex-and-adp-got-nearly-double-the-dividends-in-5-years-the-stocks-didnt-have-to-move/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 7,
+       "sentiment": 0
+      },
+      {
+       "title": "4 Dividend Growers That Raised Payouts Every Year Since 2020",
+       "link": "https://247wallst.com/investing/2026/12/23/4-dividend-growers-that-raised-payouts-every-year-since-2020/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 7,
+       "sentiment": 1
+      }
+     ],
+     "net_3d": 2
+    },
+    "analyst": {
+     "up": 1,
+     "down": 0,
+     "recent": [
+      {
+       "date": "2026-12-09",
+       "firm": "Wedbush",
+       "action": "reit",
+       "to": "Outperform",
+       "was": "Outperform"
+      },
+      {
+       "date": "2026-12-09",
+       "firm": "JP Morgan",
+       "action": "up",
+       "to": "Neutral",
+       "was": "Underweight"
+      }
+     ]
+    },
+    "sec": {},
+    "score": 5.0,
+    "summary": "news tone +2; analysts 1 up / 0 down",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 7,
+   "tier": 2
+  },
+  {
+   "close": 36.90999984741211,
+   "rsi": 57.80735093713355,
+   "macd": 0.43990506699261545,
+   "macd_sig": 0.2829505040726469,
+   "macd_hist": 0.15695456291996857,
+   "pctb": 0.7592040911843961,
+   "bw": 0.15317534262638716,
+   "sma20": 35.50049953460693,
+   "sma50": 34.66299980163574,
+   "sma200": 29.404999914169313,
+   "ema9": 36.031481397356515,
+   "ema21": 35.58681557797937,
+   "st": 32.98065856301808,
+   "chand_long": 33.81737338942169,
+   "atr": 1.459750420952691,
+   "rvol": 0.582290990476006,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 0.9,
+   "atr_pct": 3.9548914304724367,
+   "avg_dollar_vol": 51301246.71175003,
+   "ret63": 0.3163337604234151,
+   "rs63": 0.35288177433291323,
+   "high52": 39.70000076293945,
+   "dist_52w_pct": -7.0,
+   "ad_pct": 0.04479988686364287,
+   "ad_divergence": false,
+   "hist_up": true,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 0.582290990476006,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 26.62,
+    "swing_high": 39.7,
+    "depth": 0.213,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 34.7,
+     "50.0%": 33.16,
+     "61.8%": 31.62
+    },
+    "extensions": {
+     "127.2%": 43.26,
+     "161.8%": 47.78,
+     "200.0%": 52.78
+    }
+   },
+   "patterns": [],
+   "ext20": 0.9655762331517485,
+   "bar_date": "2026-12-29",
+   "symbol": "ACHC",
+   "name": "Acadia Healthcare Company, Inc.",
+   "signal": "Watch",
+   "score": 51.0,
+   "parts": {
+    "trend": 25,
+    "momentum": 20,
+    "volume": 3,
+    "patterns": 3,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 37.3,
+    "stop": 34.38,
+    "stop_pct": 7.83,
+    "t1": 38.39,
+    "t2": 39.7,
+    "t3": 43.26,
+    "rr_t1": 0.37,
+    "rr_t2": 0.82,
+    "rr_t3": 2.04,
+    "target_basis": [
+     "swing high",
+     "52-week high",
+     "Fibonacci 127.2%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 58"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD histogram rising"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +35 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 3,
+     "text": "20-day accumulation/distribution +0.04"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 51, needs 68",
+    "volume confirmation",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.5 and 1.0)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-02-24",
+     "days_to": 56,
+     "last_date": "2026-11-04",
+     "last_surprise_pct": 30.4
+    },
+    "news": {
+     "items": [
+      {
+       "title": "Acadia Healthcare (ACHC) Stock Looks Undervalued Based On Its Sales",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/acadia-healthcare-achc-stock-looks-040830988.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 3,
+       "sentiment": 0
+      },
+      {
+       "title": "Is Iovance Biotherapeutics (IOVA) Stock Outpacing Its Medical Peers This Year?",
+       "link": "https://finance.yahoo.com/healthcare/articles/iovance-biotherapeutics-iova-stock-outpacing-134003586.html",
+       "publisher": "Zacks",
+       "age_days": 6,
+       "sentiment": 0
+      },
+      {
+       "title": "Should You Buy Acadia Healthcare Stock as Earnings Estimates Rise?",
+       "link": "https://finance.yahoo.com/healthcare/articles/buy-acadia-healthcare-stock-earnings-115300033.html",
+       "publisher": "Zacks",
+       "age_days": 12,
+       "sentiment": 0
+      },
+      {
+       "title": "Zacks Industry Outlook Highlights Tenet Healthcare, Encompass Health and Acadia Healthcare",
+       "link": "https://finance.yahoo.com/healthcare/articles/zacks-industry-outlook-highlights-tenet-102300983.html",
+       "publisher": "Zacks",
+       "age_days": 16,
+       "sentiment": 0
+      },
+      {
+       "title": "Acadia Healthcare (ACHC) Stock May Trade At A Discount On Sales",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/acadia-healthcare-achc-stock-may-031118532.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 17,
+       "sentiment": 0
+      },
+      {
+       "title": "3 Hospital Stocks to Watch Amid Rising Costs and Margin Pressures",
+       "link": "https://finance.yahoo.com/healthcare/articles/3-hospital-stocks-watch-amid-132200161.html",
+       "publisher": "Zacks",
+       "age_days": 19,
+       "sentiment": 0
+      },
+      {
+       "title": "Earnings Beat Could Be A Game Changer For Acadia Healthcare Company (ACHC)",
+       "link": "https://finance.yahoo.com/healthcare/articles/earnings-beat-could-game-changer-010809116.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 24,
+       "sentiment": 1
+      },
+      {
+       "title": "Why Is Acadia Healthcare (ACHC) Up 6.9% Since Last Earnings Report?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/why-acadia-healthcare-achc-6-153028876.html",
+       "publisher": "Zacks",
+       "age_days": 26,
+       "sentiment": 0
+      },
+      {
+       "title": "Acadia Healthcare (ACHC): Einhorn Sees a Turnaround, but Short Sellers Remain Unconvinced",
+       "link": "https://finance.yahoo.com/healthcare/articles/acadia-healthcare-achc-einhorn-sees-115442357.html",
+       "publisher": "Insider Monkey",
+       "age_days": 30,
+       "sentiment": 0
+      },
+      {
+       "title": "Acadia Healthcare Sees $60 Million EBITDA Boost From New Facilities in 2027",
+       "link": "https://www.marketbeat.com/instant-alerts/event-acadia-healthcare-sees-60-million-ebitda-boost-from-new-facilities-in-2027-2026-11-25/?utm_source=yahoofinance&utm_medium=yahoofinance",
+       "publisher": "MarketBeat",
+       "age_days": 35,
+       "sentiment": 0
+      },
+      {
+       "title": "Here's Why Ensign Group Can Be a Smart Addition to Your Portfolio",
+       "link": "https://finance.yahoo.com/healthcare/articles/heres-why-ensign-group-smart-164700585.html",
+       "publisher": "Zacks",
+       "age_days": 36,
+       "sentiment": 0
+      },
+      {
+       "title": "Is it Prudent to Add Insulet Stock to Your Portfolio Right Now?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/prudent-add-insulet-stock-portfolio-163900908.html",
+       "publisher": "Zacks",
+       "age_days": 36,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 8,
+   "tier": 2
+  },
+  {
+   "close": 67.26000213623047,
+   "rsi": 61.82389128838694,
+   "macd": 1.4888807010821594,
+   "macd_sig": 1.2609025946261034,
+   "macd_hist": 0.22797810645605598,
+   "pctb": 0.9229328942948737,
+   "bw": 0.1099420161857525,
+   "sma20": 64.27149982452393,
+   "sma50": 61.092799758911134,
+   "sma200": 55.02164987564087,
+   "ema9": 65.5093119771306,
+   "ema21": 64.05038296989588,
+   "st": 59.640279581135744,
+   "chand_long": 60.185196652203395,
+   "atr": 2.4312141569491454,
+   "rvol": 0.9255016952258774,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 1.86,
+   "atr_pct": 3.614650728117567,
+   "avg_dollar_vol": 23850640.799713135,
+   "ret63": 0.1292814067393966,
+   "rs63": 0.16582942064889472,
+   "high52": 74.5999984741211,
+   "dist_52w_pct": -9.8,
+   "ad_pct": 0.07527362290172283,
+   "ad_divergence": false,
+   "hist_up": true,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 0.9255016952258774,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "down",
+    "swing_low": 54.22,
+    "swing_high": 74.6,
+    "depth": 0.64,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 62.01,
+     "50.0%": 64.41,
+     "61.8%": 66.81
+    },
+    "extensions": {
+     "127.2%": 80.14,
+     "161.8%": 87.19,
+     "200.0%": 94.98
+    }
+   },
+   "patterns": [],
+   "ext20": 1.229222157646827,
+   "bar_date": "2026-12-29",
+   "symbol": "BJRI",
+   "name": "BJ's Restaurants, Inc.",
+   "signal": "Watch",
+   "score": 51.0,
+   "parts": {
+    "trend": 25,
+    "momentum": 20,
+    "volume": 3,
+    "patterns": 3,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 67.72,
+    "stop": 62.86,
+    "stop_pct": 7.18,
+    "t1": 70.51,
+    "t2": 74.6,
+    "t3": 80.14,
+    "rr_t1": 0.57,
+    "rr_t2": 1.41,
+    "rr_t3": 2.55,
+    "target_basis": [
+     "swing highs x2",
+     "52-week high",
+     "Fibonacci 127.2%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 62"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD histogram rising"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +17 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 3,
+     "text": "20-day accumulation/distribution +0.08"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 51, needs 68",
+    "volume confirmation",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.7 and 1.5)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-03-01",
+     "days_to": 61,
+     "last_date": "2026-11-05",
+     "last_surprise_pct": 94.1
+    },
+    "news": {
+     "items": [
+      {
+       "title": "GTIM Stock Down Nearly 27% in 3 Months: Should You Buy the Dip?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/gtim-stock-down-nearly-27-154200483.html",
+       "publisher": "Zacks",
+       "age_days": 7,
+       "sentiment": 0
+      },
+      {
+       "title": "Can Cracker Barrel Offset 3% Commodity Inflation With Better Mix?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/cracker-barrel-offset-3-commodity-164500929.html",
+       "publisher": "Zacks",
+       "age_days": 8,
+       "sentiment": 0
+      },
+      {
+       "title": "BJ's Restaurants (BJRI) Stock Looks Above Fair Value Despite Its 92% Run",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/bjs-restaurants-bjri-stock-looks-120940551.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 11,
+       "sentiment": 0
+      },
+      {
+       "title": "Jack in the Box appoints BJ’s vet as CFO",
+       "link": "https://www.restaurantdive.com/news/jack-in-the-box-appoints-bjs-vet-as-cfo/877050/",
+       "publisher": "Restaurant Dive",
+       "age_days": 19,
+       "sentiment": 0
+      },
+      {
+       "title": "Jack in the Box Names Tom Houdek CFO",
+       "link": "https://www.qsrmagazine.com/news/jack-in-the-box-names-tom-houdek-cfo/",
+       "publisher": "QSR",
+       "age_days": 19,
+       "sentiment": 0
+      },
+      {
+       "title": "What BJ's Restaurants Doubters Overlooked",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/bjs-restaurants-doubters-overlooked-001553269.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 19,
+       "sentiment": 0
+      },
+      {
+       "title": "Should You Buy, Sell, or Hold CBRL Stock Before Q1 Earnings Release?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/buy-sell-hold-cbrl-stock-152800881.html",
+       "publisher": "Zacks",
+       "age_days": 30,
+       "sentiment": 0
+      },
+      {
+       "title": "BJ's Restaurants (BJRI) Stock May Be Overvalued On Its Earnings Story",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/bjs-restaurants-bjri-stock-may-070836174.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 33,
+       "sentiment": 0
+      },
+      {
+       "title": "Can Cracker Barrel's Dinner Strategy Fuel Its Fiscal 2027 Recovery?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/cracker-barrels-dinner-strategy-fuel-134000971.html",
+       "publisher": "Zacks",
+       "age_days": 34,
+       "sentiment": 0
+      },
+      {
+       "title": "Cracker Barrel Hits 52-Week High: Should Investors Cash Out?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/cracker-barrel-hits-52-week-142000472.html",
+       "publisher": "Zacks",
+       "age_days": 40,
+       "sentiment": 0
+      },
+      {
+       "title": "What Moved Cheesecake Factory Stock?",
+       "link": "https://www.trefis.com/stock/cake/articles/626942/what-moved-cheesecake-factory-stock/2026-11-19",
+       "publisher": "Trefis",
+       "age_days": 41,
+       "sentiment": 0
+      },
+      {
+       "title": "Analysts Are Bullish on BJ’s Restaurants (BJRI): Should You Buy?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/analysts-bullish-bj-restaurants-bjri-181026595.html",
+       "publisher": "Insider Monkey",
+       "age_days": 44,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 9,
+   "tier": 2
+  },
+  {
+   "close": 305.8699951171875,
+   "rsi": 67.34027484338955,
+   "macd": 10.500936273906746,
+   "macd_sig": 11.408646976500679,
+   "macd_hist": -0.907710702593933,
+   "pctb": 0.6811973438517984,
+   "bw": 0.17973040230643839,
+   "sma20": 296.222998046875,
+   "sma50": 269.4371981811523,
+   "sma200": 219.19964965820313,
+   "ema9": 301.00519534198145,
+   "ema21": 292.4693977478467,
+   "st": 280.2409105657534,
+   "chand_long": 285.28563009079727,
+   "atr": 8.337403920493614,
+   "rvol": 0.43953418179988935,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 0.74,
+   "atr_pct": 2.725799867129601,
+   "avg_dollar_vol": 457422811.5412903,
+   "ret63": 0.3470294854064777,
+   "rs63": 0.38357749931597585,
+   "high52": 310.8399963378906,
+   "dist_52w_pct": -1.6,
+   "ad_pct": 0.06685131008855752,
+   "ad_divergence": false,
+   "hist_up": true,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 0.6531950935281186,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 186.03,
+    "swing_high": 310.84,
+    "depth": 0.04,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 263.16,
+     "50.0%": 248.43,
+     "61.8%": 233.71
+    },
+    "extensions": {
+     "127.2%": 344.79,
+     "161.8%": 387.97,
+     "200.0%": 435.65
+    }
+   },
+   "patterns": [],
+   "ext20": 1.1570744517486895,
+   "bar_date": "2026-12-29",
+   "symbol": "BIIB",
+   "name": "Biogen Inc.",
+   "signal": "Watch",
+   "score": 50.5,
+   "parts": {
+    "trend": 25,
+    "momentum": 16,
+    "volume": 3,
+    "patterns": 5,
+    "catalyst": 1.5
+   },
+   "plan": {
+    "entry": 306.88,
+    "stop": 290.2,
+    "stop_pct": 5.43,
+    "t1": 310.84,
+    "t2": 344.79,
+    "t3": 387.97,
+    "rr_t1": 0.24,
+    "rr_t2": 2.27,
+    "rr_t3": 4.86,
+    "target_basis": [
+     "52-week high",
+     "Fibonacci 127.2%",
+     "Fibonacci 161.8%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 67"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD histogram rising"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +38 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 3,
+     "text": "20-day accumulation/distribution +0.07"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 2,
+     "text": "within 5% of the 52-week high"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 50, needs 68",
+    "MACD above its signal line",
+    "volume confirmation",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.3 and 2.3)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-02-04",
+     "days_to": 36,
+     "last_date": "2026-10-28",
+     "last_surprise_pct": 31.7
+    },
+    "news": {
+     "items": [
+      {
+       "title": "Biogen (BIIB) Upgraded to Buy: Here's Why",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/biogen-biib-upgraded-buy-heres-160004453.html",
+       "publisher": "Zacks",
+       "age_days": 1,
+       "sentiment": 1
+      },
+      {
+       "title": "Gilead Stock Once Took Nine Years To Recover",
+       "link": "https://www.trefis.com/stock/gild/articles/639923/gilead-once-took-nine-years-to-recover-from-a-slump/2026-12-29",
+       "publisher": "Trefis",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "Are Medical Stocks Lagging  Biogen (BIIB) This Year?",
+       "link": "https://finance.yahoo.com/healthcare/articles/medical-stocks-lagging-biogen-biib-134002680.html",
+       "publisher": "Zacks",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "Eisai and Biogen roll out Leqembi in China",
+       "link": "https://www.pharmaceutical-technology.com/news/eisai-biogen-leqembi-china/",
+       "publisher": "Pharmaceutical Technology",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "Eisai and Biogen roll out Leqembi in China",
+       "link": "https://www.hospitalmanagement.net/news/eisai-biogen-leqembi-china/",
+       "publisher": "Hospital Management",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "Biogen Stock Is Up 73% in 2026, Heading for Its Best Year Since 2013",
+       "link": "https://247wallst.com/investing/2026/12/28/biogen-stock-is-up-73-in-2026-heading-for-its-best-year-since-2013/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 2,
+       "sentiment": 0
+      },
+      {
+       "title": "3 ETFs That Hold Biogen Very Differently After Its China Launch",
+       "link": "https://finance.yahoo.com/healthcare/articles/3-etfs-hold-biogen-very-160524374.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 2,
+       "sentiment": 0
+      },
+      {
+       "title": "The Zacks Analyst Blog Highlights Eli Lilly, AbbVie, Amgen, Biogen and Gilead",
+       "link": "https://finance.yahoo.com/healthcare/articles/zacks-analyst-blog-highlights-eli-061400376.html",
+       "publisher": "Zacks",
+       "age_days": 2,
+       "sentiment": 0
+      },
+      {
+       "title": "UBS Names 5 Top Pharma and Biotech Stocks for 2027",
+       "link": "https://finance.yahoo.com/healthcare/articles/ubs-names-5-top-pharma-173818838.html",
+       "publisher": "GuruFocus.com",
+       "age_days": 6,
+       "sentiment": 1
+      },
+      {
+       "title": "5 Big Pharma Stocks Poised to Sustain Their Momentum in 2027",
+       "link": "https://finance.yahoo.com/healthcare/articles/5-big-pharma-stocks-poised-130500969.html",
+       "publisher": "Zacks",
+       "age_days": 6,
+       "sentiment": 0
+      },
+      {
+       "title": "UBS Picks Top Pharma and Biotech Stocks for 2027 as Major Drug Catalysts Approach",
+       "link": "https://finance.yahoo.com/healthcare/articles/ubs-picks-top-pharma-biotech-112811344.html",
+       "publisher": "GuruFocus.com",
+       "age_days": 6,
+       "sentiment": 1
+      },
+      {
+       "title": "UBS names top large-cap pharma and biotech stocks to watch in 2027",
+       "link": "https://finance.yahoo.com/healthcare/articles/ubs-names-top-large-cap-062716330.html",
+       "publisher": "Investing.com",
+       "age_days": 6,
+       "sentiment": 1
+      }
+     ],
+     "net_3d": 1
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": [
+      {
+       "date": "2026-12-09",
+       "firm": "HC Wainwright & Co.",
+       "action": "main",
+       "to": "Buy",
+       "was": "Buy"
+      }
+     ]
+    },
+    "sec": {},
+    "score": 1.5,
+    "summary": "news tone +1",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 10,
+   "tier": 2
+  },
+  {
+   "close": 19.420000076293945,
+   "rsi": 64.4553771530321,
+   "macd": 0.5756774196582732,
+   "macd_sig": 0.5526800331843608,
+   "macd_hist": 0.022997386473912473,
+   "pctb": 0.8740429421454984,
+   "bw": 0.13037541149761983,
+   "sma20": 18.517000007629395,
+   "sma50": 17.367999877929687,
+   "sma200": 13.17972496509552,
+   "ema9": 18.928373393401227,
+   "ema21": 18.41859622696354,
+   "st": 17.514757963416784,
+   "chand_long": 17.759113361187325,
+   "atr": 0.5986965506043613,
+   "rvol": 0.8208862279710699,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 2.37,
+   "atr_pct": 3.0828864482611,
+   "avg_dollar_vol": 39933945.15706062,
+   "ret63": 0.4310980481230957,
+   "rs63": 0.46764606203259385,
+   "high52": 19.600000381469727,
+   "dist_52w_pct": -0.9,
+   "ad_pct": -0.023863759847857966,
+   "ad_divergence": false,
+   "hist_up": true,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 0.8208862279710699,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 11.73,
+    "swing_high": 19.6,
+    "depth": 0.023,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 16.6,
+     "50.0%": 15.67,
+     "61.8%": 14.74
+    },
+    "extensions": {
+     "127.2%": 21.74,
+     "161.8%": 24.46,
+     "200.0%": 27.47
+    }
+   },
+   "patterns": [],
+   "ext20": 1.50827671840268,
+   "bar_date": "2026-12-29",
+   "symbol": "AVPT",
+   "name": "AvePoint, Inc.",
+   "signal": "Watch",
+   "score": 50.0,
+   "parts": {
+    "trend": 25,
+    "momentum": 20,
+    "volume": 0,
+    "patterns": 5,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 19.63,
+    "stop": 18.43,
+    "stop_pct": 6.1,
+    "t1": 21.74,
+    "t2": 24.46,
+    "t3": 27.47,
+    "rr_t1": 1.76,
+    "rr_t2": 4.03,
+    "rr_t3": 6.55,
+    "target_basis": [
+     "Fibonacci 127.2%",
+     "Fibonacci 161.8%",
+     "Fibonacci 200.0%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 64"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD histogram rising"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +47 points against SPY"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 2,
+     "text": "within 5% of the 52-week high"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 50, needs 68",
+    "volume confirmation",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.1 and 1.9)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-02-25",
+     "days_to": 57,
+     "last_date": "2026-11-05",
+     "last_surprise_pct": 44.4
+    },
+    "news": {
+     "items": [
+      {
+       "title": "3 Software Stocks Riding Rising Demand For AI Compliance Tools",
+       "link": "https://finance.yahoo.com/technology/ai/articles/3-software-stocks-riding-rising-192012097.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "AvePoint (AVPT) Stock Could Be 26% Undervalued As Cash Flow Grows",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/avepoint-avpt-stock-could-26-032114013.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 11,
+       "sentiment": 0
+      },
+      {
+       "title": "Agentic AI Adoption: AvePoint CRO Taylor Davenport and Chief Strategy & Customer Officer Ali Rohani, Live at NYSE",
+       "link": "https://finance.yahoo.com/technology/ai/articles/agentic-ai-adoption-avepoint-cro-173403846.html",
+       "publisher": "Exec Edge",
+       "age_days": 15,
+       "sentiment": 0
+      },
+      {
+       "title": "AI Compliance Stocks Investors Are Watching Before Washington Tightens The Rulebook",
+       "link": "https://finance.yahoo.com/technology/ai/articles/ai-compliance-stocks-investors-watching-061316993.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 20,
+       "sentiment": 0
+      },
+      {
+       "title": "3 AI Stocks With Revenue Growth Over 14%",
+       "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-020848411.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 30,
+       "sentiment": 0
+      },
+      {
+       "title": "Is AvePoint, Inc. (NASDAQ:AVPT) an Emerging AI Infrastructure Play Under $25?",
+       "link": "https://finance.yahoo.com/technology/ai/articles/avepoint-inc-nasdaq-avpt-emerging-150103481.html",
+       "publisher": "Insider Monkey",
+       "age_days": 39,
+       "sentiment": 0
+      },
+      {
+       "title": "Is AvePoint (AVPT) Outperforming Other Computer and Technology Stocks This Year?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/avepoint-avpt-outperforming-other-computer-134004664.html",
+       "publisher": "Zacks",
+       "age_days": 44,
+       "sentiment": 0
+      },
+      {
+       "title": "5 Stocks Analysts Are Downgrading Right Now",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-analysts-downgrading-now-205623990.html",
+       "publisher": "Insider Monkey",
+       "age_days": 48,
+       "sentiment": 0
+      },
+      {
+       "title": "AvePoint (AVPT) Is Back In Focus, What Is Catching Investors' Attention?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/avepoint-avpt-back-focus-catching-021149194.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 53,
+       "sentiment": 0
+      },
+      {
+       "title": "AvePoint (AVPT) Stock Fair Value Edges Higher As Analysts Revisit AI And Security Demand",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/avepoint-avpt-stock-fair-value-221344123.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 54,
+       "sentiment": 0
+      },
+      {
+       "title": "Guidance Raise Could Be A Game Changer For AvePoint Stock (AVPT)",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/guidance-raise-could-game-changer-211327365.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 54,
+       "sentiment": 1
+      },
+      {
+       "title": "AvePoint (AVPT) Q3 2026 Earnings Call Transcript",
+       "link": "https://www.fool.com/earnings/call-transcripts/2026/11/06/avepoint-avpt-q3-2026-earnings-call-transcript/",
+       "publisher": "Motley Fool",
+       "age_days": 54,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 11,
+   "tier": 2
+  },
+  {
+   "close": 19.229999542236328,
+   "rsi": 56.99176767980235,
+   "macd": 0.41692574421833584,
+   "macd_sig": 0.4971257484803956,
+   "macd_hist": -0.08020000426205975,
+   "pctb": 0.5498989902416898,
+   "bw": 0.09686415013355884,
+   "sma20": 19.13749990463257,
+   "sma50": 17.82300001144409,
+   "sma200": 11.611425030231477,
+   "ema9": 19.06942052107984,
+   "ema21": 18.769277077414646,
+   "st": 17.044081447639023,
+   "chand_long": 18.01192106388407,
+   "atr": 0.8237806450569898,
+   "rvol": 0.4096535088232883,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 1.69,
+   "atr_pct": 4.283830809499797,
+   "avg_dollar_vol": 39840080.872449875,
+   "ret63": 0.40982397787475633,
+   "rs63": 0.44637199178425446,
+   "high52": 20.545000076293945,
+   "dist_52w_pct": -6.4,
+   "ad_pct": 0.17188903779162779,
+   "ad_divergence": false,
+   "hist_up": true,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 0.6644169513648093,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 7.51,
+    "swing_high": 20.55,
+    "depth": 0.101,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 15.57,
+     "50.0%": 14.03,
+     "61.8%": 12.49
+    },
+    "extensions": {
+     "127.2%": 24.09,
+     "161.8%": 28.6,
+     "200.0%": 33.58
+    }
+   },
+   "patterns": [],
+   "ext20": 0.11228673331765296,
+   "bar_date": "2026-12-29",
+   "symbol": "AMPL",
+   "name": "Amplitude, Inc.",
+   "signal": "Watch",
+   "score": 50.0,
+   "parts": {
+    "trend": 25,
+    "momentum": 16,
+    "volume": 6,
+    "patterns": 3,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 19.68,
+    "stop": 18.03,
+    "stop_pct": 8.37,
+    "t1": 20.55,
+    "t2": 24.09,
+    "t3": 28.6,
+    "rr_t1": 0.52,
+    "rr_t2": 2.68,
+    "rr_t3": 5.41,
+    "target_basis": [
+     "52-week high",
+     "Fibonacci 127.2%",
+     "Fibonacci 161.8%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 57"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD histogram rising"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +45 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day accumulation/distribution +0.17"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 50, needs 68",
+    "MACD above its signal line",
+    "volume confirmation",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.3 and 1.1)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-02-17",
+     "days_to": 49,
+     "last_date": "2026-11-04",
+     "last_surprise_pct": 33.3
+    },
+    "news": {
+     "items": [
+      {
+       "title": "Is Amplitude (AMPL) Trading At A Premium To Its Sales?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/amplitude-ampl-trading-premium-sales-070929759.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "AYI vs. AMPL: Which Stock Is the Better Value Option?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/ayi-vs-ampl-stock-better-154004452.html",
+       "publisher": "Zacks",
+       "age_days": 14,
+       "sentiment": 0
+      },
+      {
+       "title": "Amplitude reports gas-bearing reservoir at Nestor-1 well in Australia",
+       "link": "https://www.offshore-technology.com/news/amplitude-gas-reservoir-nestor-1-well-australia/",
+       "publisher": "Offshore Technology",
+       "age_days": 23,
+       "sentiment": 0
+      },
+      {
+       "title": "Amplitude (AMPL) Stock Looks Stretched On Sales Expectations",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/amplitude-ampl-stock-looks-stretched-011507335.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 28,
+       "sentiment": 0
+      },
+      {
+       "title": "CLMB vs. AMPL: Which Stock Is the Better Value Option?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/clmb-vs-ampl-stock-better-154002669.html",
+       "publisher": "Zacks",
+       "age_days": 34,
+       "sentiment": 0
+      },
+      {
+       "title": "Amplitude And 2 Other AI Stocks To Watch",
+       "link": "https://finance.yahoo.com/technology/ai/articles/amplitude-2-other-ai-stocks-010928274.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 37,
+       "sentiment": 0
+      },
+      {
+       "title": "Amplitude (AMPL) Surges on Quarterly Beat, Record Free Cash Flow, and Upgraded Outlook",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/amplitude-ampl-surges-quarterly-beat-162251761.html",
+       "publisher": "Insider Monkey",
+       "age_days": 40,
+       "sentiment": 1
+      },
+      {
+       "title": "This AI Play Vaults To Highs On Profit Surge, Nears Buy Point",
+       "link": "https://www.investors.com/research/ai-stock-amplitude-ampl-profit-surge-buy-point/?src=A00220&yptr=yahoo",
+       "publisher": "Investor's Business Daily",
+       "age_days": 49,
+       "sentiment": 1
+      },
+      {
+       "title": "What Will Decide Vertex Stock Over The Next Six Months?",
+       "link": "https://www.trefis.com/stock/vrtx/articles/624402/what-will-decide-vertex-stock-over-the-next-six-months/2026-11-11",
+       "publisher": "Trefis",
+       "age_days": 49,
+       "sentiment": 0
+      },
+      {
+       "title": "PSN vs. AMPL: Which Stock Should Value Investors Buy Now?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/psn-vs-ampl-stock-value-193809191.html",
+       "publisher": "Zacks",
+       "age_days": 50,
+       "sentiment": 0
+      },
+      {
+       "title": "Amplitude Inc (AMPL) Q3 2026 Earnings Call Highlights: Record Profitability, 25% Revenue ...",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/amplitude-inc-ampl-q3-2026-072839953.html",
+       "publisher": "GuruFocus.com",
+       "age_days": 53,
+       "sentiment": 1
+      },
+      {
+       "title": "Amplitude, Inc. Q3 2026 Earnings Call Summary",
+       "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-amplitude-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+       "publisher": "Moby",
+       "age_days": 54,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 12,
+   "tier": 2
+  },
+  {
+   "close": 476.5899963378906,
+   "rsi": 55.662026129377516,
+   "macd": 3.4496724122599858,
+   "macd_sig": 4.131539774613471,
+   "macd_hist": -0.6818673623534854,
+   "pctb": 0.5854521263653772,
+   "bw": 0.04865981232899536,
+   "sma20": 474.6165008544922,
+   "sma50": 463.61700256347655,
+   "sma200": 395.5939010620117,
+   "ema9": 473.7228870984944,
+   "ema21": 471.39575263349366,
+   "st": 448.7984685675998,
+   "chand_long": 457.4063455032153,
+   "atr": 9.698589118699863,
+   "rvol": 0.4827440412004114,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 0.37,
+   "atr_pct": 2.0349963686236925,
+   "avg_dollar_vol": 1240732135.9461975,
+   "ret63": 0.12498814998246632,
+   "rs63": 0.16153616389196446,
+   "high52": 488.5299987792969,
+   "dist_52w_pct": -2.4,
+   "ad_pct": 0.009839203051415038,
+   "ad_divergence": false,
+   "hist_up": true,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 0.629119032731577,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 353.95,
+    "swing_high": 488.53,
+    "depth": 0.089,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 437.12,
+     "50.0%": 421.24,
+     "61.8%": 405.36
+    },
+    "extensions": {
+     "127.2%": 525.14,
+     "161.8%": 571.7,
+     "200.0%": 623.11
+    }
+   },
+   "patterns": [],
+   "ext20": 0.20348273952479728,
+   "bar_date": "2026-12-29",
+   "symbol": "AMGN",
+   "name": "Amgen Inc.",
+   "signal": "Watch",
+   "score": 49.0,
+   "parts": {
+    "trend": 25,
+    "momentum": 16,
+    "volume": 0,
+    "patterns": 5,
+    "catalyst": 3.0
+   },
+   "plan": {
+    "entry": 479.16,
+    "stop": 459.77,
+    "stop_pct": 4.05,
+    "t1": 486.26,
+    "t2": 525.14,
+    "t3": 571.7,
+    "rr_t1": 0.37,
+    "rr_t2": 2.37,
+    "rr_t3": 4.77,
+    "target_basis": [
+     "swing highs x2",
+     "Fibonacci 127.2%",
+     "Fibonacci 161.8%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 56"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD histogram rising"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +16 points against SPY"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 2,
+     "text": "within 5% of the 52-week high"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 49, needs 68",
+    "MACD above its signal line",
+    "volume confirmation",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.5 and 2.7)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-02-02",
+     "days_to": 34,
+     "last_date": "2026-11-03",
+     "last_surprise_pct": 11.6
+    },
+    "news": {
+     "items": [
+      {
+       "title": "Is Amgen (AMGN) Reasonably Priced After Its $7.1B siRNA Deal?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/amgen-amgn-reasonably-priced-7-220532446.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "What Are Eli Lilly Stock Holders Overlooking?",
+       "link": "https://www.trefis.com/stock/lly/articles/639772/what-are-eli-lilly-stock-holders-overlooking/2026-12-29",
+       "publisher": "Trefis",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "Buying Regeneron Near Its High Is Not Paying Up",
+       "link": "https://www.trefis.com/stock/regn/articles/639852/buying-regeneron-near-its-high-is-not-paying-up/2026-12-29",
+       "publisher": "Trefis",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",
+       "link": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in",
+       "publisher": "Kiplinger",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "Bristol-Myers Stock: The Dividend Cushion Has Thinned",
+       "link": "https://www.trefis.com/stock/bmy/articles/639801/bristol-myers-stock-the-dividend-cushion-has-thinned/2026-12-29",
+       "publisher": "Trefis",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "Why Pfizer's Flat Sales Hide A Growing Business",
+       "link": "https://www.trefis.com/stock/pfe/articles/639802/why-pfizer-s-flat-sales-hide-a-growing-business/2026-12-29",
+       "publisher": "Trefis",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "AI model picks top 6 stocks to own in 2027",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/ai-model-picks-top-6-152932072.html",
+       "publisher": "Investing.com",
+       "age_days": 2,
+       "sentiment": 1
+      },
+      {
+       "title": "Weight-Loss Wars Heat Up Ahead Of 2027 — NVO, LLY, GPCR, ABBV And AMGN Lead Biotech’s Year-End Watchlist",
+       "link": "https://stocktwits.com/news-articles/markets/equity/weight-loss-wars-2027-nvo-lly-gpcr-abbv-amgn-biotech-year-end-watchlist/cNdMVdlRa9D",
+       "publisher": "Stocktwits",
+       "age_days": 2,
+       "sentiment": 0
+      },
+      {
+       "title": "Here is What to Know Beyond Why Amgen Inc. (AMGN) is a Trending Stock",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-amgen-inc-130002659.html",
+       "publisher": "Zacks",
+       "age_days": 2,
+       "sentiment": 0
+      },
+      {
+       "title": "FDA Decision Watch: All Eyes On Amgen, Cogent Heading Into 2027",
+       "link": "https://stocktwits.com/news-articles/markets/equity/fda-decision-watch-all-eyes-on-amgen-cogent-heading-into-2027/cNdMk9GRa9o",
+       "publisher": "Stocktwits",
+       "age_days": 2,
+       "sentiment": 0
+      },
+      {
+       "title": "The Zacks Analyst Blog Highlights Eli Lilly, AbbVie, Amgen, Biogen and Gilead",
+       "link": "https://finance.yahoo.com/healthcare/articles/zacks-analyst-blog-highlights-eli-061400376.html",
+       "publisher": "Zacks",
+       "age_days": 2,
+       "sentiment": 0
+      },
+      {
+       "title": "Amgen Is Up Nearly 50% This Year and Just Raised Its Dividend Another 4.8%",
+       "link": "https://247wallst.com/investing/2026/12/27/amgen-is-up-nearly-50-this-year-and-just-raised-its-dividend-another-4-8/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 3,
+       "sentiment": 1
+      }
+     ],
+     "net_3d": 2
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 3.0,
+    "summary": "news tone +2",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 13,
+   "tier": 3
+  },
+  {
+   "close": 122.0,
+   "rsi": 70.89643785926455,
+   "macd": 6.449398192857345,
+   "macd_sig": 5.942503979251688,
+   "macd_hist": 0.5068942136056567,
+   "pctb": 0.865149239799527,
+   "bw": 0.2625925887045169,
+   "sma20": 111.32550048828125,
+   "sma50": 97.97119979858398,
+   "sma200": 112.47290008544923,
+   "ema9": 116.92624083986712,
+   "ema21": 110.79712055233531,
+   "st": 106.4232535433246,
+   "chand_long": 107.36015460530133,
+   "atr": 4.779995413492305,
+   "rvol": 0.6668601413410933,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 4.02,
+   "atr_pct": 3.9180290274527088,
+   "avg_dollar_vol": 619028866.2186813,
+   "ret63": 0.12494240141126567,
+   "rs63": 0.1614904153207638,
+   "high52": 165.4499969482422,
+   "dist_52w_pct": -26.3,
+   "ad_pct": 0.19049840420600395,
+   "ad_divergence": false,
+   "hist_up": true,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 0.6668601413410933,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "down",
+    "swing_low": 77.37,
+    "swing_high": 131.08,
+    "depth": 0.831,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 97.89,
+     "50.0%": 104.23,
+     "61.8%": 110.56
+    },
+    "extensions": {
+     "127.2%": 145.69,
+     "161.8%": 164.27,
+     "200.0%": 184.79
+    }
+   },
+   "patterns": [],
+   "ext20": 2.233161036428667,
+   "bar_date": "2026-12-29",
+   "symbol": "AKAM",
+   "name": "Akamai Technologies, Inc.",
+   "signal": "Watch",
+   "score": 48.0,
+   "parts": {
+    "trend": 21,
+    "momentum": 18,
+    "volume": 6,
+    "patterns": 3,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 122.54,
+    "stop": 112.98,
+    "stop_pct": 7.8,
+    "t1": 127.75,
+    "t2": 131.08,
+    "t3": 145.69,
+    "rr_t1": 0.55,
+    "rr_t2": 0.89,
+    "rr_t3": 2.42,
+    "target_basis": [
+     "swing highs x2",
+     "swing high",
+     "Fibonacci 127.2%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "RSI 71"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD histogram rising"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +16 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day accumulation/distribution +0.19"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 48, needs 68",
+    "volume confirmation",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.6 and 0.9)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-02-18",
+     "days_to": 50,
+     "last_date": "2026-11-05",
+     "last_surprise_pct": 6.0
+    },
+    "news": {
+     "items": [
+      {
+       "title": "Cisco Stock Leads a Surprising Wall Street Shift for 2027",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-leads-surprising-wall-153232546.html",
+       "publisher": "GuruFocus.com",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Cloudflare's Speedup Is Real, The Price Is The Risk",
+       "link": "https://www.trefis.com/stock/net/articles/639719/cloudflare-s-speedup-is-real-the-price-is-the-risk/2026-12-29",
+       "publisher": "Trefis",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "LYFT vs. AKAM: Which Stock Is the Better Value Option?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/lyft-vs-akam-stock-better-154003578.html",
+       "publisher": "Zacks",
+       "age_days": 5,
+       "sentiment": 0
+      },
+      {
+       "title": "7 Big Funds Bought Akamai. It’s 28% Below Its High. Bargain or Trap?",
+       "link": "https://www.tikr.com/blog/7-big-funds-bought-akamai-its-34-below-its-high-bargain-or-trap?ref=yahoofinance&tlnk=yf-261222-v4xvj87f",
+       "publisher": "TIKR",
+       "age_days": 8,
+       "sentiment": 0
+      },
+      {
+       "title": "Is Akamai Technologies Stock Outperforming the S&P 500?",
+       "link": "https://www.barchart.com/story/news/9391088/is-akamai-technologies-stock-outperforming-the-s-p-500",
+       "publisher": "Barchart",
+       "age_days": 8,
+       "sentiment": 0
+      },
+      {
+       "title": "As AI creates a cybersecurity nightmare for companies, these stocks could make a fortune: BofA",
+       "link": "https://finance.yahoo.com/markets/stocks/article/as-ai-creates-a-cybersecurity-nightmare-for-companies-these-stocks-could-make-a-fortune-bofa-192003447.html",
+       "publisher": "Yahoo Finance",
+       "age_days": 9,
+       "sentiment": 0
+      },
+      {
+       "title": "Oracle's $70 Billion AI Spending Plan Faces a New Test",
+       "link": "https://finance.yahoo.com/technology/ai/articles/oracles-70-billion-ai-spending-140232876.html",
+       "publisher": "GuruFocus.com",
+       "age_days": 9,
+       "sentiment": 0
+      },
+      {
+       "title": "Oracle Stock and 2 AI Cloud Shares Facing the Next Cybersecurity Spending Wave",
+       "link": "https://finance.yahoo.com/technology/ai/articles/oracle-stock-2-ai-cloud-091238528.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 9,
+       "sentiment": 0
+      },
+      {
+       "title": "A Congressman’s Family Bought Akamai Stock Weeks Before the Cyber Rally",
+       "link": "https://247wallst.com/investing/2026/12/20/a-congressmans-family-bought-akamai-stock-weeks-before-the-cyber-rally/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 10,
+       "sentiment": 0
+      },
+      {
+       "title": "What Did Cloudflare Tell You Before Its Stock Ran?",
+       "link": "https://www.trefis.com/stock/net/articles/636332/what-did-cloudflare-tell-you-before-its-stock-ran/2026-12-18",
+       "publisher": "Trefis",
+       "age_days": 12,
+       "sentiment": 0
+      },
+      {
+       "title": "Morgan Stanley spots rare entry point in AI cloud stock",
+       "link": "https://www.thestreet.com/investing/stocks/akam-akamai-technologies-stock-morgan-stanley-stock-price-target-after-2-5b-convertible-raise",
+       "publisher": "TheStreet",
+       "age_days": 12,
+       "sentiment": 0
+      },
+      {
+       "title": "Micron downgraded, Dollar General upgraded: Wall Street's top analyst calls",
+       "link": "https://finance.yahoo.com/news/amd-under-armour-downgraded-wall-133533194.html",
+       "publisher": "The Fly",
+       "age_days": 13,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 14,
+   "tier": 3
+  },
+  {
+   "close": 66.76000213623047,
+   "rsi": 72.04397385077053,
+   "macd": 5.082276151871419,
+   "macd_sig": 4.532152437456238,
+   "macd_hist": 0.5501237144151805,
+   "pctb": 0.7565783198778102,
+   "bw": 0.5139965331275321,
+   "sma20": 58.981500244140626,
+   "sma50": 51.27319999694824,
+   "sma200": 44.68045004844666,
+   "ema9": 64.95990088588228,
+   "ema21": 60.083992396559836,
+   "st": 59.641373097708836,
+   "chand_long": 63.048615232477275,
+   "atr": 2.4310221210958995,
+   "rvol": 0.4379040391912012,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": -0.12,
+   "atr_pct": 3.641435055881448,
+   "avg_dollar_vol": 157923209.11140442,
+   "ret63": 0.6362745927600224,
+   "rs63": 0.6728226066695205,
+   "high52": 69.94000244140625,
+   "dist_52w_pct": -4.5,
+   "ad_pct": 0.22255847669868306,
+   "ad_divergence": false,
+   "hist_up": false,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 0.5951825083335286,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 38.98,
+    "swing_high": 69.94,
+    "depth": 0.103,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 58.11,
+     "50.0%": 54.46,
+     "61.8%": 50.81
+    },
+    "extensions": {
+     "127.2%": 78.36,
+     "161.8%": 89.07,
+     "200.0%": 100.9
+    }
+   },
+   "patterns": [],
+   "ext20": 3.1996837151705186,
+   "bar_date": "2026-12-29",
+   "symbol": "ALKS",
+   "name": "Alkermes plc",
+   "signal": "Watch",
+   "score": 48.0,
+   "parts": {
+    "trend": 25,
+    "momentum": 16,
+    "volume": 6,
+    "patterns": 1,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 70.06,
+    "stop": 65.2,
+    "stop_pct": 6.94,
+    "t1": 78.36,
+    "t2": 89.07,
+    "t3": 100.9,
+    "rr_t1": 1.71,
+    "rr_t2": 3.91,
+    "rr_t3": 6.34,
+    "target_basis": [
+     "Fibonacci 127.2%",
+     "Fibonacci 161.8%",
+     "Fibonacci 200.0%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "RSI 72"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +67 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day accumulation/distribution +0.22"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 2,
+     "text": "within 5% of the 52-week high"
+    },
+    {
+     "cat": "Patterns",
+     "pts": -4,
+     "text": "stretched 3.2 ATR above the 20-day average"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 48, needs 68",
+    "volume confirmation",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.9 and 3.1)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-02-24",
+     "days_to": 56,
+     "last_date": "2026-11-03",
+     "last_surprise_pct": 128.0
+    },
+    "news": {
+     "items": [
+      {
+       "title": "4 Drug, Biotech Stocks Surging More Than 50% in 2026 With Room to Grow",
+       "link": "https://finance.yahoo.com/healthcare/articles/4-drug-biotech-stocks-surging-132100276.html",
+       "publisher": "Zacks",
+       "age_days": 6,
+       "sentiment": 0
+      },
+      {
+       "title": "Wells Fargo Names Top Biotech Picks for 2027",
+       "link": "https://finance.yahoo.com/healthcare/articles/wells-fargo-names-top-biotech-185852841.html",
+       "publisher": "Investing.com",
+       "age_days": 8,
+       "sentiment": 1
+      },
+      {
+       "title": "Verizon Upgraded, Hilton Downgraded: Updated Rankings on Top Blue-Chip Stocks",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/verizon-upgraded-hilton-downgraded-updated-162935417.html",
+       "publisher": "InvestorPlace",
+       "age_days": 9,
+       "sentiment": 0
+      },
+      {
+       "title": "ALKS' Alixorexton Meets Goal in Idiopathic Hypersomnia Study, Stock Up",
+       "link": "https://finance.yahoo.com/healthcare/articles/alks-alixorexton-meets-goal-idiopathic-145700118.html",
+       "publisher": "Zacks",
+       "age_days": 13,
+       "sentiment": 0
+      },
+      {
+       "title": "What Sent Alkermes Stock Higher?",
+       "link": "https://www.trefis.com/stock/alks/articles/635856/what-sent-alkermes-stock-higher/2026-12-17",
+       "publisher": "Trefis",
+       "age_days": 13,
+       "sentiment": 0
+      },
+      {
+       "title": "Alkermes (ALKS) Stock Gets Fair Value Bump As Orexin 2 Optimism Builds",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/alkermes-alks-stock-gets-fair-120928094.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 13,
+       "sentiment": 0
+      },
+      {
+       "title": "Alkermes’ Phase II sleep disorder win marks “turning point” for orexin class",
+       "link": "https://www.clinicaltrialsarena.com/news/alkermes-alixorexton-phase-ii-vibrance-3-idiopathic-hypersomnia/",
+       "publisher": "Clinical Trials Arena",
+       "age_days": 13,
+       "sentiment": 1
+      },
+      {
+       "title": "Alkermes (ALKS) Stock May Be Reasonable Following Positive Sleep Trial News",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/alkermes-alks-stock-may-reasonable-051021388.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 13,
+       "sentiment": 0
+      },
+      {
+       "title": "Alkermes (ALKS) Stock Reaches Heights Not Seen in Years",
+       "link": "https://finance.yahoo.com/healthcare/articles/alkermes-alks-stock-reaches-heights-040944344.html",
+       "publisher": "Insider Monkey",
+       "age_days": 13,
+       "sentiment": 0
+      },
+      {
+       "title": "ALKS Stock Clocks Best Day In Over 10 Years After ‘Outstanding’ Mid-Stage Sleep Disorder Trial Data",
+       "link": "https://stocktwits.com/news-articles/markets/equity/alks-stock-clocks-best-day-in-over-10-years-after-outstanding-mid-stage-sleep-disorder-trial-data/cNdGVO6RacR",
+       "publisher": "Stocktwits",
+       "age_days": 14,
+       "sentiment": 0
+      },
+      {
+       "title": "Is Alkermes (ALKS) Undervalued As Alixorexton Phase 2 Data Supports A Phase 3 Trial?",
+       "link": "https://finance.yahoo.com/healthcare/articles/alkermes-alks-undervalued-alixorexton-phase-211211585.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 14,
+       "sentiment": 0
+      },
+      {
+       "title": "Sector Update: Healthcare Stocks Advance Late Afternoon",
+       "link": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-afternoon-205101479.html",
+       "publisher": "MT Newswires",
+       "age_days": 14,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Stretched 3.2 ATR above the 20-day average",
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 15,
+   "tier": 3
+  },
+  {
+   "close": 73.25,
+   "rsi": 63.462648777585464,
+   "macd": 3.4240765204176,
+   "macd_sig": 3.1898129240317976,
+   "macd_hist": 0.2342635963858024,
+   "pctb": 0.7085891688344754,
+   "bw": 0.2469248254675873,
+   "sma20": 69.66199989318848,
+   "sma50": 63.25840011596679,
+   "sma200": 66.83284046173095,
+   "ema9": 73.03645947625515,
+   "ema21": 69.77884519358187,
+   "st": 65.96413330644623,
+   "chand_long": 67.09922374202486,
+   "atr": 2.7532320170037,
+   "rvol": 0.4241585002130379,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": -1.0,
+   "atr_pct": 3.758678521506757,
+   "avg_dollar_vol": 31480200.998916626,
+   "ret63": 0.08582865392982253,
+   "rs63": 0.12237666783932066,
+   "high52": 94.45999908447266,
+   "dist_52w_pct": -22.5,
+   "ad_pct": 0.17754231566291365,
+   "ad_divergence": false,
+   "hist_up": false,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 0.41713936643686184,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "down",
+    "swing_low": 52.0,
+    "swing_high": 94.46,
+    "depth": 0.5,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 68.22,
+     "50.0%": 73.23,
+     "61.8%": 78.24
+    },
+    "extensions": {
+     "127.2%": 106.01,
+     "161.8%": 120.7,
+     "200.0%": 136.92
+    }
+   },
+   "patterns": [],
+   "ext20": 1.303195693153491,
+   "bar_date": "2026-12-29",
+   "symbol": "ATRO",
+   "name": "Astronics Corporation",
+   "signal": "Watch",
+   "score": 48.0,
+   "parts": {
+    "trend": 21,
+    "momentum": 18,
+    "volume": 6,
+    "patterns": 3,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 76.08,
+    "stop": 70.57,
+    "stop_pct": 7.24,
+    "t1": 77.71,
+    "t2": 88.72,
+    "t3": 94.46,
+    "rr_t1": 0.3,
+    "rr_t2": 2.3,
+    "rr_t3": 3.34,
+    "target_basis": [
+     "swing high",
+     "swing high",
+     "52-week high"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 63"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +12 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day accumulation/distribution +0.18"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 48, needs 68",
+    "volume confirmation",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.5 and 0.9)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-03-04",
+     "days_to": 64,
+     "last_date": "2026-11-10",
+     "last_surprise_pct": 12.5
+    },
+    "news": {
+     "items": [
+      {
+       "title": "What Did Howmet Do That RTX Stock Did Not?",
+       "link": "https://www.trefis.com/stock/rtx/articles/638307/what-did-howmet-do-that-rtx-stock-did-not/2026-12-24",
+       "publisher": "Trefis",
+       "age_days": 6,
+       "sentiment": 0
+      },
+      {
+       "title": "Has Astronics (ATRO) Outpaced Other Aerospace Stocks This Year?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/astronics-atro-outpaced-other-aerospace-134003382.html",
+       "publisher": "Zacks",
+       "age_days": 13,
+       "sentiment": 0
+      },
+      {
+       "title": "How Court Win Will Impact Astronics Stock Investors",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/court-win-impact-astronics-stock-021102991.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 13,
+       "sentiment": 1
+      },
+      {
+       "title": "Astronics stock rises after $100M share buyback authorization",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/astronics-stock-rises-100m-share-154122258.html",
+       "publisher": "Investing.com",
+       "age_days": 20,
+       "sentiment": 1
+      },
+      {
+       "title": "Why Is Astronics (ATRO) Up 9.3% Since Last Earnings Report?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/why-astronics-atro-9-3-153004450.html",
+       "publisher": "Zacks",
+       "age_days": 20,
+       "sentiment": 0
+      },
+      {
+       "title": "Astronics (ATRO) Stock Looks Near Fair Value After Its Huge Five Year Run",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/astronics-atro-stock-looks-near-001529637.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 28,
+       "sentiment": 0
+      },
+      {
+       "title": "How Astronics' BETA Deal Could Expand Its Aircraft Power Opportunity",
+       "link": "https://finance.yahoo.com/technology/articles/astronics-beta-deal-could-expand-131000400.html",
+       "publisher": "Zacks",
+       "age_days": 30,
+       "sentiment": 1
+      },
+      {
+       "title": "Is Astronics Stock Worth Buying as Growth Improves but Risks Persist?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/astronics-stock-worth-buying-growth-130700578.html",
+       "publisher": "Zacks",
+       "age_days": 30,
+       "sentiment": 0
+      },
+      {
+       "title": "Why Astronics Fell 18.5% in 3 Months and What Investors Should Watch",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/why-astronics-fell-18-5-130400709.html",
+       "publisher": "Zacks",
+       "age_days": 30,
+       "sentiment": 0
+      },
+      {
+       "title": "Astronics: 3 Key Takeaways for Long-Term Investors",
+       "link": "https://www.fool.com/earnings/takeaways/2026/11/25/astronics-3-key-takeaways-for-long-term-investors/",
+       "publisher": "Motley Fool",
+       "age_days": 34,
+       "sentiment": 0
+      },
+      {
+       "title": "Astronics (ATRO) Signs BETA Deal, Is The Stock Still Cheap?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/astronics-atro-signs-beta-deal-200950686.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 41,
+       "sentiment": 0
+      },
+      {
+       "title": "Is Honeywell Aerospace Stock Really Expensive?",
+       "link": "https://www.trefis.com/stock/hona/articles/624674/is-honeywell-aerospace-stock-really-expensive/2026-11-12",
+       "publisher": "Trefis",
+       "age_days": 48,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 16,
+   "tier": 3
+  },
+  {
+   "close": 3.2899999618530273,
+   "rsi": 58.19940459767527,
+   "macd": 0.1797290063170922,
+   "macd_sig": 0.21130543129310309,
+   "macd_hist": -0.031576424976010875,
+   "pctb": 0.6021414322967027,
+   "bw": 0.21594109955750027,
+   "sma20": 3.218999981880188,
+   "sma50": 2.675099992752075,
+   "sma200": 2.1920499950647354,
+   "ema9": 3.2813916249618793,
+   "ema21": 3.14559060472791,
+   "st": 2.658186721419418,
+   "chand_long": 2.9255925898857327,
+   "atr": 0.22407447823781337,
+   "rvol": 0.6790999686983614,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 0.3,
+   "atr_pct": 6.810774493492938,
+   "avg_dollar_vol": 8823415.632619858,
+   "ret63": 0.7593582638843601,
+   "rs63": 0.7959062777938583,
+   "high52": 3.5999999046325684,
+   "dist_52w_pct": -8.6,
+   "ad_pct": 0.20694417094402007,
+   "ad_divergence": false,
+   "hist_up": false,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 0.6790999686983614,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 1.37,
+    "swing_high": 3.6,
+    "depth": 0.139,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 2.75,
+     "50.0%": 2.48,
+     "61.8%": 2.22
+    },
+    "extensions": {
+     "127.2%": 4.21,
+     "161.8%": 4.98,
+     "200.0%": 5.83
+    }
+   },
+   "patterns": [],
+   "ext20": 0.3168588432346413,
+   "bar_date": "2026-12-29",
+   "symbol": "ALEC",
+   "name": "Alector, Inc.",
+   "signal": "Watch",
+   "score": 48.0,
+   "parts": {
+    "trend": 25,
+    "momentum": 14,
+    "volume": 6,
+    "patterns": 3,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 3.61,
+    "stop": 3.16,
+    "stop_pct": 12.41,
+    "t1": 4.21,
+    "t2": 4.98,
+    "t3": 5.83,
+    "rr_t1": 1.34,
+    "rr_t2": 3.05,
+    "rr_t3": 4.95,
+    "target_basis": [
+     "Fibonacci 127.2%",
+     "Fibonacci 161.8%",
+     "Fibonacci 200.0%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 58"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +80 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day accumulation/distribution +0.21"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 48, needs 68",
+    "MACD above its signal line",
+    "volume confirmation",
+    "reward/risk of 1 to T1 and 2 to T2 (now 1.0 and 3.4)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-02-25",
+     "days_to": 57,
+     "last_date": "2026-11-05",
+     "last_surprise_pct": 1750.0
+    },
+    "news": {
+     "items": [
+      {
+       "title": "Alector (ALEC) Upgraded to Buy: Here's Why",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/alector-alec-upgraded-buy-heres-160004907.html",
+       "publisher": "Zacks",
+       "age_days": 8,
+       "sentiment": 1
+      },
+      {
+       "title": "Alector (ALEC) is a Great Momentum Stock: Should You Buy?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/alector-alec-great-momentum-stock-160003829.html",
+       "publisher": "Zacks",
+       "age_days": 8,
+       "sentiment": 0
+      },
+      {
+       "title": "ALEC or ILMN: Which Is the Better Value Stock Right Now?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/alec-ilmn-better-value-stock-154003583.html",
+       "publisher": "Zacks",
+       "age_days": 13,
+       "sentiment": 0
+      },
+      {
+       "title": "This Red-Hot Penny Stock Has Surged Nearly 150% in Just the Past Year",
+       "link": "https://www.barchart.com/story/news/9244831/this-red-hot-penny-stock-has-surged-nearly-150-in-just-the-past-year",
+       "publisher": "Barchart",
+       "age_days": 19,
+       "sentiment": 0
+      },
+      {
+       "title": "5 Top-Ranked Stocks Likely to Deliver Earnings Beats",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/5-top-ranked-stocks-likely-124700204.html",
+       "publisher": "Zacks",
+       "age_days": 19,
+       "sentiment": 1
+      },
+      {
+       "title": "The Bet Alector Holders Made Before A 139% Jump",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/bet-alector-holders-made-139-221048094.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 20,
+       "sentiment": 1
+      },
+      {
+       "title": "Is Alector (ALEC) Stock Outpacing Its Medical Peers This Year?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/alector-alec-stock-outpacing-medical-134003266.html",
+       "publisher": "Zacks",
+       "age_days": 23,
+       "sentiment": 0
+      },
+      {
+       "title": "Alector, Inc. (ALEC) Soars to 52-Week High, Time to Cash Out?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/alector-inc-alec-soars-52-131505103.html",
+       "publisher": "Zacks",
+       "age_days": 23,
+       "sentiment": 1
+      },
+      {
+       "title": "Missed Alector's 82% Gain? Here's What Investors Got Right",
+       "link": "https://finance.yahoo.com/healthcare/articles/missed-alectors-82-gain-heres-070630646.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 37,
+       "sentiment": -1
+      },
+      {
+       "title": "Alector (ALEC) Stock Sees Fair Value Lift As Analysts Split On Genentech Deal",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/alector-alec-stock-sees-fair-232026987.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 44,
+       "sentiment": 0
+      },
+      {
+       "title": "IQVIA Stock Jumps 59% in 6 Months: Here's What You Should Know",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/iqvia-stock-jumps-59-6-141200371.html",
+       "publisher": "Zacks",
+       "age_days": 47,
+       "sentiment": 1
+      },
+      {
+       "title": "Are Medical Stocks Lagging  Alector (ALEC) This Year?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/medical-stocks-lagging-alector-alec-200711701.html",
+       "publisher": "Zacks",
+       "age_days": 49,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Very volatile: average daily range 6.8%",
+    "Wide stop: 12.4% below entry",
+    "Price below $5",
+    "Thin trading: $8.8M a day",
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 17,
+   "tier": 3
+  },
+  {
+   "close": 25.09000015258789,
+   "rsi": 55.91479355832286,
+   "macd": 1.6253150241721954,
+   "macd_sig": 1.5318588505388324,
+   "macd_hist": 0.093456173633363,
+   "pctb": 0.6320636861651312,
+   "bw": 0.4571456698891236,
+   "sma20": 23.661499977111816,
+   "sma50": 20.378000087738037,
+   "sma200": 20.327750012874603,
+   "ema9": 25.232933104527326,
+   "ema21": 23.73267514484208,
+   "st": 18.37428534907555,
+   "chand_long": 20.297870377139127,
+   "atr": 3.0006274132856605,
+   "rvol": 3.411029411764706,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": -3.02,
+   "atr_pct": 11.959455540203187,
+   "avg_dollar_vol": 4038350.3840668676,
+   "ret63": 0.7261782191937931,
+   "rs63": 0.7627262331032912,
+   "high52": 43.95000076293945,
+   "dist_52w_pct": -42.9,
+   "ad_pct": 0.3978895760374427,
+   "ad_divergence": false,
+   "hist_up": false,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 3.1684178312761397,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 5.1,
+    "swing_high": 29.7,
+    "depth": 0.187,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 20.3,
+     "50.0%": 17.4,
+     "61.8%": 14.5
+    },
+    "extensions": {
+     "127.2%": 36.39,
+     "161.8%": 44.9,
+     "200.0%": 54.3
+    }
+   },
+   "patterns": [],
+   "ext20": 0.47606716153801953,
+   "bar_date": "2026-12-29",
+   "symbol": "AVRX",
+   "name": "Avere Therapeutics, Inc.",
+   "signal": "Watch",
+   "score": 48.0,
+   "parts": {
+    "trend": 25,
+    "momentum": 18,
+    "volume": 2,
+    "patterns": 3,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 29.15,
+    "stop": 23.15,
+    "stop_pct": 20.59,
+    "t1": 33.01,
+    "t2": 36.39,
+    "t3": 40.5,
+    "rr_t1": 0.64,
+    "rr_t2": 1.21,
+    "rr_t3": 1.89,
+    "target_basis": [
+     "swing highs x2",
+     "Fibonacci 127.2%",
+     "swing high"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 56"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +76 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": -4,
+     "text": "down day on 3.4x volume"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day accumulation/distribution +0.40"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 48, needs 68",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.3 and 0.9)"
+   ],
+   "catalysts": {
+    "earnings": {},
+    "news": {
+     "items": [
+      {
+       "title": "Is Avere Therapeutics (AVRX) Trading At A Premium After Analyst Support?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/avere-therapeutics-avrx-trading-premium-100830711.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 10,
+       "sentiment": 0
+      },
+      {
+       "title": "Avere Therapeutics (AVRX) Tests Fair Value After Massive Shelf Filings And A Sharp Rebound",
+       "link": "https://finance.yahoo.com/healthcare/articles/avere-therapeutics-avrx-tests-fair-051459945.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 10,
+       "sentiment": 0
+      },
+      {
+       "title": "Avere Therapeutics wins UBS backing on $10B-plus potential for weekly pill",
+       "link": "https://www.proactiveinvestors.com/companies/news/1103703/avere-therapeutics-wins-ubs-backing-on-10b-plus-potential-for-weekly-pill-1103703.html",
+       "publisher": "Proactive",
+       "age_days": 14,
+       "sentiment": 1
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Very volatile: average daily range 12.0%",
+    "Wide stop: 20.6% below entry",
+    "Thin trading: $4.0M a day",
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 18,
+   "tier": 3
+  },
+  {
+   "close": 46.70000076293945,
+   "rsi": 69.72243588637713,
+   "macd": 0.5016528716538815,
+   "macd_sig": 0.6994278764630307,
+   "macd_hist": -0.19777500480914922,
+   "pctb": 0.8171660811595893,
+   "bw": 0.004936315579186992,
+   "sma20": 46.62700004577637,
+   "sma50": 46.001399993896484,
+   "sma200": 29.900624961853026,
+   "ema9": 46.65396255916979,
+   "ema21": 46.419712532215605,
+   "st": 46.10402931996037,
+   "chand_long": 45.566915480675256,
+   "atr": 0.24498465763354402,
+   "rvol": 0.7816668819307342,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 0.11,
+   "atr_pct": 0.524592406062573,
+   "avg_dollar_vol": 124844317.18296051,
+   "ret63": 1.0172786839080001,
+   "rs63": 1.0538266978174984,
+   "high52": 46.810001373291016,
+   "dist_52w_pct": -0.2,
+   "ad_pct": 0.06636358800872132,
+   "ad_divergence": false,
+   "hist_up": true,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 0.7816668819307342,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 20.93,
+    "swing_high": 46.81,
+    "depth": 0.004,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 36.92,
+     "50.0%": 33.87,
+     "61.8%": 30.82
+    },
+    "extensions": {
+     "127.2%": 53.85,
+     "161.8%": 62.8,
+     "200.0%": 72.69
+    }
+   },
+   "patterns": [
+    {
+     "date": "2026-12-23",
+     "bars_ago": 3,
+     "type": "Upthrust",
+     "bias": "bearish",
+     "level": 46.75,
+     "detail": "pushed above 46.75 and closed below it the same day"
+    }
+   ],
+   "ext20": 0.2979807709929327,
+   "bar_date": "2026-12-29",
+   "symbol": "BRZE",
+   "name": "Braze, Inc.",
+   "signal": "Watch",
+   "score": 47.0,
+   "parts": {
+    "trend": 25,
+    "momentum": 16,
+    "volume": 3,
+    "patterns": -3,
+    "catalyst": 6.0
+   },
+   "plan": {
+    "entry": 46.79,
+    "stop": 46.49,
+    "stop_pct": 0.64,
+    "t1": 53.85,
+    "t2": 62.8,
+    "t3": 72.69,
+    "rr_t1": 23.39,
+    "rr_t2": 53.05,
+    "rr_t3": 85.83,
+    "target_basis": [
+     "Fibonacci 127.2%",
+     "Fibonacci 161.8%",
+     "Fibonacci 200.0%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 70"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD histogram rising"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +105 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 3,
+     "text": "20-day accumulation/distribution +0.07"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 2,
+     "text": "within 5% of the 52-week high"
+    },
+    {
+     "cat": "Patterns",
+     "pts": -8,
+     "text": "upthrust or false breakout"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 47, needs 68",
+    "MACD above its signal line",
+    "volume confirmation",
+    "no upthrust or false breakout",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.2 and 14.6)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-03-24",
+     "days_to": 84,
+     "last_date": "2026-12-08",
+     "last_surprise_pct": 21.4
+    },
+    "news": {
+     "items": [
+      {
+       "title": "BR or BRZE: Which Is the Better Value Stock Right Now?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/br-brze-better-value-stock-154002465.html",
+       "publisher": "Zacks",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "Zeta's Long-Standing Customers Spend More: Can the Trend Last?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/zetas-long-standing-customers-spend-171400089.html",
+       "publisher": "Zacks",
+       "age_days": 6,
+       "sentiment": 0
+      },
+      {
+       "title": "Arista Networks vs. Salesforce: Which Tech Stock Is Enjoying the Better Revenue Trend?",
+       "link": "https://www.fool.com/coverage/charts/2026/12/21/arista-networks-vs-salesforce-which-tech-stock-is-enjoying-the-better-revenue-trend/",
+       "publisher": "Motley Fool",
+       "age_days": 9,
+       "sentiment": 0
+      },
+      {
+       "title": "If Anthropic Keeps Growing, Some Software Stocks Will Be “Basically Zero,” per Josh Brown. Is Salesforce One?",
+       "link": "https://www.tikr.com/blog/if-anthropic-keeps-growing-some-software-stocks-will-be-basically-zero-per-josh-brown-is-salesforce-one?ref=yahoofinance&tlnk=yf-261218-29c4c474",
+       "publisher": "TIKR",
+       "age_days": 12,
+       "sentiment": 0
+      },
+      {
+       "title": "Braze (BRZE) Stock Could Be Undervalued On Its 44% Run",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/braze-brze-stock-could-undervalued-011601205.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 20,
+       "sentiment": 0
+      },
+      {
+       "title": "Braze revenue grows 24% as Salesforce takeover offer puts focus on deal completion, UBS says",
+       "link": "https://www.proactiveinvestors.com/companies/news/1103271/braze-revenue-grows-24-as-salesforce-takeover-offer-puts-focus-on-deal-completion-ubs-says-1103271.html",
+       "publisher": "Proactive",
+       "age_days": 21,
+       "sentiment": 0
+      },
+      {
+       "title": "Braze earnings analysis: questions answered and next catalysts",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/braze-earnings-analysis-questions-answered-202618188.html",
+       "publisher": "Investing.com",
+       "age_days": 21,
+       "sentiment": 0
+      },
+      {
+       "title": "Braze (BRZE) Q3 Earnings: Taking a Look at Key Metrics Versus Estimates",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/braze-brze-q3-earnings-taking-220001464.html",
+       "publisher": "Zacks",
+       "age_days": 22,
+       "sentiment": 0
+      },
+      {
+       "title": "Braze beats Q3 estimates but stock stays flat after recent run",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/braze-beats-q3-estimates-stock-215231440.html",
+       "publisher": "Investing.com",
+       "age_days": 22,
+       "sentiment": 1
+      },
+      {
+       "title": "Braze, Inc. (BRZE) Q3 Earnings and Revenues Surpass Estimates",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/braze-inc-brze-q3-earnings-213502479.html",
+       "publisher": "Zacks",
+       "age_days": 22,
+       "sentiment": 0
+      },
+      {
+       "title": "ZETA's Super-Scaled Customer Count Hits 212: More Growth Ahead?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/zetas-super-scaled-customer-count-162100032.html",
+       "publisher": "Zacks",
+       "age_days": 26,
+       "sentiment": 0
+      },
+      {
+       "title": "SentinelOne (S) Q3 Earnings and Revenues Surpass Estimates",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-q3-earnings-revenues-surpass-212002130.html",
+       "publisher": "Zacks",
+       "age_days": 27,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 6.0,
+    "summary": "EPS surprise +21%",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 19,
+   "tier": 3
+  },
+  {
+   "close": 29.760000228881836,
+   "rsi": 57.46004859772745,
+   "macd": 0.6118376110488342,
+   "macd_sig": 0.5599068415909401,
+   "macd_hist": 0.0519307694578941,
+   "pctb": 0.7244619751478639,
+   "bw": 0.1461866616228994,
+   "sma20": 28.814500045776366,
+   "sma50": 27.696399955749513,
+   "sma200": 27.504449987411498,
+   "ema9": 29.535490919114572,
+   "ema21": 28.951182729778306,
+   "st": 26.985491689043734,
+   "chand_long": 27.296524215440325,
+   "atr": 1.2974135366704533,
+   "rvol": 1.4853479853479854,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 2.37,
+   "atr_pct": 4.3595884633472695,
+   "avg_dollar_vol": 3287012.0113754272,
+   "ret63": 0.06590258408165917,
+   "rs63": 0.1024505979911573,
+   "high52": 33.40999984741211,
+   "dist_52w_pct": -10.9,
+   "ad_pct": 0.28167676229654537,
+   "ad_divergence": false,
+   "hist_up": false,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 1.4853479853479854,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 22.75,
+    "swing_high": 33.41,
+    "depth": 0.342,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 29.34,
+     "50.0%": 28.08,
+     "61.8%": 26.82
+    },
+    "extensions": {
+     "127.2%": 36.31,
+     "161.8%": 40.0,
+     "200.0%": 44.07
+    }
+   },
+   "patterns": [
+    {
+     "date": "2026-12-23",
+     "bars_ago": 3,
+     "type": "Upthrust",
+     "bias": "bearish",
+     "level": 31.0,
+     "detail": "pushed above 31.00 and closed below it the same day"
+    }
+   ],
+   "ext20": 0.7287577602526812,
+   "bar_date": "2026-12-29",
+   "symbol": "ATNI",
+   "name": "ATN International, Inc.",
+   "signal": "Watch",
+   "score": 47.0,
+   "parts": {
+    "trend": 25,
+    "momentum": 18,
+    "volume": 9,
+    "patterns": -5,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 31.14,
+    "stop": 28.55,
+    "stop_pct": 8.33,
+    "t1": 33.41,
+    "t2": 36.31,
+    "t3": 40.0,
+    "rr_t1": 0.87,
+    "rr_t2": 1.99,
+    "rr_t3": 3.41,
+    "target_basis": [
+     "52-week high",
+     "Fibonacci 127.2%",
+     "Fibonacci 161.8%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 57"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +10 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 3,
+     "text": "up day on 1.5x volume"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day accumulation/distribution +0.28"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    },
+    {
+     "cat": "Patterns",
+     "pts": -8,
+     "text": "upthrust or false breakout"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 47, needs 68",
+    "no upthrust or false breakout",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.5 and 1.5)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-03-10",
+     "days_to": 70,
+     "last_date": "2026-11-04",
+     "last_surprise_pct": 652.6
+    },
+    "news": {
+     "items": [
+      {
+       "title": "What ATN International (ATNI) Shareholders Got Right",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/atn-international-atni-shareholders-got-080456884.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 2,
+       "sentiment": 0
+      },
+      {
+       "title": "The Bet ATN International Holders Made",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/bet-atn-international-holders-made-091205640.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 19,
+       "sentiment": 0
+      },
+      {
+       "title": "Missed ATN International's Rally? Here's The Bet Holders Made",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/missed-atn-internationals-rally-heres-151227031.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 45,
+       "sentiment": -1
+      },
+      {
+       "title": "ATN International Inc (ATNI) (Q3 2026) Earnings Call Highlights: Raised EBITDA Outlook, Strong ...",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/atn-international-inc-atni-q3-231359716.html",
+       "publisher": "GuruFocus.com",
+       "age_days": 55,
+       "sentiment": 1
+      },
+      {
+       "title": "ATN Intl (ATNI) Q3 2026 Earnings Call Transcript",
+       "link": "https://www.fool.com/earnings/call-transcripts/2026/11/05/atn-intl-atni-q3-2026-earnings-call-transcript/",
+       "publisher": "Motley Fool",
+       "age_days": 55,
+       "sentiment": 0
+      },
+      {
+       "title": "What ATN International (ATNI) Said on Its Q3 Earnings Call",
+       "link": "https://www.marketbeat.com/instant-alerts/transcript-what-atn-international-atni-said-on-its-q3-earnings-call-2026-11-05/?utm_source=yahoofinance&utm_medium=yahoofinance",
+       "publisher": "MarketBeat",
+       "age_days": 55,
+       "sentiment": 0
+      },
+      {
+       "title": "ATN International, Inc. Q3 2026 Earnings Call Summary",
+       "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-atn-international-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+       "publisher": "Moby",
+       "age_days": 55,
+       "sentiment": 0
+      },
+      {
+       "title": "ATN International (ATNI) Beats Q3 Earnings Estimates",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/atn-international-atni-beats-q3-234524157.html",
+       "publisher": "Zacks",
+       "age_days": 56,
+       "sentiment": 1
+      },
+      {
+       "title": "ATN International: Q3 Earnings Snapshot",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/atn-international-q3-earnings-snapshot-221257258.html",
+       "publisher": "Associated Press",
+       "age_days": 56,
+       "sentiment": 0
+      },
+      {
+       "title": "What ATN International Holders Bought Into",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/atn-international-holders-bought-121146369.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 61,
+       "sentiment": 0
+      },
+      {
+       "title": "Verizon Communications (VZ) Q3 Earnings Surpass Estimates",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/verizon-communications-vz-q3-earnings-111502024.html",
+       "publisher": "Zacks",
+       "age_days": 65,
+       "sentiment": 0
+      },
+      {
+       "title": "ATN International Eyes Growth, Margin Gains After $268M Tower Sale",
+       "link": "https://www.marketbeat.com/instant-alerts/event-atn-international-eyes-growth-margin-gains-after-268m-tower-sale-2026-08-29/?utm_source=yahoofinance&utm_medium=yahoofinance",
+       "publisher": "MarketBeat",
+       "age_days": 123,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Thin trading: $3.3M a day",
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 20,
+   "tier": 3
+  }
+ ],
+ "alerts": [
+  {
+   "date": "2026-12-29",
+   "bars_ago": 0,
+   "type": "False breakout",
+   "bias": "bearish",
+   "level": 403.0,
+   "detail": "closed above 403.00, then back below it",
+   "symbol": "AVGO",
+   "name": "Broadcom Inc.",
+   "close": 397.9800109863281,
+   "rvol": 0.39296013511720385,
+   "avg_dollar_vol": 11683108202.664642
+  },
+  {
+   "date": "2026-12-28",
+   "bars_ago": 1,
+   "type": "False breakout",
+   "bias": "bearish",
+   "level": 503.66,
+   "detail": "closed above 503.66, then back below it",
+   "symbol": "APP",
+   "name": "Applovin Corporation",
+   "close": 493.94000244140625,
+   "rvol": 0.5121030153634487,
+   "avg_dollar_vol": 2390060230.153961
+  },
+  {
+   "date": "2026-12-22",
+   "bars_ago": 4,
+   "type": "False breakout",
+   "bias": "bearish",
+   "level": 442.45,
+   "detail": "closed above 442.45, then back below it",
+   "symbol": "AXON",
+   "name": "Axon Enterprise, Inc.",
+   "close": 429.6300048828125,
+   "rvol": 0.5094858168459133,
+   "avg_dollar_vol": 552791767.3962402
+  },
+  {
+   "date": "2026-12-22",
+   "bars_ago": 4,
+   "type": "False breakout",
+   "bias": "bearish",
+   "level": 31.35,
+   "detail": "closed above 31.35, then back below it",
+   "symbol": "ASTS",
+   "name": "AST SpaceMobile, Inc.",
+   "close": 26.469999313354492,
+   "rvol": 0.9430177591545765,
+   "avg_dollar_vol": 437433804.7546005
+  },
+  {
+   "date": "2026-12-24",
+   "bars_ago": 2,
+   "type": "Upthrust",
+   "bias": "bearish",
+   "level": 70.2,
+   "detail": "pushed above 70.20 and closed below it the same day",
+   "symbol": "AFRM",
+   "name": "Affirm Holdings, Inc.",
+   "close": 66.86000061035156,
+   "rvol": 0.5013526588463216,
+   "avg_dollar_vol": 278679285.415287
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 3,
+   "type": "Upthrust",
+   "bias": "bearish",
+   "level": 46.75,
+   "detail": "pushed above 46.75 and closed below it the same day",
+   "symbol": "BRZE",
+   "name": "Braze, Inc.",
+   "close": 46.70000076293945,
+   "rvol": 0.7816668819307342,
+   "avg_dollar_vol": 124844317.18296051
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 3,
+   "type": "False breakdown",
+   "bias": "bullish",
+   "level": 26.81,
+   "low": 25.489999771118164,
+   "detail": "closed below 26.81, then back above it",
+   "symbol": "BHF",
+   "name": "Brighthouse Financial, Inc.",
+   "close": 28.329999923706055,
+   "rvol": 0.6061997625680746,
+   "avg_dollar_vol": 94426030.93525887
+  },
+  {
+   "date": "2026-12-29",
+   "bars_ago": 0,
+   "type": "False breakdown",
+   "bias": "bullish",
+   "level": 81.75,
+   "low": 81.5,
+   "detail": "closed below 81.75, then back above it",
+   "symbol": "BNTX",
+   "name": "BioNTech SE",
+   "close": 82.41999816894531,
+   "rvol": 0.8201004480905386,
+   "avg_dollar_vol": 93088853.19488525
+  },
+  {
+   "date": "2026-12-29",
+   "bars_ago": 0,
+   "type": "Upthrust",
+   "bias": "bearish",
+   "level": 68.0,
+   "detail": "pushed above 68.00 and closed below it the same day",
+   "symbol": "AXGN",
+   "name": "Axogen, Inc.",
+   "close": 66.88999938964844,
+   "rvol": 0.7597200622083982,
+   "avg_dollar_vol": 81855584.2402649
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 3,
+   "type": "Upthrust",
+   "bias": "bearish",
+   "level": 16.25,
+   "detail": "pushed above 16.25 and closed below it the same day",
+   "symbol": "AGLT",
+   "name": "Agility Robotics, Inc.",
+   "close": 14.710000038146973,
+   "rvol": 1.1509553846559035,
+   "avg_dollar_vol": 80891991.29533291
+  },
+  {
+   "date": "2026-12-28",
+   "bars_ago": 1,
+   "type": "False breakout",
+   "bias": "bearish",
+   "level": 17.67,
+   "detail": "closed above 17.67, then back below it",
+   "symbol": "AGLT",
+   "name": "Agility Robotics, Inc.",
+   "close": 14.710000038146973,
+   "rvol": 1.1509553846559035,
+   "avg_dollar_vol": 80891991.29533291
+  },
+  {
+   "date": "2026-12-28",
+   "bars_ago": 1,
+   "type": "Upthrust",
+   "bias": "bearish",
+   "level": 9.72,
+   "detail": "pushed above 9.72 and closed below it the same day",
+   "symbol": "ALM",
+   "name": "Almonty Industries Inc.",
+   "close": 9.579999923706055,
+   "rvol": 1.10024408763354,
+   "avg_dollar_vol": 63973773.49790573
+  },
+  {
+   "date": "2026-12-22",
+   "bars_ago": 4,
+   "type": "Spring",
+   "bias": "bullish",
+   "level": 36.36,
+   "low": 36.209999084472656,
+   "detail": "dipped below 36.36 and closed above it the same day",
+   "symbol": "BLBD",
+   "name": "Blue Bird Corporation",
+   "close": 36.529998779296875,
+   "rvol": 0.456473603529803,
+   "avg_dollar_vol": 51847244.778556824
+  },
+  {
+   "date": "2026-12-28",
+   "bars_ago": 1,
+   "type": "False breakout",
+   "bias": "bearish",
+   "level": 13.3,
+   "detail": "closed above 13.30, then back below it",
+   "symbol": "BILI",
+   "name": "Bilibili Inc.",
+   "close": 11.640000343322754,
+   "rvol": 1.2913641273221377,
+   "avg_dollar_vol": 49058621.05761528
+  },
+  {
+   "date": "2026-12-28",
+   "bars_ago": 1,
+   "type": "False breakout",
+   "bias": "bearish",
+   "level": 26.23,
+   "detail": "closed above 26.23, then back below it",
+   "symbol": "BBNX",
+   "name": "Beta Bionics, Inc.",
+   "close": 25.979999542236328,
+   "rvol": 0.8939475355380783,
+   "avg_dollar_vol": 30807078.744969368
+  },
+  {
+   "date": "2026-12-29",
+   "bars_ago": 0,
+   "type": "Upthrust",
+   "bias": "bearish",
+   "level": 13.75,
+   "detail": "pushed above 13.75 and closed below it the same day",
+   "symbol": "AVAH",
+   "name": "Aveanna Healthcare Holdings Inc.",
+   "close": 13.510000228881836,
+   "rvol": 3.0854107468924235,
+   "avg_dollar_vol": 28744101.432819366
+  },
+  {
+   "date": "2026-12-28",
+   "bars_ago": 1,
+   "type": "False breakout",
+   "bias": "bearish",
+   "level": 59.34,
+   "detail": "closed above 59.34, then back below it",
+   "symbol": "BATRK",
+   "name": "Atlanta Braves Holdings, Inc.",
+   "close": 59.68000030517578,
+   "rvol": 0.6900493634710314,
+   "avg_dollar_vol": 26883994.82902527
+  },
+  {
+   "date": "2026-12-24",
+   "bars_ago": 2,
+   "type": "False breakout",
+   "bias": "bearish",
+   "level": 78.85,
+   "detail": "closed above 78.85, then back below it",
+   "symbol": "ANIP",
+   "name": "ANI Pharmaceuticals, Inc.",
+   "close": 78.23999786376953,
+   "rvol": 1.4246650259775773,
+   "avg_dollar_vol": 26695468.375587463
+  },
+  {
+   "date": "2026-12-22",
+   "bars_ago": 4,
+   "type": "Upthrust",
+   "bias": "bearish",
+   "level": 7.09,
+   "detail": "pushed above 7.09 and closed below it the same day",
+   "symbol": "ALHC",
+   "name": "Alignment Healthcare, Inc.",
+   "close": 6.96999979019165,
+   "rvol": 0.5549269645168853,
+   "avg_dollar_vol": 24538980.25541067
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 3,
+   "type": "Upthrust",
+   "bias": "bearish",
+   "level": 7.09,
+   "detail": "pushed above 7.09 and closed below it the same day",
+   "symbol": "ALHC",
+   "name": "Alignment Healthcare, Inc.",
+   "close": 6.96999979019165,
+   "rvol": 0.5549269645168853,
+   "avg_dollar_vol": 24538980.25541067
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 3,
+   "type": "False breakdown",
+   "bias": "bullish",
+   "level": 127.14,
+   "low": 126.29499816894531,
+   "detail": "closed below 127.14, then back above it",
+   "symbol": "BLTE",
+   "name": "Belite Bio, Inc",
+   "close": 124.83000183105469,
+   "rvol": 0.45416366690664745,
+   "avg_dollar_vol": 21725769.21737671
+  },
+  {
+   "date": "2026-12-22",
+   "bars_ago": 4,
+   "type": "False breakout",
+   "bias": "bearish",
+   "level": 7.17,
+   "detail": "closed above 7.17, then back below it",
+   "symbol": "ADTN",
+   "name": "ADTRAN Holdings, Inc.",
+   "close": 6.900000095367432,
+   "rvol": 0.3987135612089226,
+   "avg_dollar_vol": 21241179.28970337
+  },
+  {
+   "date": "2026-12-22",
+   "bars_ago": 4,
+   "type": "False breakout",
+   "bias": "bearish",
+   "level": 3.07,
+   "detail": "closed above 3.07, then back below it",
+   "symbol": "ASPI",
+   "name": "ASP Isotopes Inc.",
+   "close": 2.359999895095825,
+   "rvol": 0.4176973236009732,
+   "avg_dollar_vol": 15782094.58943367
+  },
+  {
+   "date": "2026-12-29",
+   "bars_ago": 0,
+   "type": "Upthrust",
+   "bias": "bearish",
+   "level": 5.15,
+   "detail": "pushed above 5.15 and closed below it the same day",
+   "symbol": "BRUN",
+   "name": "Boost Run Inc.",
+   "close": 4.809999942779541,
+   "rvol": 0.7256973221826787,
+   "avg_dollar_vol": 14676649.894212484
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 3,
+   "type": "Upthrust",
+   "bias": "bearish",
+   "level": 30.7,
+   "detail": "pushed above 30.70 and closed below it the same day",
+   "symbol": "AMPH",
+   "name": "Amphastar Pharmaceuticals, Inc.",
+   "close": 29.940000534057617,
+   "rvol": 0.648983305641269,
+   "avg_dollar_vol": 14516248.437547684
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 3,
+   "type": "False breakout",
+   "bias": "bearish",
+   "level": 6.03,
+   "detail": "closed above 6.03, then back below it",
+   "symbol": "BMBL",
+   "name": "Bumble Inc.",
+   "close": 6.03000020980835,
+   "rvol": 0.7934203962808802,
+   "avg_dollar_vol": 14272645.973908901
+  },
+  {
+   "date": "2026-12-29",
+   "bars_ago": 0,
+   "type": "Spring",
+   "bias": "bullish",
+   "level": 47.97,
+   "low": 47.7599983215332,
+   "detail": "dipped below 47.97 and closed above it the same day",
+   "symbol": "ANAB",
+   "name": "AnaptysBio, Inc.",
+   "close": 48.220001220703125,
+   "rvol": 0.4915844759147874,
+   "avg_dollar_vol": 14118584.528446198
+  },
+  {
+   "date": "2026-12-22",
+   "bars_ago": 4,
+   "type": "Spring",
+   "bias": "bullish",
+   "level": 116.65,
+   "low": 115.44000244140625,
+   "detail": "dipped below 116.65 and closed above it the same day",
+   "symbol": "BFC",
+   "name": "Bank First Corporation",
+   "close": 116.44000244140625,
+   "rvol": 0.7304209374067071,
+   "avg_dollar_vol": 12473578.952293396
+  },
+  {
+   "date": "2026-12-22",
+   "bars_ago": 4,
+   "type": "False breakout",
+   "bias": "bearish",
+   "level": 19.22,
+   "detail": "closed above 19.22, then back below it",
+   "symbol": "AMSF",
+   "name": "AMERISAFE, Inc.",
+   "close": 17.65999984741211,
+   "rvol": 0.3581371916458225,
+   "avg_dollar_vol": 9456737.337779999
+  },
+  {
+   "date": "2026-12-24",
+   "bars_ago": 2,
+   "type": "Spring",
+   "bias": "bullish",
+   "level": 56.98,
+   "low": 56.54999923706055,
+   "detail": "dipped below 56.98 and closed above it the same day",
+   "symbol": "ACNB",
+   "name": "ACNB Corporation",
+   "close": 57.7400016784668,
+   "rvol": 0.3374702759047526,
+   "avg_dollar_vol": 9292298.474636078
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 3,
+   "type": "Spring",
+   "bias": "bullish",
+   "level": 7.57,
+   "low": 7.460000038146973,
+   "detail": "dipped below 7.57 and closed above it the same day",
+   "symbol": "ARCT",
+   "name": "Arcturus Therapeutics Holdings Inc.",
+   "close": 8.100000381469727,
+   "rvol": 1.4300419532027162,
+   "avg_dollar_vol": 5057629.337120056
+  },
+  {
+   "date": "2026-12-22",
+   "bars_ago": 4,
+   "type": "False breakout",
+   "bias": "bearish",
+   "level": 5.55,
+   "detail": "closed above 5.55, then back below it",
+   "symbol": "ANGI",
+   "name": "Angi Inc.",
+   "close": 5.349999904632568,
+   "rvol": 0.7334697928296737,
+   "avg_dollar_vol": 3339778.98884058
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 3,
+   "type": "Upthrust",
+   "bias": "bearish",
+   "level": 31.0,
+   "detail": "pushed above 31.00 and closed below it the same day",
+   "symbol": "ATNI",
+   "name": "ATN International, Inc.",
+   "close": 29.760000228881836,
+   "rvol": 1.4853479853479854,
+   "avg_dollar_vol": 3287012.0113754272
+  }
+ ],
+ "elapsed_sec": 83.9,
+ "requested": 250
+}
