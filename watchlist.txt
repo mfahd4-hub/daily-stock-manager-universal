@@ -1,0 +1,3 @@
+# Optional: tickers that are ALWAYS scanned and get catalyst lookups (one or more per line, comma/space separated).
+# Example:
+# NVDA, AMD, PLTR
