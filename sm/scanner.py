@@ -22,6 +22,8 @@ def _flags(f: dict, plan: dict, cat: dict | None, regime: dict) -> list[str]:
     out = []
     if e.get("days_to") is not None and e["days_to"] <= 10:
         out.append(f"Earnings in {e['days_to']} day(s): gap risk")
+    if (f["atr_pct"] or 9) < 0.8:
+        out.append(f"Price barely moves ({f['atr_pct']:.1f}% a day): often a company with an agreed takeover")
     if (f["atr_pct"] or 0) > 6:
         out.append(f"Very volatile: average daily range {f['atr_pct']:.1f}%")
     if f["ext20"] > 3:

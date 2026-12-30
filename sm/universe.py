@@ -10,7 +10,7 @@ import requests
 from .config import ROOT, Config
 
 BASE = "https://www.nasdaqtrader.com/dynamic/SymDir/"
-NOT_COMMON = re.compile(r"\b(warrants?|rights?|units?|preferred|preference|notes?|debentures?|bonds?|trust preferred|"
+NOT_COMMON = re.compile(r"\b(?:warrants?|rights?|units?|preferred|preference|notes?|debentures?|bonds?|trust preferred|"
                         r"subordinated|perpetual|contingent value)\b|%", re.I)
 
 
