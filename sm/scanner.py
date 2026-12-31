@@ -66,9 +66,18 @@ def analyze_symbol(symbol: str, cfg: Config) -> dict | None:
     return _record(symbol, symbol, d, f, regime_of(spy), cfg, catalysts.fetch(symbol, cfg))
 
 
+def session_of(prices: dict[str, pd.DataFrame]) -> pd.Timestamp:
+    """The last session that SPY and nine stocks in ten have: Yahoo publishes a day's bars for a few stocks hours before the rest."""
+    days = sorted(df.index[-1] for df in prices.values())
+    day = days[len(days) // 10]
+    return min(day, prices["SPY"].index[-1]) if "SPY" in prices else day
+
+
 def rank(prices: dict, names: dict, listed: int, cfg: Config, keep: set[str] = frozenset(), fetch=catalysts.fetch, progress=None) -> dict:
+    last = session_of(prices)
+    prices = {s: df[df.index <= last] for s, df in prices.items()}
     spy = prices.get("SPY")
-    regime, last = regime_of(spy), max(df.index[-1] for df in prices.values())
+    regime = regime_of(spy)
     rows, analyzed = [], 0
     for s, df in prices.items():
         if s == "SPY" and "SPY" not in names or len(df) < cfg.min_bars or (last - df.index[-1]).days > 0:
@@ -104,6 +113,8 @@ def run_scan(cfg: Config, progress=None, limit: int | None = None) -> dict:
     if "SPY" not in prices or len(prices) < 0.5 * len(symbols):
         raise RuntimeError(f"prices arrived for {len(prices)} of {len(symbols)} symbols; nothing saved, run it again later")
     run = rank(prices, names, listed, cfg, keep, progress=say)
+    if run["analyzed"] < 0.5 * len(prices):
+        raise RuntimeError(f"only {run['analyzed']} of {len(prices)} stocks had a bar for {run['run_date']}; nothing saved, run it again later")
     run["elapsed_sec"], run["requested"] = round(time.time() - t0, 1), len(symbols)
     say(1.0, f"saved {storage.save_run(run, cfg)}")
     return run
