@@ -6,13 +6,13 @@
   "spy_sma50": 736.67,
   "spy_sma200": 738.07
  },
- "universe_size": 5844,
- "analyzed": 3507,
- "liquid": 3122,
+ "universe_size": 5845,
+ "analyzed": 3504,
+ "liquid": 3121,
  "counts": {
   "Confirmed Buy": 1,
   "Early Entry": 23,
-  "Watch": 595,
+  "Watch": 594,
   "None": 2503
  },
  "top": [
@@ -206,10 +206,52 @@
     "news": {
      "items": [
       {
-       "title": "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight",
-       "link": "https://finance.yahoo.com/markets/article/wyomings-cyberattack-emergency-puts-cybersecurity-stocks-in-the-spotlight-122933664.html",
-       "publisher": "Yahoo Finance",
-       "age_days": 1,
+       "title": "Rubrik Stock Is Cheaper Than Palo Alto On Sales",
+       "link": "https://www.trefis.com/stock/rbrk/articles/640822/rubrik-stock-is-cheaper-than-palo-alto-on-sales/2026-12-31",
+       "publisher": "Trefis",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Why Is MongoDB (MDB) Up 5.4% Since Last Earnings Report?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/why-mongodb-mdb-5-4-153003096.html",
+       "publisher": "Zacks",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Cybersecurity Stocks Rally as Google and Anthropic Face AI Hacking Threats",
+       "link": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rally-google-anthropic-151404830.html",
+       "publisher": "GuruFocus.com",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Can AvePoint Stock Keep Surging Before Margins Catch Up?",
+       "link": "https://www.trefis.com/stock/avpt/articles/640666/can-avepoint-stock-keep-surging-before-margins-catch-up/2026-12-31",
+       "publisher": "Trefis",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Pressure Valuations",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130752277.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "3 Funds With Software Exposure After Wyoming's Cyberattack Emergency",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/3-funds-software-exposure-wyomings-120945848.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
+       "link": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-extend-rally-google-100739543.html",
+       "publisher": "Investing.com",
+       "age_days": 0,
        "sentiment": 0
       },
       {
@@ -245,48 +287,6 @@
        "link": "https://finance.yahoo.com/technology/ai/articles/rubrik-ceo-calls-ai-speed-215618250.html",
        "publisher": "GuruFocus.com",
        "age_days": 1,
-       "sentiment": 1
-      },
-      {
-       "title": "BlackBerry Soars 12% as Google’s Gemini Code Theft Lifts Cyber Stocks: Google Urges “Collective Defense”",
-       "link": "https://www.tikr.com/blog/blackberry-soars-12-as-googles-gemini-code-theft-lifts-cyber-stocks-google-urges-collective-defense?ref=yahoofinance&tlnk=yf-261230-w8946m4q",
-       "publisher": "TIKR",
-       "age_days": 1,
-       "sentiment": 1
-      },
-      {
-       "title": "Rubrik CEO warns companies could perish as AI cyberattacks trigger a 2027 reckoning",
-       "link": "https://finance.yahoo.com/markets/article/rubrik-ceo-warns-companies-could-perish-as-ai-cyberattacks-trigger-a-2027-reckoning-160326588.html",
-       "publisher": "Yahoo Finance",
-       "age_days": 1,
-       "sentiment": -1
-      },
-      {
-       "title": "3 Cybersecurity Stocks To Watch After AI Attacks Exposed Critical Infrastructure Risks",
-       "link": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-watch-ai-141033929.html",
-       "publisher": "Simply Wall St.",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "CRWD, PANW, RBRK Stocks Could Ride This AI-Driven Cybersecurity Wave In 2027 — What Wedbush Sees Coming",
-       "link": "https://stocktwits.com/news-articles/markets/equity/crwd-panw-rbrk-stocks-cybersecurity-wedbush-2027-playbook/cNdykqrRaf0",
-       "publisher": "Stocktwits",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "3 Cybersecurity Stocks Reaching New Highs: Is There More Upside Ahead?",
-       "link": "https://finance.yahoo.com/markets/stocks/articles/3-cybersecurity-stocks-reaching-highs-223200916.html",
-       "publisher": "Zacks",
-       "age_days": 8,
-       "sentiment": 0
-      },
-      {
-       "title": "What's Next For Rubrik Stock After The Jump?",
-       "link": "https://www.trefis.com/stock/rbrk/articles/637689/what-s-next-for-rubrik-stock-after-the-jump/2026-12-22",
-       "publisher": "Trefis",
-       "age_days": 9,
        "sentiment": 1
       }
      ],
@@ -791,6 +791,13 @@
     "news": {
      "items": [
       {
+       "title": "What Could Still Send BlackBerry Stock Higher?",
+       "link": "https://www.trefis.com/stock/bb/articles/640704/what-could-still-send-blackberry-stock-higher/2026-12-31",
+       "publisher": "Trefis",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
        "title": "BlackBerry Stock Nears 300% Gain In 2026 — CEO, CFO Propose $1.6M In Share Sales, But Retail Bulls Shrug It Off",
        "link": "https://stocktwits.com/news-articles/markets/equity/black-berry-stock-ceo-cfo-propose-share-sales-retail-bulls-shrug-it-off/cN3Gw0xRaXl",
        "publisher": "Stocktwits",
@@ -866,13 +873,6 @@
        "publisher": "Zacks",
        "age_days": 3,
        "sentiment": 0
-      },
-      {
-       "title": "Is BlackBerry (TSX:BB) Fully Valued On Raised Guidance And QNX Momentum?",
-       "link": "https://finance.yahoo.com/markets/stocks/articles/blackberry-tsx-bb-fully-valued-230824056.html",
-       "publisher": "Simply Wall St.",
-       "age_days": 6,
-       "sentiment": 1
       }
      ],
      "net_3d": 1
@@ -956,13 +956,13 @@
    "symbol": "NLST",
    "name": "Netlist, Inc.",
    "signal": "Watch",
-   "score": 65.5,
+   "score": 67.0,
    "parts": {
     "trend": 25,
     "momentum": 20,
     "volume": 16,
     "patterns": 3,
-    "catalyst": 1.5
+    "catalyst": 3.0
    },
    "plan": {
     "entry": 6.88,
@@ -1066,7 +1066,7 @@
    ],
    "signal_why": [],
    "upgrade_needs": [
-    "score 66, needs 68",
+    "score 67, needs 68",
     "reward/risk of 1 to T1 and 2 to T2 (now 0.3 and 1.8)"
    ],
    "catalysts": {
@@ -1078,6 +1078,13 @@
     },
     "news": {
      "items": [
+      {
+       "title": "Netlist's $105M Q3 Revenue: Can Licensing Sustain the Surge?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/netlists-105m-q3-revenue-licensing-114900525.html",
+       "publisher": "Zacks",
+       "age_days": 0,
+       "sentiment": 1
+      },
       {
        "title": "Netlist Has Ripped 669% in a Year as Samsung and Micron Pay Up: Is It Too Late to Buy?",
        "link": "https://www.tikr.com/blog/netlist-has-ripped-618-in-a-year-as-samsung-and-micron-pay-up-is-it-too-late-to-buy?ref=yahoofinance&tlnk=yf-261230-qv4fr34h",
@@ -1154,16 +1161,9 @@
        "publisher": "Simply Wall St.",
        "age_days": 23,
        "sentiment": 0
-      },
-      {
-       "title": "Netlist Secures Nasdaq Listing: What Does it Mean for Investors?",
-       "link": "https://finance.yahoo.com/markets/stocks/articles/netlist-secures-nasdaq-listing-does-124000540.html",
-       "publisher": "Zacks",
-       "age_days": 30,
-       "sentiment": 0
       }
      ],
-     "net_3d": 1
+     "net_3d": 2
     },
     "analyst": {
      "up": 0,
@@ -1171,8 +1171,8 @@
      "recent": []
     },
     "sec": {},
-    "score": 1.5,
-    "summary": "news tone +1",
+    "score": 3.0,
+    "summary": "news tone +2",
     "errors": [
      "sec: SEC skipped: set sec_user_agent to a real contact address"
     ]
@@ -2118,13 +2118,13 @@
    "symbol": "OKTA",
    "name": "Okta, Inc.",
    "signal": "Watch",
-   "score": 62.0,
+   "score": 63.5,
    "parts": {
     "trend": 25,
     "momentum": 20,
     "volume": 11,
     "patterns": 5,
-    "catalyst": 1.0
+    "catalyst": 2.5
    },
    "plan": {
     "entry": 264.67,
@@ -2228,7 +2228,7 @@
    ],
    "signal_why": [],
    "upgrade_needs": [
-    "score 62, needs 68",
+    "score 64, needs 68",
     "reward/risk of 1 to T1 and 2 to T2 (now 0.4 and 1.8)"
    ],
    "catalysts": {
@@ -2241,24 +2241,38 @@
     "news": {
      "items": [
       {
-       "title": "Cybersecurity basics are 'more important than ever': Okta CEO on rising cyberattacks",
-       "link": "https://finance.yahoo.com/video/cybersecurity-basics-are-more-important-than-ever-okta-ceo-on-rising-cyberattacks-215154833.html",
-       "publisher": "Yahoo Finance Video",
-       "age_days": 1,
+       "title": "Why Is Okta (OKTA) Up 20.8% Since Last Earnings Report?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/why-okta-okta-20-8-153004399.html",
+       "publisher": "Zacks",
+       "age_days": 0,
        "sentiment": 0
       },
       {
-       "title": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
-       "link": "https://finance.yahoo.com/markets/article/ai-threats-send-crowdstrike-okta-and-other-cybersecurity-stocks-higher-191155957.html",
-       "publisher": "Yahoo Finance",
-       "age_days": 1,
+       "title": "Cybersecurity Stocks Rally as Google and Anthropic Face AI Hacking Threats",
+       "link": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rally-google-anthropic-151404830.html",
+       "publisher": "GuruFocus.com",
+       "age_days": 0,
        "sentiment": 0
       },
       {
-       "title": "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight",
-       "link": "https://finance.yahoo.com/markets/article/wyomings-cyberattack-emergency-puts-cybersecurity-stocks-in-the-spotlight-122933664.html",
-       "publisher": "Yahoo Finance",
-       "age_days": 1,
+       "title": "Google AI Breach Echoes SolarWinds. Here’s What Cybersecurity Stocks Did in the Year After.",
+       "link": "https://247wallst.com/investing/2026/12/31/google-ai-breach-echoes-solarwinds-heres-what-cybersecurity-stocks-did-in-the-year-after/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "3 Funds With Software Exposure After Wyoming's Cyberattack Emergency",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/3-funds-software-exposure-wyomings-120945848.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
+       "link": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-extend-rally-google-100739543.html",
+       "publisher": "Investing.com",
+       "age_days": 0,
        "sentiment": 0
       },
       {
@@ -2290,6 +2304,13 @@
        "sentiment": 0
       },
       {
+       "title": "Cybersecurity basics are 'more important than ever': Okta CEO on rising cyberattacks",
+       "link": "https://finance.yahoo.com/video/cybersecurity-basics-are-more-important-than-ever-okta-ceo-on-rising-cyberattacks-215154833.html",
+       "publisher": "Yahoo Finance Video",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
        "title": "US Equity Indexes End Lower as Fed Minutes Signal Further Rate Increases",
        "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-lower-212956253.html",
        "publisher": "MT Newswires",
@@ -2302,30 +2323,9 @@
        "publisher": "TipRanks",
        "age_days": 1,
        "sentiment": 0
-      },
-      {
-       "title": "Sector Update: Tech Stocks Fall Late Afternoon",
-       "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-fall-afternoon-205856769.html",
-       "publisher": "MT Newswires",
-       "age_days": 1,
-       "sentiment": -1
-      },
-      {
-       "title": "Why Okta Stock Rallied on Wednesday",
-       "link": "https://www.fool.com/investing/2026/12/30/why-okta-stock-rallied-on-wednesday/",
-       "publisher": "Motley Fool",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Cyberattacks Pushed Wyoming Into a State of Emergency. CrowdStrike Stock Still Isn’t an Easy Buy.",
-       "link": "https://www.barchart.com/story/news/9483545/cyberattacks-pushed-wyoming-into-a-state-of-emergency-crowdstrike-stock-still-isnt-an-easy-buy",
-       "publisher": "Barchart",
-       "age_days": 1,
-       "sentiment": 0
       }
      ],
-     "net_3d": -2
+     "net_3d": -1
     },
     "analyst": {
      "up": 0,
@@ -2333,8 +2333,8 @@
      "recent": []
     },
     "sec": {},
-    "score": 1.0,
-    "summary": "EPS surprise +12%; news tone -2",
+    "score": 2.5,
+    "summary": "EPS surprise +12%; news tone -1",
     "errors": [
      "sec: SEC skipped: set sec_user_agent to a real contact address"
     ]
@@ -2345,6 +2345,294 @@
    ],
    "bias": "Bullish",
    "rank": 8,
+   "tier": 2
+  },
+  {
+   "close": 39.40999984741211,
+   "rsi": 82.31139368021884,
+   "macd": 2.819138759146451,
+   "macd_sig": 2.436725124692329,
+   "macd_hist": 0.38241363445412224,
+   "pctb": 1.0692707240296662,
+   "bw": 0.36383101144788565,
+   "sma20": 32.648000144958495,
+   "sma50": 27.261800117492676,
+   "sma200": 20.534049949645997,
+   "ema9": 35.19690748031843,
+   "ema21": 32.46923885550555,
+   "st": 33.751666031490316,
+   "chand_long": 36.10965444279321,
+   "atr": 1.8066666553907802,
+   "rvol": 2.373433272903755,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 7.74,
+   "atr_pct": 4.584284857614422,
+   "avg_dollar_vol": 490740851.9961357,
+   "ret63": 0.6586700112698936,
+   "rs63": 0.7019675727608343,
+   "high52": 41.22999954223633,
+   "dist_52w_pct": -4.4,
+   "ad_pct": 0.028855465693164026,
+   "ad_divergence": false,
+   "hist_up": true,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 2.373433272903755,
+   "breakout_today": true,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 17.32,
+    "swing_high": 41.23,
+    "depth": 0.076,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 32.1,
+     "50.0%": 29.27,
+     "61.8%": 26.45
+    },
+    "extensions": {
+     "127.2%": 47.73,
+     "161.8%": 56.01,
+     "200.0%": 65.14
+    }
+   },
+   "patterns": [],
+   "ext20": 3.7428042867105447,
+   "bar_date": "2026-12-30",
+   "symbol": "S",
+   "name": "SentinelOne, Inc. Class A",
+   "signal": "Watch",
+   "score": 62.5,
+   "parts": {
+    "trend": 25,
+    "momentum": 14,
+    "volume": 12,
+    "patterns": 1,
+    "catalyst": 10.5
+   },
+   "plan": {
+    "entry": 41.32,
+    "stop": 37.71,
+    "stop_pct": 8.74,
+    "t1": 47.73,
+    "t2": 56.01,
+    "t3": 65.14,
+    "rr_t1": 1.77,
+    "rr_t2": 4.07,
+    "rr_t3": 6.59,
+    "target_basis": [
+     "Fibonacci 127.2%",
+     "Fibonacci 161.8%",
+     "Fibonacci 200.0%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD histogram rising"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +70 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "up day on 2.4x volume"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day breakout on volume"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 2,
+     "text": "within 5% of the 52-week high"
+    },
+    {
+     "cat": "Patterns",
+     "pts": -4,
+     "text": "stretched 3.7 ATR above the 20-day average"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 62, needs 68",
+    "RSI between 45 and 78 (now 82)",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.6 and 2.5)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-03-11",
+     "days_to": 70,
+     "last_date": "2026-12-03",
+     "last_surprise_pct": 22.2
+    },
+    "news": {
+     "items": [
+      {
+       "title": "Why SentinelOne's Losses Matter More Than Its Jump",
+       "link": "https://www.trefis.com/stock/s/articles/640799/why-sentinelone-s-losses-matter-more-than-its-jump/2026-12-31",
+       "publisher": "Trefis",
+       "age_days": 0,
+       "sentiment": 1
+      },
+      {
+       "title": "Did SentinelOne Change As Much As Its Stock?",
+       "link": "https://www.trefis.com/stock/s/articles/640685/did-sentinelone-change-as-much-as-its-stock/2026-12-31",
+       "publisher": "Trefis",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Netskope's Run Rewarded Patience More Than Foresight",
+       "link": "https://www.trefis.com/stock/ntsk/articles/640620/netskope-s-run-rewarded-patience-more-than-foresight/2026-12-31",
+       "publisher": "Trefis",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Is Gen Digital Stock Still Saying The Same Thing?",
+       "link": "https://www.trefis.com/stock/gen/articles/640621/is-gen-digital-stock-still-saying-the-same-thing/2026-12-31",
+       "publisher": "Trefis",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "SentinelOne (S) Smashes Record Ahead of 2027",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-smashes-record-ahead-2027-035551782.html",
+       "publisher": "Insider Monkey",
+       "age_days": 0,
+       "sentiment": 1
+      },
+      {
+       "title": "Bank of America sees $412 billion cybersecurity market as SentinelOne rallies",
+       "link": "https://www.thestreet.com/investing/bank-of-america-sees-412-billion-cybersecurity-market-as-sentinelone-rallies",
+       "publisher": "TheStreet",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "What Moved SentinelOne Stock On Tuesday?",
+       "link": "https://www.trefis.com/stock/s/articles/640304/what-moved-sentinelone-stock-on-tuesday/2026-12-30",
+       "publisher": "Trefis",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "SentinelOne Stock Jumps 11.7% to a One-Year High as Its Losses Shrink",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-stock-jumps-11-7-215409041.html",
+       "publisher": "GuruFocus.com",
+       "age_days": 1,
+       "sentiment": 1
+      },
+      {
+       "title": "Monday.com vs. SentinelOne: Which Stock Is a Better Buy for 2027?",
+       "link": "https://www.fool.com/coverage/better-buy/2026/12/30/monday-com-vs-sentinelone-which-stock-is-a-better-buy-for-2027/",
+       "publisher": "Motley Fool",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+       "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-fall-afternoon-205856769.html",
+       "publisher": "MT Newswires",
+       "age_days": 1,
+       "sentiment": -1
+      },
+      {
+       "title": "Cisco Stock Hits Record High – Is More Upside Ahead in 2027?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-high-182900248.html",
+       "publisher": "TipRanks",
+       "age_days": 1,
+       "sentiment": 1
+      },
+      {
+       "title": "What Did SentinelOne Tell You Before Its Stock Ran?",
+       "link": "https://www.trefis.com/stock/s/articles/640248/what-did-sentinelone-tell-you-before-its-stock-ran/2026-12-30",
+       "publisher": "Trefis",
+       "age_days": 1,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 3
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 10.5,
+    "summary": "EPS surprise +22%; news tone +3",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Stretched 3.7 ATR above the 20-day average",
+    "Overbought: RSI 82",
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 9,
    "tier": 2
   },
   {
@@ -2622,294 +2910,6 @@
     ]
    },
    "flags": [
-    "Market below its 200-day average"
-   ],
-   "bias": "Bullish",
-   "rank": 9,
-   "tier": 2
-  },
-  {
-   "close": 39.40999984741211,
-   "rsi": 82.31139368021884,
-   "macd": 2.819138759146451,
-   "macd_sig": 2.436725124692329,
-   "macd_hist": 0.38241363445412224,
-   "pctb": 1.0692707240296662,
-   "bw": 0.36383101144788565,
-   "sma20": 32.648000144958495,
-   "sma50": 27.261800117492676,
-   "sma200": 20.534049949645997,
-   "ema9": 35.19690748031843,
-   "ema21": 32.46923885550555,
-   "st": 33.751666031490316,
-   "chand_long": 36.10965444279321,
-   "atr": 1.8066666553907802,
-   "rvol": 2.373433272903755,
-   "st_dir": 1,
-   "squeeze": true,
-   "chg_pct": 7.74,
-   "atr_pct": 4.584284857614422,
-   "avg_dollar_vol": 490740851.9961357,
-   "ret63": 0.6586700112698936,
-   "rs63": 0.7019675727608343,
-   "high52": 41.22999954223633,
-   "dist_52w_pct": -4.4,
-   "ad_pct": 0.028855465693164026,
-   "ad_divergence": false,
-   "hist_up": true,
-   "macd_cross": false,
-   "st_flip": false,
-   "up_rvol": 2.373433272903755,
-   "breakout_today": true,
-   "breakout_recent": false,
-   "fib": {
-    "direction": "up",
-    "swing_low": 17.32,
-    "swing_high": 41.23,
-    "depth": 0.076,
-    "golden_zone": false,
-    "retracements": {
-     "38.2%": 32.1,
-     "50.0%": 29.27,
-     "61.8%": 26.45
-    },
-    "extensions": {
-     "127.2%": 47.73,
-     "161.8%": 56.01,
-     "200.0%": 65.14
-    }
-   },
-   "patterns": [],
-   "ext20": 3.7428042867105447,
-   "bar_date": "2026-12-30",
-   "symbol": "S",
-   "name": "SentinelOne, Inc. Class A",
-   "signal": "Watch",
-   "score": 61.0,
-   "parts": {
-    "trend": 25,
-    "momentum": 14,
-    "volume": 12,
-    "patterns": 1,
-    "catalyst": 9.0
-   },
-   "plan": {
-    "entry": 41.32,
-    "stop": 37.71,
-    "stop_pct": 8.74,
-    "t1": 47.73,
-    "t2": 56.01,
-    "t3": 65.14,
-    "rr_t1": 1.77,
-    "rr_t2": 4.07,
-    "rr_t3": 6.59,
-    "target_basis": [
-     "Fibonacci 127.2%",
-     "Fibonacci 161.8%",
-     "Fibonacci 200.0%"
-    ],
-    "entry_type": "Buy-stop above the 10-day high",
-    "trail": "after T1 trail the stop with the Chandelier Exit"
-   },
-   "reasons": [
-    {
-     "cat": "Trend",
-     "pts": 5,
-     "text": "close above the 50-day average"
-    },
-    {
-     "cat": "Trend",
-     "pts": 5,
-     "text": "close above the 200-day average"
-    },
-    {
-     "cat": "Trend",
-     "pts": 4,
-     "text": "50-day average above the 200-day"
-    },
-    {
-     "cat": "Trend",
-     "pts": 2,
-     "text": "close above the 20-day average"
-    },
-    {
-     "cat": "Trend",
-     "pts": 3,
-     "text": "EMA 9 above EMA 21"
-    },
-    {
-     "cat": "Trend",
-     "pts": 4,
-     "text": "Supertrend bullish"
-    },
-    {
-     "cat": "Trend",
-     "pts": 2,
-     "text": "above the Chandelier Exit"
-    },
-    {
-     "cat": "Momentum",
-     "pts": 4,
-     "text": "MACD above its signal line"
-    },
-    {
-     "cat": "Momentum",
-     "pts": 2,
-     "text": "MACD histogram rising"
-    },
-    {
-     "cat": "Momentum",
-     "pts": 2,
-     "text": "MACD above zero"
-    },
-    {
-     "cat": "Momentum",
-     "pts": 6,
-     "text": "3-month return +70 points against SPY"
-    },
-    {
-     "cat": "Volume",
-     "pts": 6,
-     "text": "up day on 2.4x volume"
-    },
-    {
-     "cat": "Volume",
-     "pts": 6,
-     "text": "20-day breakout on volume"
-    },
-    {
-     "cat": "Patterns",
-     "pts": 3,
-     "text": "Bollinger squeeze"
-    },
-    {
-     "cat": "Patterns",
-     "pts": 2,
-     "text": "within 5% of the 52-week high"
-    },
-    {
-     "cat": "Patterns",
-     "pts": -4,
-     "text": "stretched 3.7 ATR above the 20-day average"
-    }
-   ],
-   "signal_why": [],
-   "upgrade_needs": [
-    "score 61, needs 68",
-    "RSI between 45 and 78 (now 82)",
-    "reward/risk of 1 to T1 and 2 to T2 (now 0.6 and 2.5)"
-   ],
-   "catalysts": {
-    "earnings": {
-     "next_date": "2027-03-11",
-     "days_to": 70,
-     "last_date": "2026-12-03",
-     "last_surprise_pct": 22.2
-    },
-    "news": {
-     "items": [
-      {
-       "title": "SentinelOne (S) Smashes Record Ahead of 2027",
-       "link": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-smashes-record-ahead-2027-035551782.html",
-       "publisher": "Insider Monkey",
-       "age_days": 0,
-       "sentiment": 1
-      },
-      {
-       "title": "Bank of America sees $412 billion cybersecurity market as SentinelOne rallies",
-       "link": "https://www.thestreet.com/investing/bank-of-america-sees-412-billion-cybersecurity-market-as-sentinelone-rallies",
-       "publisher": "TheStreet",
-       "age_days": 0,
-       "sentiment": 0
-      },
-      {
-       "title": "What Moved SentinelOne Stock On Tuesday?",
-       "link": "https://www.trefis.com/stock/s/articles/640304/what-moved-sentinelone-stock-on-tuesday/2026-12-30",
-       "publisher": "Trefis",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "SentinelOne Stock Jumps 11.7% to a One-Year High as Its Losses Shrink",
-       "link": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-stock-jumps-11-7-215409041.html",
-       "publisher": "GuruFocus.com",
-       "age_days": 1,
-       "sentiment": 1
-      },
-      {
-       "title": "Monday.com vs. SentinelOne: Which Stock Is a Better Buy for 2027?",
-       "link": "https://www.fool.com/coverage/better-buy/2026/12/30/monday-com-vs-sentinelone-which-stock-is-a-better-buy-for-2027/",
-       "publisher": "Motley Fool",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Sector Update: Tech Stocks Fall Late Afternoon",
-       "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-fall-afternoon-205856769.html",
-       "publisher": "MT Newswires",
-       "age_days": 1,
-       "sentiment": -1
-      },
-      {
-       "title": "Cisco Stock Hits Record High – Is More Upside Ahead in 2027?",
-       "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-high-182900248.html",
-       "publisher": "TipRanks",
-       "age_days": 1,
-       "sentiment": 1
-      },
-      {
-       "title": "What Did SentinelOne Tell You Before Its Stock Ran?",
-       "link": "https://www.trefis.com/stock/s/articles/640248/what-did-sentinelone-tell-you-before-its-stock-ran/2026-12-30",
-       "publisher": "Trefis",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Cisco Stock Leads a Surprising Wall Street Shift for 2027",
-       "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-leads-surprising-wall-153232546.html",
-       "publisher": "GuruFocus.com",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach",
-       "link": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rise-alphabet-discloses-150744207.html",
-       "publisher": "MT Newswires",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "4 cybersecurity stocks to buy in the sector’s new golden age",
-       "link": "https://finance.yahoo.com/technology/articles/4-cybersecurity-stocks-buy-sector-125207861.html",
-       "publisher": "Investing.com",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Alphabet Stock Slips as FBI Probes Theft of Gemini 4 Code",
-       "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-slips-fbi-probes-114534201.html",
-       "publisher": "GuruFocus.com",
-       "age_days": 1,
-       "sentiment": 0
-      }
-     ],
-     "net_3d": 2
-    },
-    "analyst": {
-     "up": 0,
-     "down": 0,
-     "recent": []
-    },
-    "sec": {},
-    "score": 9.0,
-    "summary": "EPS surprise +22%; news tone +2",
-    "errors": [
-     "sec: SEC skipped: set sec_user_agent to a real contact address"
-    ]
-   },
-   "flags": [
-    "Stretched 3.7 ATR above the 20-day average",
-    "Overbought: RSI 82",
     "Market below its 200-day average"
    ],
    "bias": "Bullish",
@@ -3879,6 +3879,13 @@
     "news": {
      "items": [
       {
+       "title": "3 Shipping Stocks That Should Grace Your Portfolio in 2027",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/3-shipping-stocks-grace-portfolio-135800597.html",
+       "publisher": "Zacks",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
        "title": "International Seaways (INSW) is on the Move, Here's Why the Trend Could be Sustainable",
        "link": "https://finance.yahoo.com/markets/stocks/articles/international-seaways-insw-move-heres-125502672.html",
        "publisher": "Zacks",
@@ -3954,13 +3961,6 @@
        "publisher": "Zacks",
        "age_days": 20,
        "sentiment": 0
-      },
-      {
-       "title": "Is International Seaways (INSW) Still Reasonably Priced After Strong Earnings?",
-       "link": "https://finance.yahoo.com/markets/stocks/articles/international-seaways-insw-still-reasonably-043006011.html",
-       "publisher": "Simply Wall St.",
-       "age_days": 20,
-       "sentiment": 1
       }
      ],
      "net_3d": 1
@@ -4257,291 +4257,6 @@
    "tier": 3
   },
   {
-   "close": 111.44000244140625,
-   "rsi": 64.53459990040477,
-   "macd": 0.7580174491040168,
-   "macd_sig": 0.14004441896734027,
-   "macd_hist": 0.6179730301366766,
-   "pctb": 1.1953709521741418,
-   "bw": 0.08003345076844483,
-   "sma20": 105.56500015258788,
-   "sma50": 106.11720001220704,
-   "sma200": 100.58319999694824,
-   "ema9": 107.36137371596412,
-   "ema21": 106.31440638059848,
-   "st": 103.82503298847016,
-   "chand_long": 105.40139847181185,
-   "atr": 2.574333534082736,
-   "rvol": 1.458744358756318,
-   "st_dir": 1,
-   "squeeze": true,
-   "chg_pct": 4.17,
-   "atr_pct": 2.3100623453739497,
-   "avg_dollar_vol": 744218895.9493637,
-   "ret63": 0.12759283999516446,
-   "rs63": 0.17089040148610524,
-   "high52": 129.4600067138672,
-   "dist_52w_pct": -13.9,
-   "ad_pct": 0.05059971534747228,
-   "ad_divergence": false,
-   "hist_up": true,
-   "macd_cross": false,
-   "st_flip": true,
-   "up_rvol": 1.458744358756318,
-   "breakout_today": true,
-   "breakout_recent": false,
-   "fib": {
-    "direction": "up",
-    "swing_low": 87.64,
-    "swing_high": 117.34,
-    "depth": 0.199,
-    "golden_zone": false,
-    "retracements": {
-     "38.2%": 105.99,
-     "50.0%": 102.49,
-     "61.8%": 98.99
-    },
-    "extensions": {
-     "127.2%": 125.42,
-     "161.8%": 135.69,
-     "200.0%": 147.04
-    }
-   },
-   "patterns": [],
-   "ext20": 2.282144955592048,
-   "bar_date": "2026-12-30",
-   "symbol": "ABT",
-   "name": "Abbott Laboratories",
-   "signal": "Watch",
-   "score": 60.0,
-   "parts": {
-    "trend": 25,
-    "momentum": 20,
-    "volume": 12,
-    "patterns": 3,
-    "catalyst": 0.0
-   },
-   "plan": {
-    "entry": 113.47,
-    "stop": 108.32,
-    "stop_pct": 4.54,
-    "t1": 117.08,
-    "t2": 125.42,
-    "t3": 129.46,
-    "rr_t1": 0.7,
-    "rr_t2": 2.32,
-    "rr_t3": 3.11,
-    "target_basis": [
-     "swing highs x3",
-     "Fibonacci 127.2%",
-     "52-week high"
-    ],
-    "entry_type": "Buy-stop above the 10-day high",
-    "trail": "after T1 trail the stop with the Chandelier Exit"
-   },
-   "reasons": [
-    {
-     "cat": "Trend",
-     "pts": 5,
-     "text": "close above the 50-day average"
-    },
-    {
-     "cat": "Trend",
-     "pts": 5,
-     "text": "close above the 200-day average"
-    },
-    {
-     "cat": "Trend",
-     "pts": 4,
-     "text": "50-day average above the 200-day"
-    },
-    {
-     "cat": "Trend",
-     "pts": 2,
-     "text": "close above the 20-day average"
-    },
-    {
-     "cat": "Trend",
-     "pts": 3,
-     "text": "EMA 9 above EMA 21"
-    },
-    {
-     "cat": "Trend",
-     "pts": 4,
-     "text": "Supertrend bullish"
-    },
-    {
-     "cat": "Trend",
-     "pts": 2,
-     "text": "above the Chandelier Exit"
-    },
-    {
-     "cat": "Momentum",
-     "pts": 6,
-     "text": "RSI 65"
-    },
-    {
-     "cat": "Momentum",
-     "pts": 4,
-     "text": "MACD above its signal line"
-    },
-    {
-     "cat": "Momentum",
-     "pts": 2,
-     "text": "MACD histogram rising"
-    },
-    {
-     "cat": "Momentum",
-     "pts": 2,
-     "text": "MACD above zero"
-    },
-    {
-     "cat": "Momentum",
-     "pts": 6,
-     "text": "3-month return +17 points against SPY"
-    },
-    {
-     "cat": "Volume",
-     "pts": 3,
-     "text": "up day on 1.5x volume"
-    },
-    {
-     "cat": "Volume",
-     "pts": 3,
-     "text": "20-day accumulation/distribution +0.05"
-    },
-    {
-     "cat": "Volume",
-     "pts": 6,
-     "text": "20-day breakout on volume"
-    },
-    {
-     "cat": "Patterns",
-     "pts": 3,
-     "text": "Bollinger squeeze"
-    }
-   ],
-   "signal_why": [],
-   "upgrade_needs": [
-    "score 60, needs 68",
-    "reward/risk of 1 to T1 and 2 to T2 (now 0.5 and 1.1)"
-   ],
-   "catalysts": {
-    "earnings": {
-     "next_date": "2027-01-28",
-     "days_to": 28,
-     "last_date": "2026-10-21",
-     "last_surprise_pct": 0.0
-    },
-    "news": {
-     "items": [
-      {
-       "title": "Abbott shares rise 4% after CMS hikes Cologuard Plus reimbursement by 26%",
-       "link": "https://finance.yahoo.com/healthcare/articles/abbott-shares-rise-4-cms-181631262.html",
-       "publisher": "Investing.com",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Abbott’s Medicare Reimbursement Hike Surpasses Evercore’s Bull Case – ABT Stock Tracks Best Day In Nearly 2 Months",
-       "link": "https://stocktwits.com/news-articles/markets/equity/abbott-medicare-reimbursement-hike-surpasses-evercore-s-bull-case-abt-stock-tracks-best-day-in-nearly-2-months/cNdz480RaQv",
-       "publisher": "Stocktwits",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Is the Recent Share Price Decline Creating an Opportunity in Abbott Laboratories (ABT)?",
-       "link": "https://finance.yahoo.com/markets/stocks/articles/recent-share-price-decline-creating-154206310.html",
-       "publisher": "Insider Monkey",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Abbott Rises 4% as Reckitt’s $425 Million Baby Formula Settlement Eases Litigation Fears",
-       "link": "https://www.tikr.com/blog/abbott-rises-4-as-reckitts-425-million-baby-formula-settlement-eases-litigation-fears?ref=yahoofinance&tlnk=yf-261230-855mrwc2",
-       "publisher": "TIKR",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Is Abbott (ABT) a Buy as Wall Street Analysts Look Optimistic?",
-       "link": "https://finance.yahoo.com/markets/stocks/articles/abbott-abt-buy-wall-street-133003321.html",
-       "publisher": "Zacks",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Reckitt agrees to pay up to $425 million to settle baby formula claims",
-       "link": "https://www.proactiveinvestors.com/companies/news/1104143/reckitt-agrees-to-pay-up-to-425-million-to-settle-baby-formula-claims-1104143.html",
-       "publisher": "Proactive",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Abbott Laboratories (ABT) Recall News Leaves Its Undervalued Narrative Intact",
-       "link": "https://finance.yahoo.com/healthcare/articles/abbott-laboratories-abt-recall-news-160737171.html",
-       "publisher": "Simply Wall St.",
-       "age_days": 2,
-       "sentiment": -1
-      },
-      {
-       "title": "4 S&P 500 Healthcare Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
-       "link": "https://247wallst.com/investing/2026/12/29/4-sp-500-healthcare-dividend-stocks-that-struggled-in-2026-and-can-rebound-in-2027/",
-       "publisher": "24/7 Wall St.",
-       "age_days": 2,
-       "sentiment": 0
-      },
-      {
-       "title": "Is Abbott Stock About To Rebound?",
-       "link": "https://www.trefis.com/stock/abt/articles/639701/is-abbott-stock-about-to-rebound-2/2026-12-29",
-       "publisher": "Trefis",
-       "age_days": 2,
-       "sentiment": 0
-      },
-      {
-       "title": "Boston Scientific, medtech valuations and Farapulse market share outlook",
-       "link": "https://finance.yahoo.com/healthcare/articles/boston-scientific-medtech-valuations-farapulse-182827442.html",
-       "publisher": "Investing.com",
-       "age_days": 3,
-       "sentiment": 0
-      },
-      {
-       "title": "AI model picks top 6 stocks to own in 2027",
-       "link": "https://finance.yahoo.com/markets/stocks/articles/ai-model-picks-top-6-152932072.html",
-       "publisher": "Investing.com",
-       "age_days": 3,
-       "sentiment": 1
-      },
-      {
-       "title": "Moderna, Recordati Post Positive Results for Rare Metabolic Disorder",
-       "link": "https://finance.yahoo.com/healthcare/articles/moderna-recordati-post-positive-results-145900192.html",
-       "publisher": "Zacks",
-       "age_days": 3,
-       "sentiment": 0
-      }
-     ],
-     "net_3d": 0
-    },
-    "analyst": {
-     "up": 0,
-     "down": 0,
-     "recent": []
-    },
-    "sec": {},
-    "score": 0.0,
-    "summary": "",
-    "errors": [
-     "sec: SEC skipped: set sec_user_agent to a real contact address"
-    ]
-   },
-   "flags": [
-    "Market below its 200-day average"
-   ],
-   "bias": "Bullish",
-   "rank": 16,
-   "tier": 3
-  },
-  {
    "close": 34.86000061035156,
    "rsi": 71.20301439935878,
    "macd": 0.9523976863965942,
@@ -4726,6 +4441,13 @@
     "news": {
      "items": [
       {
+       "title": "Is Gen Digital Stock Still Saying The Same Thing?",
+       "link": "https://www.trefis.com/stock/gen/articles/640621/is-gen-digital-stock-still-saying-the-same-thing/2026-12-31",
+       "publisher": "Trefis",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
        "title": "Gen Digital (GEN) Breaks New Ground With Shares at an All-Time High",
        "link": "https://finance.yahoo.com/markets/stocks/articles/gen-digital-gen-breaks-ground-040644184.html",
        "publisher": "Insider Monkey",
@@ -4801,13 +4523,6 @@
        "publisher": "Trefis",
        "age_days": 24,
        "sentiment": 0
-      },
-      {
-       "title": "Jif Peanut Butter, Norton Antivirus Maker Among Stocks At New Highs",
-       "link": "https://www.investors.com/stock-lists/new-highs/new-highs-smucker-progyny-wec-energy-norton/?src=A00220&yptr=yahoo",
-       "publisher": "Investor's Business Daily",
-       "age_days": 27,
-       "sentiment": 0
       }
      ],
      "net_3d": 0
@@ -4828,7 +4543,7 @@
     "Market below its 200-day average"
    ],
    "bias": "Bullish",
-   "rank": 17,
+   "rank": 16,
    "tier": 3
   },
   {
@@ -5120,7 +4835,7 @@
     "Market below its 200-day average"
    ],
    "bias": "Bullish",
-   "rank": 18,
+   "rank": 17,
    "tier": 3
   },
   {
@@ -5411,7 +5126,7 @@
     "Market below its 200-day average"
    ],
    "bias": "Bullish",
-   "rank": 19,
+   "rank": 18,
    "tier": 3
   },
   {
@@ -5688,6 +5403,291 @@
     "sec": {},
     "score": 0.0,
     "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 19,
+   "tier": 3
+  },
+  {
+   "close": 111.44000244140625,
+   "rsi": 64.53459990040477,
+   "macd": 0.7580174491040168,
+   "macd_sig": 0.14004441896734027,
+   "macd_hist": 0.6179730301366766,
+   "pctb": 1.1953709521741418,
+   "bw": 0.08003345076844483,
+   "sma20": 105.56500015258788,
+   "sma50": 106.11720001220704,
+   "sma200": 100.58319999694824,
+   "ema9": 107.36137371596412,
+   "ema21": 106.31440638059848,
+   "st": 103.82503298847016,
+   "chand_long": 105.40139847181185,
+   "atr": 2.574333534082736,
+   "rvol": 1.458744358756318,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 4.17,
+   "atr_pct": 2.3100623453739497,
+   "avg_dollar_vol": 744218895.9493637,
+   "ret63": 0.12759283999516446,
+   "rs63": 0.17089040148610524,
+   "high52": 129.4600067138672,
+   "dist_52w_pct": -13.9,
+   "ad_pct": 0.05059971534747228,
+   "ad_divergence": false,
+   "hist_up": true,
+   "macd_cross": false,
+   "st_flip": true,
+   "up_rvol": 1.458744358756318,
+   "breakout_today": true,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 87.64,
+    "swing_high": 117.34,
+    "depth": 0.199,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 105.99,
+     "50.0%": 102.49,
+     "61.8%": 98.99
+    },
+    "extensions": {
+     "127.2%": 125.42,
+     "161.8%": 135.69,
+     "200.0%": 147.04
+    }
+   },
+   "patterns": [],
+   "ext20": 2.282144955592048,
+   "bar_date": "2026-12-30",
+   "symbol": "ABT",
+   "name": "Abbott Laboratories",
+   "signal": "Watch",
+   "score": 58.5,
+   "parts": {
+    "trend": 25,
+    "momentum": 20,
+    "volume": 12,
+    "patterns": 3,
+    "catalyst": -1.5
+   },
+   "plan": {
+    "entry": 113.47,
+    "stop": 108.32,
+    "stop_pct": 4.54,
+    "t1": 117.08,
+    "t2": 125.42,
+    "t3": 129.46,
+    "rr_t1": 0.7,
+    "rr_t2": 2.32,
+    "rr_t3": 3.11,
+    "target_basis": [
+     "swing highs x3",
+     "Fibonacci 127.2%",
+     "52-week high"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 65"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD histogram rising"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +17 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 3,
+     "text": "up day on 1.5x volume"
+    },
+    {
+     "cat": "Volume",
+     "pts": 3,
+     "text": "20-day accumulation/distribution +0.05"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day breakout on volume"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 58, needs 68",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.5 and 1.1)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-01-28",
+     "days_to": 28,
+     "last_date": "2026-10-21",
+     "last_surprise_pct": 0.0
+    },
+    "news": {
+     "items": [
+      {
+       "title": "Abbott Stock Turned $100,000 Into $87,000 In Five Years",
+       "link": "https://www.trefis.com/stock/abt/articles/640883/abbott-stock-every-100-000-held-since-2021-is-now-87-000/2026-12-31",
+       "publisher": "Trefis",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "How Much Could Baby-Formula Lawsuits Cost Abbott?",
+       "link": "https://www.trefis.com/stock/abt/articles/640329/how-much-could-baby-formula-lawsuits-cost-abbott/2026-12-31",
+       "publisher": "Trefis",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Abbott shares rise 4% after CMS hikes Cologuard Plus reimbursement by 26%",
+       "link": "https://finance.yahoo.com/healthcare/articles/abbott-shares-rise-4-cms-181631262.html",
+       "publisher": "Investing.com",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "Abbott’s Medicare Reimbursement Hike Surpasses Evercore’s Bull Case – ABT Stock Tracks Best Day In Nearly 2 Months",
+       "link": "https://stocktwits.com/news-articles/markets/equity/abbott-medicare-reimbursement-hike-surpasses-evercore-s-bull-case-abt-stock-tracks-best-day-in-nearly-2-months/cNdz480RaQv",
+       "publisher": "Stocktwits",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "Is the Recent Share Price Decline Creating an Opportunity in Abbott Laboratories (ABT)?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/recent-share-price-decline-creating-154206310.html",
+       "publisher": "Insider Monkey",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "Abbott Rises 4% as Reckitt’s $425 Million Baby Formula Settlement Eases Litigation Fears",
+       "link": "https://www.tikr.com/blog/abbott-rises-4-as-reckitts-425-million-baby-formula-settlement-eases-litigation-fears?ref=yahoofinance&tlnk=yf-261230-855mrwc2",
+       "publisher": "TIKR",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "Is Abbott (ABT) a Buy as Wall Street Analysts Look Optimistic?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/abbott-abt-buy-wall-street-133003321.html",
+       "publisher": "Zacks",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "Reckitt agrees to pay up to $425 million to settle baby formula claims",
+       "link": "https://www.proactiveinvestors.com/companies/news/1104143/reckitt-agrees-to-pay-up-to-425-million-to-settle-baby-formula-claims-1104143.html",
+       "publisher": "Proactive",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "Abbott Laboratories (ABT) Recall News Leaves Its Undervalued Narrative Intact",
+       "link": "https://finance.yahoo.com/healthcare/articles/abbott-laboratories-abt-recall-news-160737171.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 2,
+       "sentiment": -1
+      },
+      {
+       "title": "4 S&P 500 Healthcare Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
+       "link": "https://247wallst.com/investing/2026/12/29/4-sp-500-healthcare-dividend-stocks-that-struggled-in-2026-and-can-rebound-in-2027/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 2,
+       "sentiment": 0
+      },
+      {
+       "title": "Is Abbott Stock About To Rebound?",
+       "link": "https://www.trefis.com/stock/abt/articles/639701/is-abbott-stock-about-to-rebound-2/2026-12-29",
+       "publisher": "Trefis",
+       "age_days": 2,
+       "sentiment": 0
+      },
+      {
+       "title": "Boston Scientific, medtech valuations and Farapulse market share outlook",
+       "link": "https://finance.yahoo.com/healthcare/articles/boston-scientific-medtech-valuations-farapulse-182827442.html",
+       "publisher": "Investing.com",
+       "age_days": 3,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": -1
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": -1.5,
+    "summary": "news tone -1",
     "errors": [
      "sec: SEC skipped: set sec_user_agent to a real contact address"
     ]
@@ -9676,6 +9676,6 @@
    "avg_dollar_vol": 20433250.651669502
   }
  ],
- "elapsed_sec": 293.3,
- "requested": 3552
+ "elapsed_sec": 235.0,
+ "requested": 3549
 }
