@@ -1,0 +1,1179 @@
+{
+ "run_date": "2026-12-30",
+ "regime": {
+  "label": "Risk-off",
+  "spy_close": 736.27,
+  "spy_sma50": 737.41,
+  "spy_sma200": 737.77
+ },
+ "universe_size": 5844,
+ "analyzed": 179,
+ "liquid": 120,
+ "counts": {
+  "Confirmed Buy": 0,
+  "Early Entry": 0,
+  "Watch": 4,
+  "None": 116
+ },
+ "top": [
+  {
+   "close": 26.020000457763672,
+   "rsi": 63.672110799958624,
+   "macd": -0.00245839031790851,
+   "macd_sig": -0.14032785791290617,
+   "macd_hist": 0.13786946759499766,
+   "pctb": 0.9096055392702979,
+   "bw": 0.09342317289147402,
+   "sma20": 25.060999965667726,
+   "sma50": 25.425799942016603,
+   "sma200": 26.311500005722046,
+   "ema9": 25.179470239288978,
+   "ema21": 25.095104604394052,
+   "st": 24.231998718612314,
+   "chand_long": 24.96466880885278,
+   "atr": 0.44665700087791504,
+   "rvol": 2.8378354947079436,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 3.46,
+   "atr_pct": 1.716591056956129,
+   "avg_dollar_vol": 7511938.600745392,
+   "ret63": 0.055578128212363964,
+   "rs63": 0.09014270760576593,
+   "high52": 28.110000610351562,
+   "dist_52w_pct": -7.4,
+   "ad_pct": 0.2025313042956926,
+   "ad_divergence": false,
+   "hist_up": true,
+   "macd_cross": false,
+   "st_flip": true,
+   "up_rvol": 2.8378354947079436,
+   "breakout_today": true,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "down",
+    "swing_low": 23.61,
+    "swing_high": 28.11,
+    "depth": 0.536,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 25.33,
+     "50.0%": 25.86,
+     "61.8%": 26.39
+    },
+    "extensions": {
+     "127.2%": 29.33,
+     "161.8%": 30.89,
+     "200.0%": 32.61
+    }
+   },
+   "patterns": [],
+   "ext20": 2.1470624891382144,
+   "bar_date": "2026-12-30",
+   "symbol": "UTF",
+   "name": "Cohen & Steers Infrastructure Fund, Inc",
+   "signal": "Watch",
+   "score": 53.0,
+   "parts": {
+    "trend": 16,
+    "momentum": 16,
+    "volume": 18,
+    "patterns": 3,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 26.28,
+    "stop": 25.39,
+    "stop_pct": 3.4,
+    "t1": 26.88,
+    "t2": 27.56,
+    "t3": 28.11,
+    "rr_t1": 0.66,
+    "rr_t2": 1.43,
+    "rr_t3": 2.05,
+    "target_basis": [
+     "swing highs x2",
+     "swing highs x8",
+     "52-week high"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 64"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD histogram rising"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "3-month return +9 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "up day on 2.8x volume"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day accumulation/distribution +0.20"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day breakout on volume"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 53, needs 68",
+    "close above the 50 and 200-day averages",
+    "reward/risk of 1 to T1 and 2 to T2 (now 1.0 and 1.7)"
+   ],
+   "catalysts": {
+    "earnings": {},
+    "news": {
+     "items": [
+      {
+       "title": "Closed-End Funds Can Trade for Less Than What They Own. What $300,000 Across Four of Them Pays a Month, and the Catch Behind the Discount",
+       "link": "https://247wallst.com/personal-finance/2026/12/15/closed-end-funds-can-trade-for-less-than-what-they-own-what-300000-across-four-of-them-pays-a-month-and-the-catch-behind-the-discount/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 15,
+       "sentiment": 0
+      },
+      {
+       "title": "What Size Roth IRA Replaces a $105,000 Salary Tax-Free at 61?",
+       "link": "https://247wallst.com/personal-finance/2026/11/23/what-size-roth-ira-replaces-a-105000-salary-tax-free-at-61/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 37,
+       "sentiment": 0
+      },
+      {
+       "title": "How Much Does a 65-Year-Old Need in a Roth IRA to Collect $7,700 a Month Tax-Free Without Selling a Single Share?",
+       "link": "https://247wallst.com/personal-finance/2026/11/11/how-much-does-a-65-year-old-need-in-a-roth-ira-to-collect-7700-a-month-tax-free-without-selling-a-single-share/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 49,
+       "sentiment": 0
+      },
+      {
+       "title": "How a 66-Year-Old Collects $4,400 a Month From Just Three Tickers: FDVV, CSWC, and UTF",
+       "link": "https://247wallst.com/personal-finance/2026/11/01/how-a-66-year-old-collects-4400-a-month-from-just-three-tickers-fdvv-cswc-and-utf/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 59,
+       "sentiment": 0
+      },
+      {
+       "title": "RiverNorth Capital Builds $29 Million Position in Cohen & Steers Infrastructure Fund",
+       "link": "https://www.fool.com/coverage/filings/2026/03/09/rivernorth-capital-builds-usd29-million-position-in-cohen-and-steers-infrastructure-fund/",
+       "publisher": "Motley Fool",
+       "age_days": 296,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Thin trading: $7.5M a day",
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 1,
+   "tier": 1
+  },
+  {
+   "close": 14.5,
+   "rsi": 65.7968110340482,
+   "macd": 0.1610876230951348,
+   "macd_sig": 0.0534740859627596,
+   "macd_hist": 0.1076135371323752,
+   "pctb": 0.9229209948431671,
+   "bw": 0.11481844896079493,
+   "sma20": 13.828500032424927,
+   "sma50": 13.78520004272461,
+   "sma200": 14.073050026893617,
+   "ema9": 14.087089863604914,
+   "ema21": 13.872363658200902,
+   "st": 13.565069176199009,
+   "chand_long": 13.639749687120446,
+   "atr": 0.2806660840577097,
+   "rvol": 1.247765982674683,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 1.4,
+   "atr_pct": 1.9356281659152395,
+   "avg_dollar_vol": 4979765.043293762,
+   "ret63": 0.0661764406827916,
+   "rs63": 0.10074102007619357,
+   "high52": 15.170000076293945,
+   "dist_52w_pct": -4.4,
+   "ad_pct": -0.030146066734278956,
+   "ad_divergence": false,
+   "hist_up": true,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 1.247765982674683,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "down",
+    "swing_low": 12.71,
+    "swing_high": 15.17,
+    "depth": 0.728,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 13.65,
+     "50.0%": 13.94,
+     "61.8%": 14.23
+    },
+    "extensions": {
+     "127.2%": 15.84,
+     "161.8%": 16.69,
+     "200.0%": 17.63
+    }
+   },
+   "patterns": [],
+   "ext20": 2.3925226656064416,
+   "bar_date": "2026-12-30",
+   "symbol": "KYN",
+   "name": "Kayne Anderson Energy Infrastructure Fund, Inc.",
+   "signal": "Watch",
+   "score": 49.0,
+   "parts": {
+    "trend": 21,
+    "momentum": 20,
+    "volume": 3,
+    "patterns": 5,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 14.51,
+    "stop": 13.95,
+    "stop_pct": 3.87,
+    "t1": 14.69,
+    "t2": 14.86,
+    "t3": 15.11,
+    "rr_t1": 0.32,
+    "rr_t2": 0.62,
+    "rr_t3": 1.06,
+    "target_basis": [
+     "swing highs x2",
+     "swing high",
+     "swing highs x3"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 66"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD histogram rising"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +10 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 3,
+     "text": "up day on 1.2x volume"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 2,
+     "text": "within 5% of the 52-week high"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 49, needs 68",
+    "volume confirmation",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.3 and 0.6)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "last_date": "2011-02-04",
+     "last_surprise_pct": -9.1
+    },
+    "news": {
+     "items": [
+      {
+       "title": "Sitting on a $1.45 Million IRA at 61? The Roth Conversion Math That Turns Future RMDs Into $7,250 a Month Tax-Free",
+       "link": "https://247wallst.com/personal-finance/2026/11/15/sitting-on-a-1-45-million-ira-at-61-the-roth-conversion-math-that-turns-future-rmds-into-7250-a-month-tax-free/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 45,
+       "sentiment": 0
+      },
+      {
+       "title": "Kyron Capital Ltd (ASX:KYN) (FY 2026) Earnings Call Highlights: Strategic Reset Yields Sharper ...",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/kyron-capital-ltd-asx-kyn-110059182.html",
+       "publisher": "GuruFocus.com",
+       "age_days": 124,
+       "sentiment": 0
+      },
+      {
+       "title": "Energy Fund Yielding 7% and Up 14% in a Year Still Wasn’t Enough to Stop This $3 Million Exit",
+       "link": "https://www.fool.com/coverage/filings/2026/05/09/energy-fund-yielding-7-and-up-14-in-a-year-still-wasn-t-enough-to-stop-this-usd3-million-exit/",
+       "publisher": "Motley Fool",
+       "age_days": 235,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Thin trading: $5.0M a day",
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 2,
+   "tier": 1
+  },
+  {
+   "close": 24.100000381469727,
+   "rsi": 52.77385147166285,
+   "macd": 1.4457228574621368,
+   "macd_sig": 1.5146316519234935,
+   "macd_hist": -0.06890879446135667,
+   "pctb": 0.5258895162558084,
+   "bw": 0.44009843948273825,
+   "sma20": 23.82849998474121,
+   "sma50": 20.519800090789794,
+   "sma200": 20.268850009441376,
+   "ema9": 25.006346559915805,
+   "ema21": 23.766068348171864,
+   "st": 18.37428534907555,
+   "chand_long": 20.304785308666908,
+   "atr": 2.989868339584522,
+   "rvol": 4.419277319111986,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": -3.95,
+   "atr_pct": 12.406092499000145,
+   "avg_dollar_vol": 4874929.7713569645,
+   "ret63": 0.6034598010405647,
+   "rs63": 0.6380243804339667,
+   "high52": 43.95000076293945,
+   "dist_52w_pct": -45.2,
+   "ad_pct": 0.23030638554149865,
+   "ad_divergence": false,
+   "hist_up": false,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 3.1684178312761397,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "up",
+    "swing_low": 5.1,
+    "swing_high": 29.7,
+    "depth": 0.228,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 20.3,
+     "50.0%": 17.4,
+     "61.8%": 14.5
+    },
+    "extensions": {
+     "127.2%": 36.39,
+     "161.8%": 44.9,
+     "200.0%": 54.3
+    }
+   },
+   "patterns": [],
+   "ext20": 0.09080680681954195,
+   "bar_date": "2026-12-30",
+   "symbol": "AVRX",
+   "name": "Avere Therapeutics, Inc.",
+   "signal": "Watch",
+   "score": 42.0,
+   "parts": {
+    "trend": 25,
+    "momentum": 12,
+    "volume": 2,
+    "patterns": 3,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 29.15,
+    "stop": 23.17,
+    "stop_pct": 20.51,
+    "t1": 33.01,
+    "t2": 36.39,
+    "t3": 40.5,
+    "rr_t1": 0.65,
+    "rr_t2": 1.21,
+    "rr_t3": 1.9,
+    "target_basis": [
+     "swing highs x2",
+     "Fibonacci 127.2%",
+     "swing high"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "RSI 53"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +64 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": -4,
+     "text": "down day on 4.4x volume"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day accumulation/distribution +0.23"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 42, needs 68",
+    "MACD above its signal line",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.6 and 1.4)"
+   ],
+   "catalysts": {
+    "earnings": {},
+    "news": {
+     "items": [
+      {
+       "title": "Is Avere Therapeutics (AVRX) Trading At A Premium After Analyst Support?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/avere-therapeutics-avrx-trading-premium-100830711.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 10,
+       "sentiment": 0
+      },
+      {
+       "title": "Avere Therapeutics (AVRX) Tests Fair Value After Massive Shelf Filings And A Sharp Rebound",
+       "link": "https://finance.yahoo.com/healthcare/articles/avere-therapeutics-avrx-tests-fair-051459945.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 10,
+       "sentiment": 0
+      },
+      {
+       "title": "Avere Therapeutics wins UBS backing on $10B-plus potential for weekly pill",
+       "link": "https://www.proactiveinvestors.com/companies/news/1103703/avere-therapeutics-wins-ubs-backing-on-10b-plus-potential-for-weekly-pill-1103703.html",
+       "publisher": "Proactive",
+       "age_days": 14,
+       "sentiment": 1
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Very volatile: average daily range 12.4%",
+    "Wide stop: 20.5% below entry",
+    "Thin trading: $4.9M a day",
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 3,
+   "tier": 1
+  },
+  {
+   "close": 37.22999954223633,
+   "rsi": 57.38718551569978,
+   "macd": 0.11888140115084411,
+   "macd_sig": -0.20693722435031836,
+   "macd_hist": 0.3258186255011625,
+   "pctb": 0.7402184993931478,
+   "bw": 0.14438518028153552,
+   "sma20": 35.98200016021728,
+   "sma50": 36.65879989624023,
+   "sma200": 42.429550075531004,
+   "ema9": 36.493510981514284,
+   "ema21": 36.15625062544637,
+   "st": 34.39962938973615,
+   "chand_long": 35.16680683922438,
+   "atr": 0.9171730050241773,
+   "rvol": 1.0862019522417692,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": 0.73,
+   "atr_pct": 2.4635321415560907,
+   "avg_dollar_vol": 6598741.094547463,
+   "ret63": -0.027683503472081816,
+   "rs63": 0.0068810759213201456,
+   "high52": 51.18000030517578,
+   "dist_52w_pct": -27.3,
+   "ad_pct": 0.04969920611940462,
+   "ad_divergence": false,
+   "hist_up": true,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 1.0862019522417692,
+   "breakout_today": false,
+   "breakout_recent": false,
+   "fib": {
+    "direction": "down",
+    "swing_low": 33.1,
+    "swing_high": 45.41,
+    "depth": 0.335,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 37.8,
+     "50.0%": 39.25,
+     "61.8%": 40.71
+    },
+    "extensions": {
+     "127.2%": 48.76,
+     "161.8%": 53.02,
+     "200.0%": 57.72
+    }
+   },
+   "patterns": [],
+   "ext20": 1.3607022613864956,
+   "bar_date": "2026-12-30",
+   "symbol": "TYG",
+   "name": "Tortoise Energy Infrastructure Corporation",
+   "signal": "Watch",
+   "score": 38.0,
+   "parts": {
+    "trend": 16,
+    "momentum": 16,
+    "volume": 3,
+    "patterns": 3,
+    "catalyst": 0.0
+   },
+   "plan": {
+    "entry": 37.42,
+    "stop": 35.58,
+    "stop_pct": 4.9,
+    "t1": 38.18,
+    "t2": 40.73,
+    "t3": 43.75,
+    "rr_t1": 0.42,
+    "rr_t2": 1.81,
+    "rr_t3": 3.45,
+    "target_basis": [
+     "swing highs x2",
+     "swing highs x2",
+     "swing high"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 57"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD histogram rising"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "3-month return +1 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 3,
+     "text": "20-day accumulation/distribution +0.05"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 38, needs 68",
+    "close above the 50 and 200-day averages",
+    "volume confirmation",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.5 and 1.9)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "last_date": "2017-10-26",
+     "last_surprise_pct": -22.2
+    },
+    "news": {
+     "items": [
+      {
+       "title": "Tortoise Energy Infrastructure Corp's Dividend Analysis",
+       "link": "https://finance.yahoo.com/energy/articles/tortoise-energy-infrastructure-corps-dividend-110531062.html",
+       "publisher": "GuruFocus.com",
+       "age_days": 98,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 0
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 0.0,
+    "summary": "",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Thin trading: $6.6M a day",
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 4,
+   "tier": 1
+  }
+ ],
+ "alerts": [
+  {
+   "date": "2026-12-24",
+   "bars_ago": 3,
+   "type": "False breakdown",
+   "bias": "bullish",
+   "level": 9.26,
+   "low": 9.210000038146973,
+   "detail": "closed below 9.26, then back above it",
+   "symbol": "NEA",
+   "name": "Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest",
+   "close": 9.390000343322754,
+   "rvol": 1.8892236760512584,
+   "avg_dollar_vol": 38255132.129291676
+  },
+  {
+   "date": "2026-12-24",
+   "bars_ago": 3,
+   "type": "False breakdown",
+   "bias": "bullish",
+   "level": 9.51,
+   "low": 9.4399995803833,
+   "detail": "closed below 9.51, then back above it",
+   "symbol": "NAD",
+   "name": "Nuveen Municipal Income Fund Shares of Beneficial Interest",
+   "close": 9.640000343322754,
+   "rvol": 1.832306885493952,
+   "avg_dollar_vol": 29764438.69969859
+  },
+  {
+   "date": "2026-12-24",
+   "bars_ago": 3,
+   "type": "False breakdown",
+   "bias": "bullish",
+   "level": 8.12,
+   "low": 8.050000190734863,
+   "detail": "closed below 8.12, then back above it",
+   "symbol": "NMZ",
+   "name": "Nuveen Municipal High Income Opportunity Fund",
+   "close": 8.130000114440918,
+   "rvol": 1.8927828165647191,
+   "avg_dollar_vol": 24408209.192654133
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 4,
+   "type": "Spring",
+   "bias": "bullish",
+   "level": 9.06,
+   "low": 9.050000190734863,
+   "detail": "dipped below 9.06 and closed above it the same day",
+   "symbol": "NAC",
+   "name": "Nuveen California Quality Municipal Income Fund",
+   "close": 9.239999771118164,
+   "rvol": 1.4551944002668382,
+   "avg_dollar_vol": 19584440.255695056
+  },
+  {
+   "date": "2026-12-30",
+   "bars_ago": 0,
+   "type": "Upthrust",
+   "bias": "bearish",
+   "level": 34.0,
+   "detail": "pushed above 34.00 and closed below it the same day",
+   "symbol": "UTG",
+   "name": "Reaves Utility Income Fund Common Shares of Beneficial Interest",
+   "close": 33.459999084472656,
+   "rvol": 1.1422176035442277,
+   "avg_dollar_vol": 11838757.357277298
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 4,
+   "type": "Upthrust",
+   "bias": "bearish",
+   "level": 13.31,
+   "detail": "pushed above 13.31 and closed below it the same day",
+   "symbol": "NXP",
+   "name": "Nuveen Select Tax Free Income Portfolio",
+   "close": 12.770000457763672,
+   "rvol": 1.6555709240334644,
+   "avg_dollar_vol": 10065341.868131828
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 4,
+   "type": "Spring",
+   "bias": "bullish",
+   "level": 8.46,
+   "low": 8.430000305175781,
+   "detail": "dipped below 8.46 and closed above it the same day",
+   "symbol": "MYN",
+   "name": "Blackrock MuniYield New York Quality Fund, Inc.",
+   "close": 8.510000228881836,
+   "rvol": 1.5231621354399807,
+   "avg_dollar_vol": 9145321.895826435
+  },
+  {
+   "date": "2026-12-29",
+   "bars_ago": 1,
+   "type": "False breakout",
+   "bias": "bearish",
+   "level": 11.92,
+   "detail": "closed above 11.92, then back below it",
+   "symbol": "RQI",
+   "name": "Cohen & Steers Quality Income Realty Fund Inc Common Shares",
+   "close": 11.649999618530273,
+   "rvol": 1.3357633450733817,
+   "avg_dollar_vol": 7694495.573214054
+  },
+  {
+   "date": "2026-12-24",
+   "bars_ago": 3,
+   "type": "False breakdown",
+   "bias": "bullish",
+   "level": 51.09,
+   "low": 50.84000015258789,
+   "detail": "closed below 51.09, then back above it",
+   "symbol": "PLBC",
+   "name": "Plumas Bancorp",
+   "close": 50.58000183105469,
+   "rvol": 0.20432830918579614,
+   "avg_dollar_vol": 7601865.61753006
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 4,
+   "type": "Spring",
+   "bias": "bullish",
+   "level": 7.99,
+   "low": 7.960000038146973,
+   "detail": "dipped below 7.99 and closed above it the same day",
+   "symbol": "VMO",
+   "name": "Invesco Municipal Opportunity Trust",
+   "close": 8.130000114440918,
+   "rvol": 2.33230114331996,
+   "avg_dollar_vol": 7047766.461923075
+  },
+  {
+   "date": "2026-12-24",
+   "bars_ago": 3,
+   "type": "False breakdown",
+   "bias": "bullish",
+   "level": 8.69,
+   "low": 8.600000381469727,
+   "detail": "closed below 8.69, then back above it",
+   "symbol": "MMU",
+   "name": "Western Asset Managed Municipals Fund, Inc.",
+   "close": 8.739999771118164,
+   "rvol": 1.6452906829144454,
+   "avg_dollar_vol": 6945004.540243531
+  },
+  {
+   "date": "2026-12-24",
+   "bars_ago": 3,
+   "type": "False breakdown",
+   "bias": "bullish",
+   "level": 8.44,
+   "low": 8.390000343322754,
+   "detail": "closed below 8.44, then back above it",
+   "symbol": "NDMO",
+   "name": "Nuveen Dynamic Municipal Opportunities Fund Common Shares of Beneficial Interest",
+   "close": 8.529999732971191,
+   "rvol": 2.3326050109174346,
+   "avg_dollar_vol": 6287387.238480997
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 4,
+   "type": "False breakdown",
+   "bias": "bullish",
+   "level": 8.06,
+   "low": 7.96999979019165,
+   "detail": "closed below 8.06, then back above it",
+   "symbol": "VKQ",
+   "name": "Invesco Municipal Trust",
+   "close": 8.220000267028809,
+   "rvol": 1.5599774750113407,
+   "avg_dollar_vol": 5546879.68661356
+  },
+  {
+   "date": "2026-12-28",
+   "bars_ago": 2,
+   "type": "Upthrust",
+   "bias": "bearish",
+   "level": 9.68,
+   "detail": "pushed above 9.68 and closed below it the same day",
+   "symbol": "BTZ",
+   "name": "BlackRock Credit Allocation Income Trust",
+   "close": 9.300000190734863,
+   "rvol": 0.9907602256450159,
+   "avg_dollar_vol": 5302462.883248568
+  },
+  {
+   "date": "2026-12-24",
+   "bars_ago": 3,
+   "type": "False breakdown",
+   "bias": "bullish",
+   "level": 21.65,
+   "low": 21.610000610351562,
+   "detail": "closed below 21.65, then back above it",
+   "symbol": "BTT",
+   "name": "BlackRock Municipal 2030 Target Term Trust",
+   "close": 21.760000228881836,
+   "rvol": 1.344319544025513,
+   "avg_dollar_vol": 4966588.617284203
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 4,
+   "type": "Spring",
+   "bias": "bullish",
+   "level": 8.3,
+   "low": 8.260000228881836,
+   "detail": "dipped below 8.30 and closed above it the same day",
+   "symbol": "VGM",
+   "name": "Invesco Trust for Investment Grade Municipals",
+   "close": 8.470000267028809,
+   "rvol": 1.3666893516628102,
+   "avg_dollar_vol": 4814648.236590385
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 4,
+   "type": "Spring",
+   "bias": "bullish",
+   "level": 10.47,
+   "low": 10.40999984741211,
+   "detail": "dipped below 10.47 and closed above it the same day",
+   "symbol": "NKX",
+   "name": "Nuveen California AMT-Free Quality Municipal Income Fund",
+   "close": 10.40999984741211,
+   "rvol": 1.5697127097787507,
+   "avg_dollar_vol": 4477252.488453483
+  },
+  {
+   "date": "2026-12-24",
+   "bars_ago": 3,
+   "type": "Upthrust",
+   "bias": "bearish",
+   "level": 19.05,
+   "detail": "pushed above 19.05 and closed below it the same day",
+   "symbol": "CSQ",
+   "name": "Calamos Strategic Total Return Fund",
+   "close": 18.5,
+   "rvol": 0.9280908135725912,
+   "avg_dollar_vol": 4455503.24948349
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 4,
+   "type": "Spring",
+   "bias": "bullish",
+   "level": 7.14,
+   "low": 7.099999904632568,
+   "detail": "dipped below 7.14 and closed above it the same day",
+   "symbol": "VKI",
+   "name": "Invesco Advantage Municipal Income Trust II Common Shares of Beneficial Interest (DE)",
+   "close": 7.349999904632568,
+   "rvol": 2.3486611881007975,
+   "avg_dollar_vol": 4018523.302825904
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 4,
+   "type": "Spring",
+   "bias": "bullish",
+   "level": 8.94,
+   "low": 8.850000381469727,
+   "detail": "dipped below 8.94 and closed above it the same day",
+   "symbol": "NAN",
+   "name": "Nuveen New York Quality Municipal Income Fund",
+   "close": 9.100000381469727,
+   "rvol": 1.5367281582952816,
+   "avg_dollar_vol": 3912580.450787449
+  },
+  {
+   "date": "2026-12-24",
+   "bars_ago": 3,
+   "type": "False breakdown",
+   "bias": "bullish",
+   "level": 10.93,
+   "low": 10.84000015258789,
+   "detail": "closed below 10.93, then back above it",
+   "symbol": "RFMZ",
+   "name": "RiverNorth Flexible Municipal Income Fund II, Inc.",
+   "close": 11.109999656677246,
+   "rvol": 1.8606040606492176,
+   "avg_dollar_vol": 3379586.4429121017
+  },
+  {
+   "date": "2026-12-24",
+   "bars_ago": 3,
+   "type": "False breakdown",
+   "bias": "bullish",
+   "level": 7.71,
+   "low": 7.690000057220459,
+   "detail": "closed below 7.71, then back above it",
+   "symbol": "WIW",
+   "name": "Western Asset Inflation-Linked Opportunities & Income Fund",
+   "close": 7.659999847412109,
+   "rvol": 0.8669388035126235,
+   "avg_dollar_vol": 3331764.8831148148
+  },
+  {
+   "date": "2026-12-23",
+   "bars_ago": 4,
+   "type": "Spring",
+   "bias": "bullish",
+   "level": 8.7,
+   "low": 8.65999984741211,
+   "detail": "dipped below 8.70 and closed above it the same day",
+   "symbol": "VCV",
+   "name": "Invesco California Value Municipal Income Trust",
+   "close": 8.699999809265137,
+   "rvol": 2.2922851165223457,
+   "avg_dollar_vol": 3240302.9113024236
+  },
+  {
+   "date": "2026-12-28",
+   "bars_ago": 2,
+   "type": "Upthrust",
+   "bias": "bearish",
+   "level": 14.02,
+   "detail": "pushed above 14.02 and closed below it the same day",
+   "symbol": "ETV",
+   "name": "Eaton Vance Corporation Eaton Vance Tax-Managed Buy-Write Opportunities Fund Common Shares of Beneficial Interest",
+   "close": 13.829999923706055,
+   "rvol": 1.0941774571999652,
+   "avg_dollar_vol": 3165667.330903244
+  }
+ ],
+ "elapsed_sec": 288.6,
+ "requested": 3552
+}
