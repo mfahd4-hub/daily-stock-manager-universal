@@ -7,13 +7,13 @@
   "spy_sma200": 738.34
  },
  "universe_size": 5845,
- "analyzed": 3510,
- "liquid": 3116,
+ "analyzed": 3507,
+ "liquid": 3115,
  "counts": {
   "Confirmed Buy": 0,
   "Early Entry": 8,
   "Watch": 496,
-  "None": 2612
+  "None": 2611
  },
  "top": [
   {
@@ -191,7 +191,7 @@
    "catalysts": {
     "earnings": {
      "next_date": "2027-02-12",
-     "days_to": 42,
+     "days_to": 41,
      "last_date": "2026-11-05",
      "last_surprise_pct": 44.4
     },
@@ -201,84 +201,84 @@
        "title": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
        "link": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html",
        "publisher": "Yahoo Finance Video",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 1
       },
       {
        "title": "What the fast food industry should expect after floundering in 2026",
        "link": "https://finance.yahoo.com/video/what-the-fast-food-industry-should-expect-after-floundering-in-2026-144607588.html",
        "publisher": "Yahoo Finance Video",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 0
       },
       {
        "title": "Chipotle Mexican Grill vs. Wendy's: Which Stock Is a Better Buy for 2027?",
        "link": "https://www.fool.com/coverage/better-buy/2026/12/31/chipotle-mexican-grill-vs-wendys-which-stock-is-a-better-buy-for-2027/",
        "publisher": "Motley Fool",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 0
       },
       {
        "title": "These 3 Restaurant Stocks Let Investors Collect Royalties Without Owning a Franchise",
        "link": "https://247wallst.com/investing/2026/12/29/these-3-restaurant-stocks-let-investors-collect-royalties-without-owning-a-franchise/",
        "publisher": "24/7 Wall St.",
-       "age_days": 3,
+       "age_days": 4,
        "sentiment": 0
       },
       {
        "title": "Restaurant Franchise Owners Are Going Bankrupt Thanks to Inflation, Debt Costs",
        "link": "https://finance.yahoo.com/small-business/articles/restaurant-franchise-owners-going-bankrupt-113000595.html",
        "publisher": "Bloomberg",
-       "age_days": 3,
+       "age_days": 4,
        "sentiment": 0
       },
       {
        "title": "Can Dave's Way Turn Better Execution Into Sales Growth for Wendy's?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/daves-way-turn-better-execution-162400498.html",
        "publisher": "Zacks",
-       "age_days": 4,
+       "age_days": 5,
        "sentiment": 0
       },
       {
        "title": "Wendy’s Broke Up With One of Its Biggest Franchisees. Now It’s Keeping Over 163 of the Restaurants: ‘This is Our Dave’s Way Strategy’",
        "link": "https://www.entrepreneur.com/business-news/wendys-cut-ties-with-one-of-its-biggest-franchisees-now-its-taking-over-163",
        "publisher": "Entrepreneur",
-       "age_days": 9,
+       "age_days": 10,
        "sentiment": 0
       },
       {
        "title": "Wendy’s bids $53.1m for 163 Meritage restaurants",
        "link": "https://www.verdictfoodservice.com/news/wendys-bids-53-1m-for-163-meritage-restaurants/",
        "publisher": "Verdict Food Service",
-       "age_days": 9,
+       "age_days": 10,
        "sentiment": 0
       },
       {
        "title": "Wendy's to Acquire 163 Meritage Restaurants, Boosts Dave's Way Plan",
        "link": "https://finance.yahoo.com/markets/stocks/articles/wendys-acquire-163-meritage-restaurants-141000369.html",
        "publisher": "Zacks",
-       "age_days": 9,
+       "age_days": 10,
        "sentiment": 0
       },
       {
        "title": "Wendy's (WEN) Stock Could Be Trading At A Premium As It Buys 163 Restaurants",
        "link": "https://finance.yahoo.com/markets/stocks/articles/wendys-wen-stock-could-trading-100617846.html",
        "publisher": "Simply Wall St.",
-       "age_days": 9,
+       "age_days": 10,
        "sentiment": 0
       },
       {
        "title": "Wendy's (WEN) Could Be 12% Above Fair Value On The Meritage Deal",
        "link": "https://finance.yahoo.com/markets/stocks/articles/wendys-wen-could-12-above-071029005.html",
        "publisher": "Simply Wall St.",
-       "age_days": 9,
+       "age_days": 10,
        "sentiment": 0
       },
       {
        "title": "Ruby Tuesday closed 60 units this year",
        "link": "https://www.restaurantdive.com/news/ruby-tuesday-closes-60-restaurants-2026/886601/",
        "publisher": "Restaurant Dive",
-       "age_days": 10,
+       "age_days": 11,
        "sentiment": 0
       }
      ],
@@ -486,94 +486,94 @@
    "catalysts": {
     "earnings": {
      "next_date": "2027-03-11",
-     "days_to": 69,
+     "days_to": 68,
      "last_date": "2026-11-30",
      "last_surprise_pct": 237.5
     },
     "news": {
      "items": [
       {
+       "title": "Why Rubrik Stock Surged 17.6% This Week",
+       "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-rubrik-stock-surged-17-6-this-week/",
+       "publisher": "Motley Fool",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
        "title": "Why Is Salesforce (CRM) Down 16.6% Since Last Earnings Report?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/why-salesforce-crm-down-16-153003892.html",
        "publisher": "Zacks",
-       "age_days": 0,
+       "age_days": 1,
        "sentiment": 0
       },
       {
        "title": "Rubrik Stock Nearly Quadrupled From Its Low. Time to Take Profits?",
        "link": "https://247wallst.com/investing/2027/01/01/rubrik-stock-nearly-quadrupled-from-its-low-time-to-take-profits/",
        "publisher": "24/7 Wall St.",
-       "age_days": 0,
+       "age_days": 1,
        "sentiment": 0
       },
       {
        "title": "The 'cyber Hunger Games' have begun: Rubrik CEO explains what's needed to survive cyber threats",
        "link": "https://finance.yahoo.com/video/the-cyber-hunger-games-have-begun-rubrik-ceo-explains-whats-needed-to-survive-cyber-threats-213043427.html",
        "publisher": "Yahoo Finance Video",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 0
       },
       {
        "title": "Rubrik Stock Is Cheaper Than Palo Alto On Sales",
        "link": "https://www.trefis.com/stock/rbrk/articles/640822/rubrik-stock-is-cheaper-than-palo-alto-on-sales/2026-12-31",
        "publisher": "Trefis",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 0
       },
       {
        "title": "Why Is MongoDB (MDB) Up 5.4% Since Last Earnings Report?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/why-mongodb-mdb-5-4-153003096.html",
        "publisher": "Zacks",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 0
       },
       {
        "title": "Cybersecurity Stocks Rally as Google and Anthropic Face AI Hacking Threats",
        "link": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rally-google-anthropic-151404830.html",
        "publisher": "GuruFocus.com",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 0
       },
       {
        "title": "Can AvePoint Stock Keep Surging Before Margins Catch Up?",
        "link": "https://www.trefis.com/stock/avpt/articles/640666/can-avepoint-stock-keep-surging-before-margins-catch-up/2026-12-31",
        "publisher": "Trefis",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 0
       },
       {
        "title": "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Pressure Valuations",
        "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130752277.html",
        "publisher": "Simply Wall St.",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 0
       },
       {
        "title": "3 Funds With Software Exposure After Wyoming's Cyberattack Emergency",
        "link": "https://finance.yahoo.com/markets/stocks/articles/3-funds-software-exposure-wyomings-120945848.html",
        "publisher": "Simply Wall St.",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 0
       },
       {
        "title": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
        "link": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-extend-rally-google-100739543.html",
        "publisher": "Investing.com",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 0
       },
       {
        "title": "Why Are Investors Rushing Into Rubrik (RBRK) Ahead of 2027?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/why-investors-rushing-rubrik-rbrk-035124856.html",
        "publisher": "Insider Monkey",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Why Rubrik Stock Crushed the Market on Wednesday",
-       "link": "https://www.fool.com/investing/2026/12/30/why-rubrik-stock-crushed-the-market-on-wednesday/",
-       "publisher": "Motley Fool",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 0
       }
      ],
@@ -768,98 +768,98 @@
    "catalysts": {
     "earnings": {
      "next_date": "2027-01-29",
-     "days_to": 28,
+     "days_to": 27,
      "last_date": "2026-10-30",
      "last_surprise_pct": 8.4
     },
     "news": {
      "items": [
       {
+       "title": "Barron’s Says Occidental Is an Acquisition Target With OXY Stock Down 20% Since March",
+       "link": "https://247wallst.com/investing/2027/01/02/barrons-says-occidental-is-an-acquisition-target-with-oxy-stock-down-20-since-march/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "The U.S. Has 38% Less Emergency Oil to Hold Prices Down Than When the Spring 2026 Iran War Began",
+       "link": "https://247wallst.com/investing/2027/01/02/the-u-s-has-38-less-emergency-oil-to-hold-prices-down-than-when-the-spring-2026-iran-war-began/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "If I Were Entering 2027 in My 60s, I’d Anchor It With These 3 Rock-Solid Dividend Stocks.",
+       "link": "https://www.fool.com/investing/2027/01/01/if-i-were-entering-2027-in-my-60s-id-anchor-it-with-these-3-rock-solid-dividend-stocks/",
+       "publisher": "Motley Fool",
+       "age_days": 1,
+       "sentiment": 0
+      },
+      {
+       "title": "The Dow’s 10 Highest Yielders Beat the Magnificent Seven by 18 Points",
+       "link": "https://247wallst.com/investing/2027/01/01/the-dows-10-highest-yielders-beat-the-magnificent-seven-by-18-points/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 1,
+       "sentiment": 1
+      },
+      {
        "title": "Oil Ends 2026 With “Little Stock Buffer” as Brent Jumps 7%. That’s Good News for Exxon",
        "link": "https://www.tikr.com/blog/oil-ends-2026-with-little-stock-buffer-as-brent-jumps-7-thats-good-news-for-exxon?ref=yahoofinance&tlnk=yf-270101-r76g2cwv",
        "publisher": "TIKR",
-       "age_days": 0,
+       "age_days": 1,
        "sentiment": 1
       },
       {
        "title": "Should Iraq Oil Expansion Require Action From Chevron (CVX) Investors?",
        "link": "https://finance.yahoo.com/energy/articles/iraq-oil-expansion-require-action-140906894.html",
        "publisher": "Simply Wall St.",
-       "age_days": 0,
+       "age_days": 1,
        "sentiment": 0
       },
       {
        "title": "An Oil Spike Isn't A Raise For ExxonMobil Owners",
        "link": "https://www.trefis.com/stock/xom/articles/640737/an-oil-spike-isn-t-a-raise-for-exxonmobil-owners/2026-12-31",
        "publisher": "Trefis",
-       "age_days": 0,
+       "age_days": 1,
        "sentiment": 1
       },
       {
        "title": "Nike Tops the 2027 Dogs of the Dow. Can It Afford the Dividend?",
        "link": "https://247wallst.com/investing/2027/01/01/nike-tops-the-2027-dogs-of-the-dow-can-it-afford-the-dividend/",
        "publisher": "24/7 Wall St.",
-       "age_days": 0,
+       "age_days": 1,
        "sentiment": 1
       },
       {
        "title": "Chevron or Energy Transfer: Only One Gets My Dividend Dollars for the Next 10 Years",
        "link": "https://www.tikr.com/blog/chevron-or-energy-transfer-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-270101-36mj4q4m",
        "publisher": "TIKR",
-       "age_days": 0,
+       "age_days": 1,
        "sentiment": 0
       },
       {
        "title": "Chevron (CVX) Gains As Market Dips: What You Should Know",
        "link": "https://finance.yahoo.com/markets/stocks/articles/chevron-cvx-gains-market-dips-214504074.html",
        "publisher": "Zacks",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 0
       },
       {
        "title": "What Are the Dogs of the Dow for 2027?",
        "link": "https://www.kiplinger.com/investing/what-are-the-dogs-of-the-dow-for-2026",
        "publisher": "Kiplinger",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 0
       },
       {
        "title": "Top Analyst Reports for Chevron, Palo Alto Networks & Intel",
        "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-chevron-palo-191500271.html",
        "publisher": "Zacks",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 1
-      },
-      {
-       "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
-       "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/",
-       "publisher": "Motley Fool",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Can High Crude Prices and Exploration Successes Support BP's Growth?",
-       "link": "https://finance.yahoo.com/energy/articles/high-crude-prices-exploration-successes-160800603.html",
-       "publisher": "Zacks",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Chevron's Inflation Edge Is Smaller Than It Looks",
-       "link": "https://www.trefis.com/stock/cvx/articles/640703/chevron-s-inflation-edge-is-smaller-than-it-looks/2026-12-31",
-       "publisher": "Trefis",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "5 Energy Stocks That Stood Out With Dividend Hikes in 2026",
-       "link": "https://finance.yahoo.com/energy/articles/5-energy-stocks-stood-dividend-122300737.html",
-       "publisher": "Zacks",
-       "age_days": 1,
-       "sentiment": 0
       }
      ],
-     "net_3d": 4
+     "net_3d": 5
     },
     "analyst": {
      "up": 0,
@@ -868,7 +868,7 @@
     },
     "sec": {},
     "score": 5.0,
-    "summary": "news tone +4",
+    "summary": "news tone +5",
     "errors": [
      "sec: SEC skipped: set sec_user_agent to a real contact address"
     ]
@@ -1049,7 +1049,7 @@
    "catalysts": {
     "earnings": {
      "next_date": "2027-03-04",
-     "days_to": 62,
+     "days_to": 61,
      "last_date": "2026-12-03",
      "last_surprise_pct": 26.3
     },
@@ -1059,84 +1059,84 @@
        "title": "Samsara Inc. (IOT) Is Up 6.24% in One Week: What You Should Know",
        "link": "https://finance.yahoo.com/markets/stocks/articles/samsara-inc-iot-6-24-160005201.html",
        "publisher": "Zacks",
-       "age_days": 9,
+       "age_days": 10,
        "sentiment": 0
       },
       {
        "title": "Samsara (IOT) Outperformed on Strong Top-Line Beat and Outlook Boost",
        "link": "https://finance.yahoo.com/markets/stocks/articles/samsara-iot-outperformed-strong-top-144510334.html",
        "publisher": "Insider Monkey",
-       "age_days": 10,
+       "age_days": 11,
        "sentiment": 1
       },
       {
        "title": "Samsara Stock Is Near a 52-Week High, and Marc Andreessen Is Selling",
        "link": "https://247wallst.com/investing/2026/12/20/samsara-stock-is-near-a-52-week-high-and-marc-andreessen-is-selling/",
        "publisher": "24/7 Wall St.",
-       "age_days": 12,
+       "age_days": 13,
        "sentiment": 0
       },
       {
        "title": "Samsara (IOT) Stock Looks Fully Priced on Current Sales",
        "link": "https://finance.yahoo.com/markets/stocks/articles/samsara-iot-stock-looks-fully-042348416.html",
        "publisher": "Simply Wall St.",
-       "age_days": 14,
+       "age_days": 15,
        "sentiment": 0
       },
       {
        "title": "Samsara Stock Gets An Analyst Earnings Upgrade Boost",
        "link": "https://finance.yahoo.com/markets/stocks/articles/samsara-stock-gets-analyst-earnings-032245218.html",
        "publisher": "Simply Wall St.",
-       "age_days": 14,
+       "age_days": 15,
        "sentiment": 1
       },
       {
        "title": "3 Reasons Samsara (IOT) Could Look Pricey Following Earnings Estimate Revisions",
        "link": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-samsara-iot-could-021754563.html",
        "publisher": "Simply Wall St.",
-       "age_days": 14,
+       "age_days": 15,
        "sentiment": 0
       },
       {
        "title": "Can Samsara Inc. (IOT) Climb 25.39% to Reach the Level Wall Street Analysts Expect?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/samsara-inc-iot-climb-25-194707567.html",
        "publisher": "Zacks",
-       "age_days": 16,
+       "age_days": 17,
        "sentiment": 0
       },
       {
        "title": "Samsara Inc. (IOT) Just Overtook the 50-Day Moving Average",
        "link": "https://finance.yahoo.com/markets/stocks/articles/samsara-inc-iot-just-overtook-194252931.html",
        "publisher": "Zacks",
-       "age_days": 16,
+       "age_days": 17,
        "sentiment": 0
       },
       {
        "title": "Why Samsara Inc. (IOT) Might be Well Poised for a Surge",
        "link": "https://finance.yahoo.com/markets/stocks/articles/why-samsara-inc-iot-might-162001831.html",
        "publisher": "Zacks",
-       "age_days": 16,
+       "age_days": 17,
        "sentiment": 1
       },
       {
        "title": "3 US Stocks That Could Gain From Stronger India Trade Ties",
        "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-stocks-could-gain-081049802.html",
        "publisher": "Simply Wall St.",
-       "age_days": 17,
+       "age_days": 18,
        "sentiment": 0
       },
       {
        "title": "Signal: Samsara Stock Could Have a Strong Start to 2027",
        "link": "https://finance.yahoo.com/markets/stocks/articles/signal-samsara-stock-could-strong-193928628.html",
        "publisher": "Schaeffer's Investment Research",
-       "age_days": 18,
+       "age_days": 19,
        "sentiment": 1
       },
       {
        "title": "Netflix downgraded, Roblox upgraded: Wall Street's top analyst calls",
        "link": "https://finance.yahoo.com/markets/stocks/articles/airbnb-upgraded-zscaler-downgraded-wall-133507400.html",
        "publisher": "The Fly",
-       "age_days": 21,
+       "age_days": 22,
        "sentiment": 0
       }
      ],
@@ -1339,7 +1339,7 @@
    "catalysts": {
     "earnings": {
      "next_date": "2027-01-26",
-     "days_to": 25,
+     "days_to": 24,
      "last_date": "2026-10-27",
      "last_surprise_pct": 11.3
     },
@@ -1349,84 +1349,84 @@
        "title": "3 Cybersecurity Stocks To Watch After AI Attacks Exposed Critical Infrastructure Risks",
        "link": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-watch-ai-141033929.html",
        "publisher": "Simply Wall St.",
-       "age_days": 2,
+       "age_days": 3,
        "sentiment": 0
       },
       {
        "title": "Brokers Suggest Investing in Commvault (CVLT): Read This Before Placing a Bet",
        "link": "https://finance.yahoo.com/markets/stocks/articles/brokers-suggest-investing-commvault-cvlt-133003895.html",
        "publisher": "Zacks",
-       "age_days": 3,
+       "age_days": 4,
        "sentiment": 0
       },
       {
        "title": "Is Buying Commvault Stock Near A High A Mistake?",
        "link": "https://www.trefis.com/stock/cvlt/articles/638019/is-buying-commvault-stock-near-a-high-a-mistake/2026-12-23",
        "publisher": "Trefis",
-       "age_days": 9,
+       "age_days": 10,
        "sentiment": 0
       },
       {
        "title": "European Central Bank Endorses Cash for Emergencies; Integrated Quantum Technologies (CSE:VEIL) Files SIFER Patent for Data Security",
        "link": "https://canadianmarkets.news/european-central-bank-endorses-cash-for-emergencies-integrated-quantum-technologies-cseveil-files-sifer-patent-for-data-security/",
        "publisher": "CanadianMarkets.news",
-       "age_days": 10,
+       "age_days": 11,
        "sentiment": 0
       },
       {
        "title": "What Would Slower Growth Do To Rubrik Stock?",
        "link": "https://www.trefis.com/stock/rbrk/articles/637154/what-would-slower-growth-do-to-rubrik-stock/2026-12-21",
        "publisher": "Trefis",
-       "age_days": 11,
+       "age_days": 12,
        "sentiment": 0
       },
       {
        "title": "What Sent Rubrik Stock Higher On Friday?",
        "link": "https://www.trefis.com/stock/rbrk/articles/637129/what-sent-rubrik-stock-higher-on-friday/2026-12-21",
        "publisher": "Trefis",
-       "age_days": 11,
+       "age_days": 12,
        "sentiment": 0
       },
       {
        "title": "Is Commvault Systems (CVLT) Still A Bargain After A 152% Run?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/commvault-systems-cvlt-still-bargain-061350300.html",
        "publisher": "Simply Wall St.",
-       "age_days": 15,
+       "age_days": 16,
        "sentiment": 0
       },
       {
        "title": "Commvault Systems (CVLT) Could Be 9% Undervalued Following Rising Earnings Expectations",
        "link": "https://finance.yahoo.com/markets/stocks/articles/commvault-systems-cvlt-could-9-042258791.html",
        "publisher": "Simply Wall St.",
-       "age_days": 15,
+       "age_days": 16,
        "sentiment": 0
       },
       {
        "title": "Commvault's 2027 Outlook: SaaS Platform Adoption Drives Scaled Recurring Revenue Growth",
        "link": "https://www.fool.com/coverage/moneyball/2026/12/16/commvault-s-2027-outlook-saas-platform-adoption-drives-scaled-recurring-revenue-growth/",
        "publisher": "Motley Fool",
-       "age_days": 15,
+       "age_days": 16,
        "sentiment": 0
       },
       {
        "title": "Commvault Systems (CVLT) Advances While Market Declines: Some Information for Investors",
        "link": "https://finance.yahoo.com/markets/stocks/articles/commvault-systems-cvlt-advances-while-215003068.html",
        "publisher": "Zacks",
-       "age_days": 17,
+       "age_days": 18,
        "sentiment": 0
       },
       {
        "title": "2 Cybersecurity Stocks to Buy and 1 AI Software Stock to Avoid as Chip Stocks Slide",
        "link": "https://www.marketbeat.com/articles/2-cybersecurity-stocks-to-buy-and-1-ai-software-stock-to-avoid-as-chip-stocks-slide/?utm_source=yahoofinance&utm_medium=yahoofinance",
        "publisher": "MarketBeat",
-       "age_days": 18,
+       "age_days": 19,
        "sentiment": 0
       },
       {
        "title": "Commvault Systems (CVLT) Stock Sinks As Market Gains: Here's Why",
        "link": "https://finance.yahoo.com/markets/stocks/articles/commvault-systems-cvlt-stock-sinks-214504192.html",
        "publisher": "Zacks",
-       "age_days": 23,
+       "age_days": 24,
        "sentiment": 0
       }
      ],
@@ -1622,21 +1622,21 @@
        "title": "Discover 3 Undiscovered Gems in the US Market",
        "link": "https://finance.yahoo.com/markets/stocks/articles/discover-3-undiscovered-gems-us-113323702.html",
        "publisher": "Simply Wall St.",
-       "age_days": 217,
+       "age_days": 218,
        "sentiment": 0
       },
       {
        "title": "Oil’s Decline Opens the Door on These 4 Sub-$30 Buys",
        "link": "https://247wallst.com/investing/2026/05/05/oils-decline-opens-the-door-on-these-4-sub-30-buys/",
        "publisher": "24/7 Wall St.",
-       "age_days": 241,
+       "age_days": 242,
        "sentiment": 0
       },
       {
        "title": "3 Undiscovered Gems In The US Market With Strong Potential",
        "link": "https://finance.yahoo.com/markets/stocks/articles/3-undiscovered-gems-us-market-113255435.html",
        "publisher": "Simply Wall St.",
-       "age_days": 246,
+       "age_days": 247,
        "sentiment": 1
       }
      ],
@@ -1828,7 +1828,7 @@
    "catalysts": {
     "earnings": {
      "next_date": "2027-03-10",
-     "days_to": 68,
+     "days_to": 67,
      "last_date": "2026-12-02",
      "last_surprise_pct": 66.7
     },
@@ -1838,84 +1838,84 @@
        "title": "Netskope (NTSK) Up 18.1% Since Last Earnings Report: Can It Continue?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/netskope-ntsk-18-1-since-153004822.html",
        "publisher": "Zacks",
-       "age_days": 0,
+       "age_days": 1,
        "sentiment": 0
       },
       {
        "title": "What Next For Netskope Stock After The Jump?",
        "link": "https://www.trefis.com/stock/ntsk/articles/640803/what-next-for-netskope-stock-after-the-jump/2026-12-31",
        "publisher": "Trefis",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 1
       },
       {
        "title": "Netskope's Run Rewarded Patience More Than Foresight",
        "link": "https://www.trefis.com/stock/ntsk/articles/640620/netskope-s-run-rewarded-patience-more-than-foresight/2026-12-31",
        "publisher": "Trefis",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 0
       },
       {
        "title": "Wall Street Is Betting Big on Netskope (NTSK). Here’s Why",
        "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-betting-big-netskope-035334848.html",
        "publisher": "Insider Monkey",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 0
       },
       {
        "title": "Cisco Stock Leads a Surprising Wall Street Shift for 2027",
        "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-leads-surprising-wall-153232546.html",
        "publisher": "GuruFocus.com",
-       "age_days": 2,
+       "age_days": 3,
        "sentiment": 0
       },
       {
        "title": "3 Cybersecurity Stocks Gaining Attention as AI Security Spending Comes Into Focus",
        "link": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-gaining-attention-070836647.html",
        "publisher": "Simply Wall St.",
-       "age_days": 2,
+       "age_days": 3,
        "sentiment": 0
       },
       {
        "title": "Cybersecurity ETFs to Buy Before 2027 as AI Chaos Reshapes Threat Landscape",
        "link": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-etfs-buy-2027-ai-132100408.html",
        "publisher": "Zacks",
-       "age_days": 4,
+       "age_days": 5,
        "sentiment": 0
       },
       {
        "title": "3 Cybersecurity Stocks Investors Are Watching For Post Quantum Bank Security",
        "link": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-investors-watching-211049827.html",
        "publisher": "Simply Wall St.",
-       "age_days": 11,
+       "age_days": 12,
        "sentiment": 0
       },
       {
        "title": "Netskope (NTSK) Net New ARR Exceeds Expectations, Prompting Full-Year Revenue Guidance Raise",
        "link": "https://finance.yahoo.com/markets/stocks/articles/netskope-ntsk-net-arr-exceeds-144631648.html",
        "publisher": "Insider Monkey",
-       "age_days": 11,
+       "age_days": 12,
        "sentiment": 1
       },
       {
        "title": "What Changed For Netskope, And What Did Not?",
        "link": "https://www.trefis.com/stock/ntsk/articles/637056/what-changed-for-netskope-and-what-did-not/2026-12-21",
        "publisher": "Trefis",
-       "age_days": 11,
+       "age_days": 12,
        "sentiment": 0
       },
       {
        "title": "A New Wave of Cyberattacks Sends Cybersecurity Stocks Soaring",
        "link": "https://finance.yahoo.com/technology/articles/wave-cyberattacks-sends-cybersecurity-stocks-121412029.html",
        "publisher": "GuruFocus.com",
-       "age_days": 11,
+       "age_days": 12,
        "sentiment": 0
       },
       {
        "title": "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027",
        "link": "https://www.marketbeat.com/articles/cybersecurity-is-defying-the-tech-sell-off-3-ways-to-play-it-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance",
        "publisher": "MarketBeat",
-       "age_days": 17,
+       "age_days": 18,
        "sentiment": 0
       }
      ],
@@ -1942,94 +1942,89 @@
    "tier": 2
   },
   {
-   "close": 6.480000019073486,
-   "rsi": 64.05332878315333,
-   "macd": 0.29402023193302895,
-   "macd_sig": 0.1104592485162037,
-   "macd_hist": 0.18356098341682525,
-   "pctb": 0.9550124924638127,
-   "bw": 0.4261857915448831,
-   "sma20": 5.427499985694885,
-   "sma50": 5.486399979591369,
-   "sma200": 4.016149999499321,
-   "ema9": 5.982085140600214,
-   "ema21": 5.599778372191719,
-   "st": 5.12753857073376,
-   "chand_long": 5.3441450820849905,
-   "atr": 0.4918477195444072,
-   "rvol": 1.2110757334134612,
+   "close": 163.72999572753906,
+   "rsi": 57.52184724045429,
+   "macd": -0.2941949941315727,
+   "macd_sig": -1.781686190739825,
+   "macd_hist": 1.4874911966082522,
+   "pctb": 0.7646047235402853,
+   "bw": 0.13915214012450114,
+   "sma20": 157.91549758911134,
+   "sma50": 164.8467987060547,
+   "sma200": 157.81114974975586,
+   "ema9": 160.17931037366657,
+   "ema21": 159.44832526886245,
+   "st": 154.76017222476412,
+   "chand_long": 156.38052353571237,
+   "atr": 2.936786491494422,
+   "rvol": 1.6774264838330277,
    "st_dir": 1,
    "squeeze": true,
-   "chg_pct": -2.99,
-   "atr_pct": 7.590242563220421,
-   "avg_dollar_vol": 16118627.679965496,
-   "ret63": 0.1408451082592479,
-   "rs63": 0.19396100978747954,
-   "high52": 7.119999885559082,
-   "dist_52w_pct": -9.0,
-   "ad_pct": 0.2304360082801617,
+   "chg_pct": 1.19,
+   "atr_pct": 1.793676521180328,
+   "avg_dollar_vol": 2160373244.9230194,
+   "ret63": -0.0005494542342532327,
+   "rs63": 0.05256644729397841,
+   "high52": 188.5,
+   "dist_52w_pct": -13.1,
+   "ad_pct": 0.1809837633667576,
    "ad_divergence": false,
-   "hist_up": false,
+   "hist_up": true,
    "macd_cross": false,
    "st_flip": false,
-   "up_rvol": 3.621953298108062,
+   "up_rvol": 1.6774264838330277,
    "breakout_today": false,
-   "breakout_recent": true,
+   "breakout_recent": false,
    "fib": {
     "direction": "up",
-    "swing_low": 2.13,
-    "swing_high": 7.12,
-    "depth": 0.128,
-    "golden_zone": false,
+    "swing_low": 142.03,
+    "swing_high": 188.5,
+    "depth": 0.533,
+    "golden_zone": true,
     "retracements": {
-     "38.2%": 5.21,
-     "50.0%": 4.62,
-     "61.8%": 4.04
+     "38.2%": 170.75,
+     "50.0%": 165.26,
+     "61.8%": 159.78
     },
     "extensions": {
-     "127.2%": 8.48,
-     "161.8%": 10.2,
-     "200.0%": 12.11
+     "127.2%": 201.14,
+     "161.8%": 217.22,
+     "200.0%": 234.97
     }
    },
    "patterns": [],
-   "ext20": 2.1398900341624434,
+   "ext20": 1.9798845286396491,
    "bar_date": "2026-12-31",
-   "symbol": "NLST",
-   "name": "Netlist, Inc.",
+   "symbol": "XOM",
+   "name": "ExxonMobil Holdings Corporation",
    "signal": "Watch",
    "score": 59.0,
    "parts": {
-    "trend": 25,
-    "momentum": 18,
-    "volume": 10,
-    "patterns": 3,
-    "catalyst": 3.0
+    "trend": 20,
+    "momentum": 16,
+    "volume": 11,
+    "patterns": 7,
+    "catalyst": 5.0
    },
    "plan": {
-    "entry": 6.87,
-    "stop": 5.89,
-    "stop_pct": 14.31,
-    "t1": 7.03,
-    "t2": 8.48,
-    "t3": 10.2,
-    "rr_t1": 0.16,
-    "rr_t2": 1.63,
-    "rr_t3": 3.38,
+    "entry": 163.88,
+    "stop": 158.0,
+    "stop_pct": 3.58,
+    "t1": 164.87,
+    "t2": 169.14,
+    "t3": 171.71,
+    "rr_t1": 0.17,
+    "rr_t2": 0.9,
+    "rr_t3": 1.33,
     "target_basis": [
-     "swing highs x4",
-     "Fibonacci 127.2%",
-     "Fibonacci 161.8%"
+     "swing highs x3",
+     "swing highs x2",
+     "swing high"
     ],
     "entry_type": "Buy-stop above the 10-day high",
     "trail": "after T1 trail the stop with the Chandelier Exit"
    },
    "reasons": [
-    {
-     "cat": "Trend",
-     "pts": 5,
-     "text": "close above the 50-day average"
-    },
     {
      "cat": "Trend",
      "pts": 5,
@@ -2063,7 +2058,7 @@
     {
      "cat": "Momentum",
      "pts": 6,
-     "text": "RSI 64"
+     "text": "RSI 58"
     },
     {
      "cat": "Momentum",
@@ -2073,22 +2068,27 @@
     {
      "cat": "Momentum",
      "pts": 2,
-     "text": "MACD above zero"
+     "text": "MACD histogram rising"
     },
     {
      "cat": "Momentum",
-     "pts": 6,
-     "text": "3-month return +19 points against SPY"
-    },
-    {
-     "cat": "Volume",
-     "pts": 6,
-     "text": "20-day accumulation/distribution +0.23"
-    },
-    {
-     "cat": "Volume",
      "pts": 4,
-     "text": "20-day breakout on volume"
+     "text": "3-month return +5 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 5,
+     "text": "up day on 1.7x volume"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day accumulation/distribution +0.18"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 4,
+     "text": "turning up from the 50-61.8% retracement"
     },
     {
      "cat": "Patterns",
@@ -2099,103 +2099,104 @@
    "signal_why": [],
    "upgrade_needs": [
     "score 59, needs 68",
-    "reward/risk of 1 to T1 and 2 to T2 (now 0.6 and 2.0)"
+    "close above the 50 and 200-day averages",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.2 and 0.9)"
    ],
    "catalysts": {
     "earnings": {
-     "next_date": "2027-03-02",
-     "days_to": 60,
-     "last_date": "2026-11-10",
-     "last_surprise_pct": -61.7
+     "next_date": "2027-01-29",
+     "days_to": 27,
+     "last_date": "2026-10-30",
+     "last_surprise_pct": 5.0
     },
     "news": {
      "items": [
       {
-       "title": "Netlist's $105M Q3 Revenue: Can Licensing Sustain the Surge?",
-       "link": "https://finance.yahoo.com/markets/stocks/articles/netlists-105m-q3-revenue-licensing-114900525.html",
-       "publisher": "Zacks",
+       "title": "Barron’s Says Occidental Is an Acquisition Target With OXY Stock Down 20% Since March",
+       "link": "https://247wallst.com/investing/2027/01/02/barrons-says-occidental-is-an-acquisition-target-with-oxy-stock-down-20-since-march/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "The U.S. Has 38% Less Emergency Oil to Hold Prices Down Than When the Spring 2026 Iran War Began",
+       "link": "https://247wallst.com/investing/2027/01/02/the-u-s-has-38-less-emergency-oil-to-hold-prices-down-than-when-the-spring-2026-iran-war-began/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+       "link": "https://247wallst.com/investing/2027/01/01/the-dow-kicked-out-exxon-in-2020-and-verizon-in-2026-both-beat-their-replacements/",
+       "publisher": "24/7 Wall St.",
        "age_days": 1,
        "sentiment": 1
       },
       {
-       "title": "Netlist Has Ripped 669% in a Year as Samsung and Micron Pay Up: Is It Too Late to Buy?",
-       "link": "https://www.tikr.com/blog/netlist-has-ripped-618-in-a-year-as-samsung-and-micron-pay-up-is-it-too-late-to-buy?ref=yahoofinance&tlnk=yf-261230-qv4fr34h",
-       "publisher": "TIKR",
-       "age_days": 2,
-       "sentiment": 0
-      },
-      {
-       "title": "Micron’s Best Trade of 2026 Might Be Its Patent Settlement With Netlist",
-       "link": "https://247wallst.com/investing/2026/12/30/microns-best-trade-of-2026-might-be-its-patent-settlement-with-netlist/",
-       "publisher": "24/7 Wall St.",
-       "age_days": 2,
-       "sentiment": 0
-      },
-      {
-       "title": "This Memory Underdog Has Crushed MU, WDC, DRAM In 2026 — Wall Street Sees Another 140% Upside",
-       "link": "https://stocktwits.com/news-articles/markets/equity/nlst-2026-rally-outperforms-mu-wdc-dram-nasdaq-relisting-memory-prices/cNdwjOGRaOb",
-       "publisher": "Stocktwits",
-       "age_days": 3,
-       "sentiment": 0
-      },
-      {
-       "title": "Little known AI memory stock with Micron in its corner surges 17%",
-       "link": "https://www.thestreet.com/investing/stocks/little-known-ai-memory-stock-netlist-with-micron-in-its-corner-surges-17",
-       "publisher": "TheStreet",
-       "age_days": 3,
+       "title": "Is ExxonMobil Holdings (XOM) A Bargain On Iraq Deals And Papua LNG Approval?",
+       "link": "https://finance.yahoo.com/energy/articles/exxonmobil-holdings-xom-bargain-iraq-160528008.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 1,
        "sentiment": 1
       },
       {
-       "title": "Netlist (NLST) Stock Looks Fully Priced As Earnings Face A Durability Test",
-       "link": "https://finance.yahoo.com/markets/stocks/articles/netlist-nlst-stock-looks-fully-001103748.html",
-       "publisher": "Simply Wall St.",
-       "age_days": 3,
-       "sentiment": 0
+       "title": "Oil Ends 2026 With “Little Stock Buffer” as Brent Jumps 7%. That’s Good News for Exxon",
+       "link": "https://www.tikr.com/blog/oil-ends-2026-with-little-stock-buffer-as-brent-jumps-7-thats-good-news-for-exxon?ref=yahoofinance&tlnk=yf-270101-r76g2cwv",
+       "publisher": "TIKR",
+       "age_days": 1,
+       "sentiment": 1
       },
       {
-       "title": "Netlist Stock Is Up 510% in 2026. Here’s How You Should Play the Winning Tech Name in 2027.",
-       "link": "https://www.barchart.com/story/news/9396157/netlist-stock-is-up-510-in-2026-heres-how-you-should-play-the-winning-tech-name-in-2027",
-       "publisher": "Barchart",
-       "age_days": 10,
-       "sentiment": 0
+       "title": "An Oil Spike Isn't A Raise For ExxonMobil Owners",
+       "link": "https://www.trefis.com/stock/xom/articles/640737/an-oil-spike-isn-t-a-raise-for-exxonmobil-owners/2026-12-31",
+       "publisher": "Trefis",
+       "age_days": 1,
+       "sentiment": 1
       },
       {
-       "title": "Seagate vs. Netlist: Which Data Storage Stock is the Smarter Buy Now?",
-       "link": "https://finance.yahoo.com/markets/stocks/articles/seagate-vs-netlist-data-storage-112800625.html",
+       "title": "Why the Market Dipped But Exxon Mobil Holdings (XOM) Gained Today",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-exxon-mobil-214502076.html",
        "publisher": "Zacks",
-       "age_days": 10,
+       "age_days": 2,
        "sentiment": 0
       },
       {
-       "title": "Micron, Sandisk and Netlist Face Major Test in 2027",
-       "link": "https://finance.yahoo.com/markets/stocks/articles/micron-sandisk-netlist-face-major-181014894.html",
-       "publisher": "GuruFocus.com",
-       "age_days": 14,
+       "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
+       "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/",
+       "publisher": "Motley Fool",
+       "age_days": 2,
        "sentiment": 0
       },
       {
-       "title": "Exclusive: Netlist CEO sees broader AI memory opportunities after licensing deals",
-       "link": "https://finance.yahoo.com/technology/ai/articles/exclusive-netlist-ceo-sees-broader-160047361.html",
-       "publisher": "Investing.com",
-       "age_days": 16,
-       "sentiment": 0
-      },
-      {
-       "title": "Why Is Netlist (NLST) Down 15% Since Last Earnings Report?",
-       "link": "https://finance.yahoo.com/markets/stocks/articles/why-netlist-nlst-down-15-153005245.html",
+       "title": "Can High Crude Prices and Exploration Successes Support BP's Growth?",
+       "link": "https://finance.yahoo.com/energy/articles/high-crude-prices-exploration-successes-160800603.html",
        "publisher": "Zacks",
-       "age_days": 22,
+       "age_days": 2,
        "sentiment": 0
       },
       {
-       "title": "Is Netlist (NLST) A Bargain After Joining The NASDAQ Composite?",
-       "link": "https://finance.yahoo.com/markets/stocks/articles/netlist-nlst-bargain-joining-nasdaq-011052485.html",
-       "publisher": "Simply Wall St.",
-       "age_days": 24,
+       "title": "Exxon Stock At $162: America's Oil Reserve Is At A Record Low. Buy?",
+       "link": "https://www.trefis.com/stock/xom/articles/637776/exxon-stock-at-159-america-s-oil-reserve-is-at-a-record-low-buy/2026-12-31",
+       "publisher": "Trefis",
+       "age_days": 2,
+       "sentiment": 1
+      },
+      {
+       "title": "FuelCell Energy Slides 4% a Day After Amending Its CEO’s Contract to Boost Severance, Extending a 34% One-Month Plunge",
+       "link": "https://247wallst.com/investing/2026/12/31/fuelcell-energy-slides-4-a-day-after-amending-its-ceos-contract-to-boost-severance-extending-a-34-one-month-plunge/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 2,
+       "sentiment": -1
+      },
+      {
+       "title": "How Much Does a Couple Need Invested to Live on $7,000 a Month? After Social Security, About $800,000 Split Between a Vanguard Dividend Fund and Goldman’s GPIX",
+       "link": "https://247wallst.com/personal-finance/2026/12/31/how-much-does-a-couple-need-invested-to-live-on-7000-a-month-after-social-security-about-800000-split-between-a-vanguard-dividend-fund-and-goldmans-gpix/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 2,
        "sentiment": 0
       }
      ],
-     "net_3d": 2
+     "net_3d": 4
     },
     "analyst": {
      "up": 0,
@@ -2203,18 +2204,16 @@
      "recent": []
     },
     "sec": {},
-    "score": 3.0,
-    "summary": "news tone +2",
+    "score": 5.0,
+    "summary": "news tone +4",
     "errors": [
      "sec: SEC skipped: set sec_user_agent to a real contact address"
     ]
    },
    "flags": [
-    "Very volatile: average daily range 7.6%",
-    "Wide stop: 14.3% below entry",
     "Market below its 200-day average"
    ],
-   "bias": "Bullish",
+   "bias": "Neutral",
    "rank": 8,
    "tier": 2
   },
@@ -2389,7 +2388,7 @@
    "catalysts": {
     "earnings": {
      "next_date": "2027-03-04",
-     "days_to": 62,
+     "days_to": 61,
      "last_date": "2026-11-12",
      "last_surprise_pct": -166.7
     },
@@ -2399,84 +2398,84 @@
        "title": "Merck KGaA agrees to buy International Biotechnology Trust’s Silence",
        "link": "https://www.proactiveinvestors.com/companies/news/1103401/merck-kgaa-agrees-to-buy-international-biotechnology-trust-s-silence-1103401.html",
        "publisher": "Proactive",
-       "age_days": 21,
+       "age_days": 22,
        "sentiment": 0
       },
       {
        "title": "Is Silence Therapeutics (SLN) Fully Priced After A 225% Run?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/silence-therapeutics-sln-fully-priced-071222928.html",
        "publisher": "Simply Wall St.",
-       "age_days": 37,
+       "age_days": 38,
        "sentiment": 0
       },
       {
        "title": "Does Silence Therapeutics (SLN) Have the Potential to Rally 82.84% as Wall Street Analysts Expect?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/does-silence-therapeutics-sln-potential-125502224.html",
        "publisher": "Zacks",
-       "age_days": 73,
+       "age_days": 74,
        "sentiment": 0
       },
       {
        "title": "Is Silence Therapeutics (NasdaqGM:SLN) Reasonable Near Its $20 Deal Price?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/silence-therapeutics-nasdaqgm-sln-reasonable-010958603.html",
        "publisher": "Simply Wall St.",
-       "age_days": 73,
+       "age_days": 74,
        "sentiment": 0
       },
       {
        "title": "Silence Therapeutics (SLN) Gets 130% Premium Offer From Merck, Shares Surge Over 100%",
        "link": "https://finance.yahoo.com/markets/stocks/articles/silence-therapeutics-sln-gets-130-234119944.html",
        "publisher": "Insider Monkey",
-       "age_days": 74,
+       "age_days": 75,
        "sentiment": 1
       },
       {
        "title": "Merck KgaA Is Paying More Than Double for This Gene-Silencing Biotech, Which Is Soaring 125%",
        "link": "https://www.barrons.com/articles/merck-stock-silence-acquisition-gene-tech-2f3ba4ed?siteid=yhoof2&yptr=yahoo",
        "publisher": "Barrons.com",
-       "age_days": 74,
+       "age_days": 75,
        "sentiment": 0
       },
       {
        "title": "Silence Therapeutics jumps 59% on Merck takeover",
        "link": "https://www.proactiveinvestors.com/companies/news/1100326/silence-therapeutics-jumps-59-on-merck-takeover-1100326.html",
        "publisher": "Proactive",
-       "age_days": 74,
+       "age_days": 75,
        "sentiment": 1
       },
       {
        "title": "Silence Therapeutics stock soars 125% on Merck acquisition",
        "link": "https://finance.yahoo.com/markets/stocks/articles/silence-therapeutics-stock-soars-125-135623627.html",
        "publisher": "Investing.com",
-       "age_days": 74,
+       "age_days": 75,
        "sentiment": 1
       },
       {
        "title": "Silence Therapeutics (SLN) Loses 28.8% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",
        "link": "https://finance.yahoo.com/markets/stocks/articles/silence-therapeutics-sln-loses-28-123501179.html",
        "publisher": "Zacks",
-       "age_days": 79,
+       "age_days": 80,
        "sentiment": 0
       },
       {
        "title": "Silence Therapeutics (SLN) Upgraded to Buy: Here's Why",
        "link": "https://finance.yahoo.com/markets/stocks/articles/silence-therapeutics-sln-upgraded-buy-150002738.html",
        "publisher": "Zacks",
-       "age_days": 80,
+       "age_days": 81,
        "sentiment": 1
       },
       {
        "title": "Wall Street Analysts Predict a 140.06% Upside in Silence Therapeutics (SLN): Here's  What You Should Know",
        "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-predict-140-135504278.html",
        "publisher": "Zacks",
-       "age_days": 141,
+       "age_days": 142,
        "sentiment": 0
       },
       {
        "title": "Silence Therapeutics’ Divesiran Hits Phase II Goal, Sets Up Phase III PV Trial",
        "link": "https://www.marketbeat.com/instant-alerts/silence-therapeutics-divesiran-hits-phase-ii-goal-sets-up-phase-iii-pv-trial-2026-08-11/?utm_source=yahoofinance&utm_medium=yahoofinance",
        "publisher": "MarketBeat",
-       "age_days": 143,
+       "age_days": 144,
        "sentiment": 0
       }
      ],
@@ -2500,282 +2499,6 @@
    ],
    "bias": "Bullish",
    "rank": 9,
-   "tier": 2
-  },
-  {
-   "close": 163.72999572753906,
-   "rsi": 57.52184724045429,
-   "macd": -0.2941949941315727,
-   "macd_sig": -1.781686190739825,
-   "macd_hist": 1.4874911966082522,
-   "pctb": 0.7646047235402853,
-   "bw": 0.13915214012450114,
-   "sma20": 157.91549758911134,
-   "sma50": 164.8467987060547,
-   "sma200": 157.81114974975586,
-   "ema9": 160.17931037366657,
-   "ema21": 159.44832526886245,
-   "st": 154.76017222476412,
-   "chand_long": 156.38052353571237,
-   "atr": 2.936786491494422,
-   "rvol": 1.6774264838330277,
-   "st_dir": 1,
-   "squeeze": true,
-   "chg_pct": 1.19,
-   "atr_pct": 1.793676521180328,
-   "avg_dollar_vol": 2160373244.9230194,
-   "ret63": -0.0005494542342532327,
-   "rs63": 0.05256644729397841,
-   "high52": 188.5,
-   "dist_52w_pct": -13.1,
-   "ad_pct": 0.1809837633667576,
-   "ad_divergence": false,
-   "hist_up": true,
-   "macd_cross": false,
-   "st_flip": false,
-   "up_rvol": 1.6774264838330277,
-   "breakout_today": false,
-   "breakout_recent": false,
-   "fib": {
-    "direction": "up",
-    "swing_low": 142.03,
-    "swing_high": 188.5,
-    "depth": 0.533,
-    "golden_zone": true,
-    "retracements": {
-     "38.2%": 170.75,
-     "50.0%": 165.26,
-     "61.8%": 159.78
-    },
-    "extensions": {
-     "127.2%": 201.14,
-     "161.8%": 217.22,
-     "200.0%": 234.97
-    }
-   },
-   "patterns": [],
-   "ext20": 1.9798845286396491,
-   "bar_date": "2026-12-31",
-   "symbol": "XOM",
-   "name": "ExxonMobil Holdings Corporation",
-   "signal": "Watch",
-   "score": 58.5,
-   "parts": {
-    "trend": 20,
-    "momentum": 16,
-    "volume": 11,
-    "patterns": 7,
-    "catalyst": 4.5
-   },
-   "plan": {
-    "entry": 163.88,
-    "stop": 158.0,
-    "stop_pct": 3.58,
-    "t1": 164.87,
-    "t2": 169.14,
-    "t3": 171.71,
-    "rr_t1": 0.17,
-    "rr_t2": 0.9,
-    "rr_t3": 1.33,
-    "target_basis": [
-     "swing highs x3",
-     "swing highs x2",
-     "swing high"
-    ],
-    "entry_type": "Buy-stop above the 10-day high",
-    "trail": "after T1 trail the stop with the Chandelier Exit"
-   },
-   "reasons": [
-    {
-     "cat": "Trend",
-     "pts": 5,
-     "text": "close above the 200-day average"
-    },
-    {
-     "cat": "Trend",
-     "pts": 4,
-     "text": "50-day average above the 200-day"
-    },
-    {
-     "cat": "Trend",
-     "pts": 2,
-     "text": "close above the 20-day average"
-    },
-    {
-     "cat": "Trend",
-     "pts": 3,
-     "text": "EMA 9 above EMA 21"
-    },
-    {
-     "cat": "Trend",
-     "pts": 4,
-     "text": "Supertrend bullish"
-    },
-    {
-     "cat": "Trend",
-     "pts": 2,
-     "text": "above the Chandelier Exit"
-    },
-    {
-     "cat": "Momentum",
-     "pts": 6,
-     "text": "RSI 58"
-    },
-    {
-     "cat": "Momentum",
-     "pts": 4,
-     "text": "MACD above its signal line"
-    },
-    {
-     "cat": "Momentum",
-     "pts": 2,
-     "text": "MACD histogram rising"
-    },
-    {
-     "cat": "Momentum",
-     "pts": 4,
-     "text": "3-month return +5 points against SPY"
-    },
-    {
-     "cat": "Volume",
-     "pts": 5,
-     "text": "up day on 1.7x volume"
-    },
-    {
-     "cat": "Volume",
-     "pts": 6,
-     "text": "20-day accumulation/distribution +0.18"
-    },
-    {
-     "cat": "Patterns",
-     "pts": 4,
-     "text": "turning up from the 50-61.8% retracement"
-    },
-    {
-     "cat": "Patterns",
-     "pts": 3,
-     "text": "Bollinger squeeze"
-    }
-   ],
-   "signal_why": [],
-   "upgrade_needs": [
-    "score 58, needs 68",
-    "close above the 50 and 200-day averages",
-    "reward/risk of 1 to T1 and 2 to T2 (now 0.2 and 0.9)"
-   ],
-   "catalysts": {
-    "earnings": {
-     "next_date": "2027-01-29",
-     "days_to": 28,
-     "last_date": "2026-10-30",
-     "last_surprise_pct": 5.0
-    },
-    "news": {
-     "items": [
-      {
-       "title": "Is ExxonMobil Holdings (XOM) A Bargain On Iraq Deals And Papua LNG Approval?",
-       "link": "https://finance.yahoo.com/energy/articles/exxonmobil-holdings-xom-bargain-iraq-160528008.html",
-       "publisher": "Simply Wall St.",
-       "age_days": 0,
-       "sentiment": 1
-      },
-      {
-       "title": "Oil Ends 2026 With “Little Stock Buffer” as Brent Jumps 7%. That’s Good News for Exxon",
-       "link": "https://www.tikr.com/blog/oil-ends-2026-with-little-stock-buffer-as-brent-jumps-7-thats-good-news-for-exxon?ref=yahoofinance&tlnk=yf-270101-r76g2cwv",
-       "publisher": "TIKR",
-       "age_days": 0,
-       "sentiment": 1
-      },
-      {
-       "title": "An Oil Spike Isn't A Raise For ExxonMobil Owners",
-       "link": "https://www.trefis.com/stock/xom/articles/640737/an-oil-spike-isn-t-a-raise-for-exxonmobil-owners/2026-12-31",
-       "publisher": "Trefis",
-       "age_days": 0,
-       "sentiment": 1
-      },
-      {
-       "title": "Why the Market Dipped But Exxon Mobil Holdings (XOM) Gained Today",
-       "link": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-exxon-mobil-214502076.html",
-       "publisher": "Zacks",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
-       "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/",
-       "publisher": "Motley Fool",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Can High Crude Prices and Exploration Successes Support BP's Growth?",
-       "link": "https://finance.yahoo.com/energy/articles/high-crude-prices-exploration-successes-160800603.html",
-       "publisher": "Zacks",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Exxon Stock At $162: America's Oil Reserve Is At A Record Low. Buy?",
-       "link": "https://www.trefis.com/stock/xom/articles/637776/exxon-stock-at-159-america-s-oil-reserve-is-at-a-record-low-buy/2026-12-31",
-       "publisher": "Trefis",
-       "age_days": 1,
-       "sentiment": 1
-      },
-      {
-       "title": "FuelCell Energy Slides 4% a Day After Amending Its CEO’s Contract to Boost Severance, Extending a 34% One-Month Plunge",
-       "link": "https://247wallst.com/investing/2026/12/31/fuelcell-energy-slides-4-a-day-after-amending-its-ceos-contract-to-boost-severance-extending-a-34-one-month-plunge/",
-       "publisher": "24/7 Wall St.",
-       "age_days": 1,
-       "sentiment": -1
-      },
-      {
-       "title": "How Much Does a Couple Need Invested to Live on $7,000 a Month? After Social Security, About $800,000 Split Between a Vanguard Dividend Fund and Goldman’s GPIX",
-       "link": "https://247wallst.com/personal-finance/2026/12/31/how-much-does-a-couple-need-invested-to-live-on-7000-a-month-after-social-security-about-800000-split-between-a-vanguard-dividend-fund-and-goldmans-gpix/",
-       "publisher": "24/7 Wall St.",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-       "link": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/",
-       "publisher": "24/7 Wall St.",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Chevron's Inflation Edge Is Smaller Than It Looks",
-       "link": "https://www.trefis.com/stock/cvx/articles/640703/chevron-s-inflation-edge-is-smaller-than-it-looks/2026-12-31",
-       "publisher": "Trefis",
-       "age_days": 1,
-       "sentiment": 0
-      },
-      {
-       "title": "Should Chevron (CVX) Stock Watch Its Venezuela Bet More Closely?",
-       "link": "https://finance.yahoo.com/energy/articles/chevron-cvx-stock-watch-venezuela-060820756.html",
-       "publisher": "Simply Wall St.",
-       "age_days": 1,
-       "sentiment": 0
-      }
-     ],
-     "net_3d": 3
-    },
-    "analyst": {
-     "up": 0,
-     "down": 0,
-     "recent": []
-    },
-    "sec": {},
-    "score": 4.5,
-    "summary": "news tone +3",
-    "errors": [
-     "sec: SEC skipped: set sec_user_agent to a real contact address"
-    ]
-   },
-   "flags": [
-    "Market below its 200-day average"
-   ],
-   "bias": "Neutral",
-   "rank": 10,
    "tier": 2
   },
   {
@@ -2936,7 +2659,7 @@
    "catalysts": {
     "earnings": {
      "next_date": "2027-03-10",
-     "days_to": 68,
+     "days_to": 67,
      "last_date": "2026-12-09",
      "last_surprise_pct": 130.0
     },
@@ -2946,84 +2669,84 @@
        "title": "Frequency Electronics Stock Gets $19 Million Space Contract What Changes Now",
        "link": "https://finance.yahoo.com/markets/stocks/articles/frequency-electronics-stock-gets-19-042343603.html",
        "publisher": "Simply Wall St.",
-       "age_days": 13,
+       "age_days": 14,
        "sentiment": 0
       },
       {
        "title": "Frequency Electronics (FEIM) Lands A $19 Million Space Contract, Is It Fully Priced?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/frequency-electronics-feim-lands-19-031938976.html",
        "publisher": "Simply Wall St.",
-       "age_days": 14,
+       "age_days": 15,
        "sentiment": 0
       },
       {
        "title": "FEI Stock Rises 39% As Q2 Earnings Surge Y/Y on Strong Satellite Sales",
        "link": "https://finance.yahoo.com/markets/stocks/articles/fei-stock-rises-39-q2-170400482.html",
        "publisher": "Zacks",
-       "age_days": 17,
+       "age_days": 18,
        "sentiment": 1
       },
       {
        "title": "Frequency Electronics: 3 Key Takeaways for Long-Term Investors",
        "link": "https://www.fool.com/earnings/takeaways/2026/12/11/frequency-electronics-3-key-takeaways-for-long-term-investors/",
        "publisher": "Motley Fool",
-       "age_days": 21,
+       "age_days": 22,
        "sentiment": 0
       },
       {
        "title": "Why Frequency Electronics Stock Soared This Week",
        "link": "https://www.fool.com/coverage/market-movers/2026/12/10/why-frequency-electronics-stock-soared-this-week/",
        "publisher": "Motley Fool",
-       "age_days": 21,
+       "age_days": 22,
        "sentiment": 0
       },
       {
        "title": "Frequency Electronics, Inc. Q2 2027 Earnings Call Summary",
        "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-frequency-electronics-inc-q2-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
        "publisher": "Moby",
-       "age_days": 21,
+       "age_days": 22,
        "sentiment": 0
       },
       {
        "title": "Why Frequency Electronics Stock Jumped 27.5% Today",
        "link": "https://www.fool.com/investing/2026/12/10/why-frequency-electronics-stock-jumped-27-5-today/",
        "publisher": "Motley Fool",
-       "age_days": 22,
+       "age_days": 23,
        "sentiment": 0
       },
       {
        "title": "Frequency Electronics Stock Soars 22% After Hours on Record Margins",
        "link": "https://247wallst.com/investing/2026/12/10/frequency-electronics-stock-soars-22-after-hours-on-record-margins/",
        "publisher": "24/7 Wall St.",
-       "age_days": 22,
+       "age_days": 23,
        "sentiment": 1
       },
       {
        "title": "Why Is Frequency Electronics Stock Trading Higher Thursday?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/why-frequency-electronics-stock-trading-175127600.html",
        "publisher": "Benzinga",
-       "age_days": 22,
+       "age_days": 23,
        "sentiment": 0
       },
       {
        "title": "Frequency Electronics (FEIM) Q2 2027 Earnings Call Transcript",
        "link": "https://www.fool.com/earnings/call-transcripts/2026/12/10/frequency-electronics-feim-q2-2027-earnings-call-transcript/",
        "publisher": "Motley Fool",
-       "age_days": 22,
+       "age_days": 23,
        "sentiment": 0
       },
       {
        "title": "Frequency Electronics Soars 28% on Record 56% Margins: CEO Weighs Raising “Minimum Margin Targets”",
        "link": "https://www.tikr.com/blog/frequency-electronics-soars-28-on-record-56-margins-ceo-weighs-raising-minimum-margin-targets?ref=yahoofinance&tlnk=yf-261210-qh52c63j",
        "publisher": "TIKR",
-       "age_days": 22,
+       "age_days": 23,
        "sentiment": 1
       },
       {
        "title": "Frequency Electronics Q2 Earnings Call Highlights",
        "link": "https://www.marketbeat.com/instant-alerts/transcript-frequency-electronics-q2-earnings-call-highlights-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance",
        "publisher": "MarketBeat",
-       "age_days": 22,
+       "age_days": 23,
        "sentiment": 0
       }
      ],
@@ -3046,7 +2769,7 @@
     "Market below its 200-day average"
    ],
    "bias": "Bullish",
-   "rank": 11,
+   "rank": 10,
    "tier": 2
   },
   {
@@ -3222,7 +2945,7 @@
    "catalysts": {
     "earnings": {
      "next_date": "2027-02-25",
-     "days_to": 55,
+     "days_to": 54,
      "last_date": "2026-11-24",
      "last_surprise_pct": 30.6
     },
@@ -3232,84 +2955,84 @@
        "title": "Cmb.Tech: 3 Key Takeaways for Long-Term Investors",
        "link": "https://www.fool.com/earnings/takeaways/2026/12/14/cmbtech-3-key-takeaways-for-long-term-investors/",
        "publisher": "Motley Fool",
-       "age_days": 18,
+       "age_days": 19,
        "sentiment": 0
       },
       {
        "title": "This Shipping Stock Eyes Fresh Entry, Tests Support Amid 90% Rally",
        "link": "https://www.investors.com/stock-lists/stock-spotlight/shipping-stock-cmb-tech-smbt-eyes-entry-tests-support-rally/?src=A00220&yptr=yahoo",
        "publisher": "Investor's Business Daily",
-       "age_days": 21,
+       "age_days": 22,
        "sentiment": 0
       },
       {
        "title": "Cmb.Tech (ENXTBR:CMBT) Stock Looks Cheap Even After A 264% Run",
        "link": "https://finance.yahoo.com/markets/stocks/articles/cmb-tech-enxtbr-cmbt-stock-061142848.html",
        "publisher": "Simply Wall St.",
-       "age_days": 31,
+       "age_days": 32,
        "sentiment": 0
       },
       {
        "title": "Cmb.Tech (CMBT) Q3 2026 Earnings Call Transcript",
        "link": "https://www.fool.com/earnings/call-transcripts/2026/11/24/cmbtech-cmbt-q3-2026-earnings-call-transcript/",
        "publisher": "Motley Fool",
-       "age_days": 38,
+       "age_days": 39,
        "sentiment": 0
       },
       {
        "title": "CMB.Tech NV (CMBT) (Q3 2026) Earnings Call Highlights: $374 Million Profit, $3. ...",
        "link": "https://finance.yahoo.com/markets/stocks/articles/cmb-tech-nv-cmbt-q3-162136301.html",
        "publisher": "GuruFocus.com",
-       "age_days": 38,
+       "age_days": 39,
        "sentiment": 0
       },
       {
        "title": "CMB.TECH Q3 Earnings Call Highlights",
        "link": "https://www.marketbeat.com/instant-alerts/transcript-cmbtech-q3-earnings-call-highlights-2026-11-24/?utm_source=yahoofinance&utm_medium=yahoofinance",
        "publisher": "MarketBeat",
-       "age_days": 38,
+       "age_days": 39,
        "sentiment": 0
       },
       {
        "title": "Sector Update: Energy Stocks Edge Higher Pre-Bell Tuesday",
        "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142401057.html",
        "publisher": "MT Newswires",
-       "age_days": 38,
+       "age_days": 39,
        "sentiment": 0
       },
       {
        "title": "Cmb.Tech (ENXTBR:CMBT) Stock Trades At A Discount To Earnings After Vessel News",
        "link": "https://finance.yahoo.com/markets/stocks/articles/cmb-tech-enxtbr-cmbt-stock-211258760.html",
        "publisher": "Simply Wall St.",
-       "age_days": 54,
+       "age_days": 55,
        "sentiment": 0
       },
       {
        "title": "Will Tanker Sale Gain Change Cmb.Tech Stock Narrative",
        "link": "https://finance.yahoo.com/markets/stocks/articles/tanker-sale-gain-change-cmb-061208711.html",
        "publisher": "Simply Wall St.",
-       "age_days": 69,
+       "age_days": 70,
        "sentiment": 0
       },
       {
        "title": "Cmb.Tech (ENXTBR:CMBT) Launches Ammonia Powered Vessel, Is The Clean Shipping Upside Priced In?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/cmb-tech-enxtbr-cmbt-launches-141159560.html",
        "publisher": "Simply Wall St.",
-       "age_days": 82,
+       "age_days": 83,
        "sentiment": 0
       },
       {
        "title": "Cmb.Tech (ENXTBR:CMBT) Stock Seems Reasonable On Its 259% Five Year Run",
        "link": "https://finance.yahoo.com/markets/stocks/articles/cmb-tech-enxtbr-cmbt-stock-100857393.html",
        "publisher": "Simply Wall St.",
-       "age_days": 121,
+       "age_days": 122,
        "sentiment": 0
       },
       {
        "title": "Cmb.Tech (ENXTBR:CMBT) Faces An 9% Fair Value Gap As Payout Plans Land",
        "link": "https://finance.yahoo.com/markets/stocks/articles/cmb-tech-enxtbr-cmbt-faces-030834883.html",
        "publisher": "Simply Wall St.",
-       "age_days": 121,
+       "age_days": 122,
        "sentiment": 0
       }
      ],
@@ -3332,7 +3055,7 @@
     "Market below its 200-day average"
    ],
    "bias": "Bullish",
-   "rank": 12,
+   "rank": 11,
    "tier": 2
   },
   {
@@ -3499,7 +3222,7 @@
    "catalysts": {
     "earnings": {
      "next_date": "2027-03-03",
-     "days_to": 61,
+     "days_to": 60,
      "last_date": "2026-12-01",
      "last_surprise_pct": 5.9
     },
@@ -3509,84 +3232,84 @@
        "title": "Are You Looking for a Top Momentum Pick? Why Ooma (OOMA) is a Great Choice",
        "link": "https://finance.yahoo.com/markets/stocks/articles/looking-top-momentum-pick-why-160004195.html",
        "publisher": "Zacks",
-       "age_days": 10,
+       "age_days": 11,
        "sentiment": 1
       },
       {
        "title": "Can These 4 Relative Price Strength Stocks Lead in 2027?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/4-relative-price-strength-stocks-125300317.html",
        "publisher": "Zacks",
-       "age_days": 10,
+       "age_days": 11,
        "sentiment": 0
       },
       {
        "title": "Ooma (OOMA) Upgraded to Buy: Here's Why",
        "link": "https://finance.yahoo.com/markets/stocks/articles/ooma-ooma-upgraded-buy-heres-160003339.html",
        "publisher": "Zacks",
-       "age_days": 15,
+       "age_days": 16,
        "sentiment": 1
       },
       {
        "title": "OOMA vs. GLW: Which Stock Is the Better Value Option?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/ooma-vs-glw-stock-better-154004363.html",
        "publisher": "Zacks",
-       "age_days": 15,
+       "age_days": 16,
        "sentiment": 0
       },
       {
        "title": "Top Analyst Sees Up to 72% Upside in 2 Tech Stocks",
        "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-sees-72-upside-142640268.html",
        "publisher": "GuruFocus.com",
-       "age_days": 18,
+       "age_days": 19,
        "sentiment": 1
       },
       {
        "title": "Ooma: 3 Key Takeaways for Long-Term Investors",
        "link": "https://www.fool.com/earnings/takeaways/2026/12/13/ooma-3-key-takeaways-for-long-term-investors/",
        "publisher": "Motley Fool",
-       "age_days": 19,
+       "age_days": 20,
        "sentiment": 0
       },
       {
        "title": "3 Early-December Earnings Winners That May Have Flown Under Your Radar",
        "link": "https://www.marketbeat.com/articles/3-early-december-earnings-winners-that-may-have-flown-under-your-radar/?utm_source=yahoofinance&utm_medium=yahoofinance",
        "publisher": "MarketBeat",
-       "age_days": 27,
+       "age_days": 28,
        "sentiment": 0
       },
       {
        "title": "Why Ooma Stock Was a Winner on Wednesday",
        "link": "https://www.fool.com/investing/2026/12/02/why-ooma-stock-was-a-winner-on-wednesday/",
        "publisher": "Motley Fool",
-       "age_days": 29,
+       "age_days": 30,
        "sentiment": 0
       },
       {
        "title": "Ooma (OOMA) Q3 2027 Earnings Call Transcript",
        "link": "https://www.fool.com/earnings/call-transcripts/2026/12/02/ooma-ooma-q3-2027-earnings-call-transcript/",
        "publisher": "Motley Fool",
-       "age_days": 30,
+       "age_days": 31,
        "sentiment": 0
       },
       {
        "title": "Ooma, Inc. Q3 2027 Earnings Call Summary",
        "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-ooma-inc-q3-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
        "publisher": "Moby",
-       "age_days": 30,
+       "age_days": 31,
        "sentiment": 0
       },
       {
        "title": "Ooma Q3 Earnings Call Highlights",
        "link": "https://www.marketbeat.com/instant-alerts/transcript-ooma-q3-earnings-call-highlights-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance",
        "publisher": "MarketBeat",
-       "age_days": 30,
+       "age_days": 31,
        "sentiment": 0
       },
       {
        "title": "Ooma Inc (OOMA) (Q3 2027) Earnings Call Highlights: Revenue Surges 27% as AirDial and AI Drive ...",
        "link": "https://finance.yahoo.com/technology/ai/articles/ooma-inc-ooma-q3-2027-232046369.html",
        "publisher": "GuruFocus.com",
-       "age_days": 31,
+       "age_days": 32,
        "sentiment": 1
       }
      ],
@@ -3608,8 +3331,8 @@
     "Market below its 200-day average"
    ],
    "bias": "Bullish",
-   "rank": 13,
-   "tier": 3
+   "rank": 12,
+   "tier": 2
   },
   {
    "close": 8.789999961853027,
@@ -3769,7 +3492,7 @@
    "catalysts": {
     "earnings": {
      "next_date": "2027-03-17",
-     "days_to": 75,
+     "days_to": 74,
      "last_date": "2026-12-14",
      "last_surprise_pct": 1000.0
     },
@@ -3779,49 +3502,49 @@
        "title": "Immersion: Fiscal Q2 Earnings Snapshot",
        "link": "https://finance.yahoo.com/markets/stocks/articles/immersion-fiscal-q2-earnings-snapshot-140438440.html",
        "publisher": "Associated Press",
-       "age_days": 18,
+       "age_days": 19,
        "sentiment": 0
       },
       {
        "title": "Zacks Industry Outlook Highlights Logitech International, Immersion and TransAct Technologies",
        "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-logitech-131800833.html",
        "publisher": "Zacks",
-       "age_days": 120,
+       "age_days": 121,
        "sentiment": 0
       },
       {
        "title": "3 Computer Peripheral Equipment Stocks to Watch Amid Industry Woes",
        "link": "https://finance.yahoo.com/markets/stocks/articles/3-computer-peripheral-equipment-stocks-152500128.html",
        "publisher": "Zacks",
-       "age_days": 121,
+       "age_days": 122,
        "sentiment": 0
       },
       {
        "title": "Bitmine Immersion shares jump over 7% as crypto holdings reach $14.9B",
        "link": "https://www.proactiveinvestors.com/companies/news/1097505/bitmine-immersion-shares-jump-over-7-as-crypto-holdings-reach-14-9b-1097505.html",
        "publisher": "Proactive",
-       "age_days": 130,
+       "age_days": 131,
        "sentiment": 1
       },
       {
        "title": "Zacks Industry Outlook Highlights Logitech, Turtle Beach, Immersion and TransAct",
        "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-logitech-083000276.html",
        "publisher": "Zacks",
-       "age_days": 199,
+       "age_days": 200,
        "sentiment": 0
       },
       {
        "title": "4 Computer Peripheral Stocks to Watch Despite Industry Headwinds",
        "link": "https://finance.yahoo.com/markets/stocks/articles/4-computer-peripheral-stocks-watch-134000059.html",
        "publisher": "Zacks",
-       "age_days": 200,
+       "age_days": 201,
        "sentiment": 0
       },
       {
        "title": "Immersion: Fiscal Q1 Earnings Snapshot",
        "link": "https://finance.yahoo.com/markets/stocks/articles/immersion-fiscal-q1-earnings-snapshot-101657665.html",
        "publisher": "Associated Press Finance",
-       "age_days": 281,
+       "age_days": 282,
        "sentiment": 0
       }
      ],
@@ -3843,7 +3566,7 @@
     "Market below its 200-day average"
    ],
    "bias": "Bullish",
-   "rank": 14,
+   "rank": 13,
    "tier": 3
   },
   {
@@ -4025,7 +3748,7 @@
    "catalysts": {
     "earnings": {
      "next_date": "2027-02-25",
-     "days_to": 55,
+     "days_to": 54,
      "last_date": "2020-11-05",
      "last_surprise_pct": 93.3
     },
@@ -4035,84 +3758,84 @@
        "title": "Natural Resource Partners (NRP) Stock Still Looks Reasonable On Its 446% Run",
        "link": "https://finance.yahoo.com/markets/stocks/articles/natural-partners-nrp-stock-still-050920790.html",
        "publisher": "Simply Wall St.",
-       "age_days": 0,
+       "age_days": 1,
        "sentiment": 0
       },
       {
        "title": "3 Earnings Notes From Natural Resource Management",
        "link": "https://www.fool.com/earnings/takeaways/2026/12/29/3-earnings-notes-from-natural-resource-management/",
        "publisher": "Motley Fool",
-       "age_days": 3,
+       "age_days": 4,
        "sentiment": 0
       },
       {
        "title": "Natural Resource Partners (NRP) Stock Looks Expensive After Its 411% Run",
        "link": "https://finance.yahoo.com/markets/stocks/articles/natural-partners-nrp-stock-looks-001449346.html",
        "publisher": "Simply Wall St.",
-       "age_days": 26,
+       "age_days": 27,
        "sentiment": 0
       },
       {
        "title": "The Zacks Analyst Blog Highlights Coca-Cola, UnitedHealth, Palo Alto Networks, Natural Resource Partners and Bank of the James Financial",
        "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-coca-115100862.html",
        "publisher": "Zacks",
-       "age_days": 39,
+       "age_days": 40,
        "sentiment": 0
       },
       {
        "title": "Coal Still Powers the Grid and the Steel Mills, and $90,000 Across These 3 Coal Stocks Pays More Than $5,000 a Year",
        "link": "https://247wallst.com/investing/2026/11/21/coal-still-powers-the-grid-and-the-steel-mills-and-90000-across-these-3-coal-stocks-pays-more-than-5000-a-year/",
        "publisher": "24/7 Wall St.",
-       "age_days": 41,
+       "age_days": 42,
        "sentiment": 0
       },
       {
        "title": "Top Research Reports for Coca-Cola, Medtronic & Palo Alto Networks",
        "link": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-coca-cola-204200577.html",
        "publisher": "Zacks",
-       "age_days": 42,
+       "age_days": 43,
        "sentiment": 1
       },
       {
        "title": "Natural Resources Partners LP (NRP) (Q3 2026) Earnings Call Highlights: Strong Cash Generation ...",
        "link": "https://finance.yahoo.com/markets/stocks/articles/natural-resources-partners-lp-nrp-030558439.html",
        "publisher": "GuruFocus.com",
-       "age_days": 50,
+       "age_days": 51,
        "sentiment": 1
       },
       {
        "title": "Natural Resource Partners Q3 Earnings Call Highlights",
        "link": "https://www.marketbeat.com/instant-alerts/transcript-natural-resource-partners-q3-earnings-call-highlights-2026-11-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
        "publisher": "MarketBeat",
-       "age_days": 54,
+       "age_days": 55,
        "sentiment": 0
       },
       {
        "title": "Should Distribution Hike Require Action From Natural Resource Partners (NRP) Investors?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/distribution-hike-require-action-natural-070908996.html",
        "publisher": "Simply Wall St.",
-       "age_days": 55,
+       "age_days": 56,
        "sentiment": 0
       },
       {
        "title": "NRP Stock Gains Marginally Despite Y/Y Earnings Decline in Q3",
        "link": "https://finance.yahoo.com/markets/stocks/articles/nrp-stock-gains-marginally-despite-144200051.html",
        "publisher": "Zacks",
-       "age_days": 56,
+       "age_days": 57,
        "sentiment": 0
       },
       {
        "title": "Natural Resource Partners L.P. Q3 2026 Earnings Call Summary",
        "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-natural-resource-partners-lp-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
        "publisher": "Moby",
-       "age_days": 58,
+       "age_days": 59,
        "sentiment": 0
       },
       {
        "title": "Natural Resource (NRP) Q3 2026 Earnings Call Transcript",
        "link": "https://www.fool.com/earnings/call-transcripts/2026/11/04/natural-resource-nrp-q3-2026-earnings-call-transcript/",
        "publisher": "Motley Fool",
-       "age_days": 58,
+       "age_days": 59,
        "sentiment": 0
       }
      ],
@@ -4134,6 +3857,283 @@
     "Stretched 3.9 ATR above the 20-day average",
     "Overbought: RSI 81",
     "Thin trading: $3.4M a day",
+    "Market below its 200-day average"
+   ],
+   "bias": "Bullish",
+   "rank": 14,
+   "tier": 3
+  },
+  {
+   "close": 6.480000019073486,
+   "rsi": 64.05332878315333,
+   "macd": 0.29402023193302895,
+   "macd_sig": 0.1104592485162037,
+   "macd_hist": 0.18356098341682525,
+   "pctb": 0.9550124924638127,
+   "bw": 0.4261857915448831,
+   "sma20": 5.427499985694885,
+   "sma50": 5.486399979591369,
+   "sma200": 4.016149999499321,
+   "ema9": 5.982085140600214,
+   "ema21": 5.599778372191719,
+   "st": 5.12753857073376,
+   "chand_long": 5.3441450820849905,
+   "atr": 0.4918477195444072,
+   "rvol": 1.2110757334134612,
+   "st_dir": 1,
+   "squeeze": true,
+   "chg_pct": -2.99,
+   "atr_pct": 7.590242563220421,
+   "avg_dollar_vol": 16118627.679965496,
+   "ret63": 0.1408451082592479,
+   "rs63": 0.19396100978747954,
+   "high52": 7.119999885559082,
+   "dist_52w_pct": -9.0,
+   "ad_pct": 0.2304360082801617,
+   "ad_divergence": false,
+   "hist_up": false,
+   "macd_cross": false,
+   "st_flip": false,
+   "up_rvol": 3.621953298108062,
+   "breakout_today": false,
+   "breakout_recent": true,
+   "fib": {
+    "direction": "up",
+    "swing_low": 2.13,
+    "swing_high": 7.12,
+    "depth": 0.128,
+    "golden_zone": false,
+    "retracements": {
+     "38.2%": 5.21,
+     "50.0%": 4.62,
+     "61.8%": 4.04
+    },
+    "extensions": {
+     "127.2%": 8.48,
+     "161.8%": 10.2,
+     "200.0%": 12.11
+    }
+   },
+   "patterns": [],
+   "ext20": 2.1398900341624434,
+   "bar_date": "2026-12-31",
+   "symbol": "NLST",
+   "name": "Netlist, Inc.",
+   "signal": "Watch",
+   "score": 57.5,
+   "parts": {
+    "trend": 25,
+    "momentum": 18,
+    "volume": 10,
+    "patterns": 3,
+    "catalyst": 1.5
+   },
+   "plan": {
+    "entry": 6.87,
+    "stop": 5.89,
+    "stop_pct": 14.31,
+    "t1": 7.03,
+    "t2": 8.48,
+    "t3": 10.2,
+    "rr_t1": 0.16,
+    "rr_t2": 1.63,
+    "rr_t3": 3.38,
+    "target_basis": [
+     "swing highs x4",
+     "Fibonacci 127.2%",
+     "Fibonacci 161.8%"
+    ],
+    "entry_type": "Buy-stop above the 10-day high",
+    "trail": "after T1 trail the stop with the Chandelier Exit"
+   },
+   "reasons": [
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 50-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 5,
+     "text": "close above the 200-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "50-day average above the 200-day"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "close above the 20-day average"
+    },
+    {
+     "cat": "Trend",
+     "pts": 3,
+     "text": "EMA 9 above EMA 21"
+    },
+    {
+     "cat": "Trend",
+     "pts": 4,
+     "text": "Supertrend bullish"
+    },
+    {
+     "cat": "Trend",
+     "pts": 2,
+     "text": "above the Chandelier Exit"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "RSI 64"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 4,
+     "text": "MACD above its signal line"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 2,
+     "text": "MACD above zero"
+    },
+    {
+     "cat": "Momentum",
+     "pts": 6,
+     "text": "3-month return +19 points against SPY"
+    },
+    {
+     "cat": "Volume",
+     "pts": 6,
+     "text": "20-day accumulation/distribution +0.23"
+    },
+    {
+     "cat": "Volume",
+     "pts": 4,
+     "text": "20-day breakout on volume"
+    },
+    {
+     "cat": "Patterns",
+     "pts": 3,
+     "text": "Bollinger squeeze"
+    }
+   ],
+   "signal_why": [],
+   "upgrade_needs": [
+    "score 58, needs 68",
+    "reward/risk of 1 to T1 and 2 to T2 (now 0.6 and 2.0)"
+   ],
+   "catalysts": {
+    "earnings": {
+     "next_date": "2027-03-02",
+     "days_to": 59,
+     "last_date": "2026-11-10",
+     "last_surprise_pct": -61.7
+    },
+    "news": {
+     "items": [
+      {
+       "title": "Netlist Is Down 9% From Its October High. What Will It Take to Get Back to $7?",
+       "link": "https://www.tikr.com/blog/netlist-is-down-9-from-its-october-high-what-will-it-take-to-get-back-to-7?ref=yahoofinance&tlnk=yf-270102-q86cqrgf",
+       "publisher": "TIKR",
+       "age_days": 0,
+       "sentiment": 0
+      },
+      {
+       "title": "Netlist's $105M Q3 Revenue: Can Licensing Sustain the Surge?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/netlists-105m-q3-revenue-licensing-114900525.html",
+       "publisher": "Zacks",
+       "age_days": 2,
+       "sentiment": 1
+      },
+      {
+       "title": "Netlist Has Ripped 669% in a Year as Samsung and Micron Pay Up: Is It Too Late to Buy?",
+       "link": "https://www.tikr.com/blog/netlist-has-ripped-618-in-a-year-as-samsung-and-micron-pay-up-is-it-too-late-to-buy?ref=yahoofinance&tlnk=yf-261230-qv4fr34h",
+       "publisher": "TIKR",
+       "age_days": 3,
+       "sentiment": 0
+      },
+      {
+       "title": "Micron’s Best Trade of 2026 Might Be Its Patent Settlement With Netlist",
+       "link": "https://247wallst.com/investing/2026/12/30/microns-best-trade-of-2026-might-be-its-patent-settlement-with-netlist/",
+       "publisher": "24/7 Wall St.",
+       "age_days": 3,
+       "sentiment": 0
+      },
+      {
+       "title": "This Memory Underdog Has Crushed MU, WDC, DRAM In 2026 — Wall Street Sees Another 140% Upside",
+       "link": "https://stocktwits.com/news-articles/markets/equity/nlst-2026-rally-outperforms-mu-wdc-dram-nasdaq-relisting-memory-prices/cNdwjOGRaOb",
+       "publisher": "Stocktwits",
+       "age_days": 4,
+       "sentiment": 0
+      },
+      {
+       "title": "Little known AI memory stock with Micron in its corner surges 17%",
+       "link": "https://www.thestreet.com/investing/stocks/little-known-ai-memory-stock-netlist-with-micron-in-its-corner-surges-17",
+       "publisher": "TheStreet",
+       "age_days": 4,
+       "sentiment": 1
+      },
+      {
+       "title": "Netlist (NLST) Stock Looks Fully Priced As Earnings Face A Durability Test",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/netlist-nlst-stock-looks-fully-001103748.html",
+       "publisher": "Simply Wall St.",
+       "age_days": 4,
+       "sentiment": 0
+      },
+      {
+       "title": "Netlist Stock Is Up 510% in 2026. Here’s How You Should Play the Winning Tech Name in 2027.",
+       "link": "https://www.barchart.com/story/news/9396157/netlist-stock-is-up-510-in-2026-heres-how-you-should-play-the-winning-tech-name-in-2027",
+       "publisher": "Barchart",
+       "age_days": 11,
+       "sentiment": 0
+      },
+      {
+       "title": "Seagate vs. Netlist: Which Data Storage Stock is the Smarter Buy Now?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/seagate-vs-netlist-data-storage-112800625.html",
+       "publisher": "Zacks",
+       "age_days": 11,
+       "sentiment": 0
+      },
+      {
+       "title": "Micron, Sandisk and Netlist Face Major Test in 2027",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/micron-sandisk-netlist-face-major-181014894.html",
+       "publisher": "GuruFocus.com",
+       "age_days": 15,
+       "sentiment": 0
+      },
+      {
+       "title": "Exclusive: Netlist CEO sees broader AI memory opportunities after licensing deals",
+       "link": "https://finance.yahoo.com/technology/ai/articles/exclusive-netlist-ceo-sees-broader-160047361.html",
+       "publisher": "Investing.com",
+       "age_days": 17,
+       "sentiment": 0
+      },
+      {
+       "title": "Why Is Netlist (NLST) Down 15% Since Last Earnings Report?",
+       "link": "https://finance.yahoo.com/markets/stocks/articles/why-netlist-nlst-down-15-153005245.html",
+       "publisher": "Zacks",
+       "age_days": 23,
+       "sentiment": 0
+      }
+     ],
+     "net_3d": 1
+    },
+    "analyst": {
+     "up": 0,
+     "down": 0,
+     "recent": []
+    },
+    "sec": {},
+    "score": 1.5,
+    "summary": "news tone +1",
+    "errors": [
+     "sec: SEC skipped: set sec_user_agent to a real contact address"
+    ]
+   },
+   "flags": [
+    "Very volatile: average daily range 7.6%",
+    "Wide stop: 14.3% below entry",
     "Market below its 200-day average"
    ],
    "bias": "Bullish",
@@ -4313,7 +4313,7 @@
    "catalysts": {
     "earnings": {
      "next_date": "2027-02-04",
-     "days_to": 34,
+     "days_to": 33,
      "last_date": "2026-10-28",
      "last_surprise_pct": 2.8
     },
@@ -4323,84 +4323,84 @@
        "title": "Infleqtion Stock's Risk Is Its Price, Not Its Cash",
        "link": "https://www.trefis.com/stock/infq/articles/640801/infleqtion-stock-s-risk-is-its-price-not-its-cash/2026-12-31",
        "publisher": "Trefis",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 0
       },
       {
        "title": "Is Gen Digital Stock Still Saying The Same Thing?",
        "link": "https://www.trefis.com/stock/gen/articles/640621/is-gen-digital-stock-still-saying-the-same-thing/2026-12-31",
        "publisher": "Trefis",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 0
       },
       {
        "title": "Gen Digital (GEN) Breaks New Ground With Shares at an All-Time High",
        "link": "https://finance.yahoo.com/markets/stocks/articles/gen-digital-gen-breaks-ground-040644184.html",
        "publisher": "Insider Monkey",
-       "age_days": 1,
+       "age_days": 2,
        "sentiment": 0
       },
       {
        "title": "Cybersecurity Stocks Gaining Attention As Quantum Risk Pulls Security Spending Forward",
        "link": "https://finance.yahoo.com/technology/articles/cybersecurity-stocks-gaining-attention-quantum-180744918.html",
        "publisher": "Simply Wall St.",
-       "age_days": 2,
+       "age_days": 3,
        "sentiment": 0
       },
       {
        "title": "European Central Bank Endorses Cash for Emergencies; Integrated Quantum Technologies (CSE:VEIL) Files SIFER Patent for Data Security",
        "link": "https://canadianmarkets.news/european-central-bank-endorses-cash-for-emergencies-integrated-quantum-technologies-cseveil-files-sifer-patent-for-data-security/",
        "publisher": "CanadianMarkets.news",
-       "age_days": 10,
+       "age_days": 11,
        "sentiment": 0
       },
       {
        "title": "Is Gen Digital Stock Outperforming the S&P 500?",
        "link": "https://www.barchart.com/story/news/9396775/is-gen-digital-stock-outperforming-the-s-p-500",
        "publisher": "Barchart",
-       "age_days": 10,
+       "age_days": 11,
        "sentiment": 0
       },
       {
        "title": "What Changed For Netskope, And What Did Not?",
        "link": "https://www.trefis.com/stock/ntsk/articles/637056/what-changed-for-netskope-and-what-did-not/2026-12-21",
        "publisher": "Trefis",
-       "age_days": 11,
+       "age_days": 12,
        "sentiment": 0
       },
       {
        "title": "Why Did Infleqtion Stock Jump?",
        "link": "https://www.trefis.com/stock/infq/articles/636748/why-did-infleqtion-stock-jump/2026-12-18",
        "publisher": "Trefis",
-       "age_days": 14,
+       "age_days": 15,
        "sentiment": 1
       },
       {
        "title": "3 Cybersecurity Stocks Investors May Be Searching After The Binance Hack",
        "link": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-investors-may-091450274.html",
        "publisher": "Simply Wall St.",
-       "age_days": 14,
+       "age_days": 15,
        "sentiment": 0
       },
       {
        "title": "Gen Digital (GEN) Stock Trades Below Fair Value on Earnings",
        "link": "https://finance.yahoo.com/markets/stocks/articles/gen-digital-gen-stock-trades-160929555.html",
        "publisher": "Simply Wall St.",
-       "age_days": 24,
+       "age_days": 25,
        "sentiment": 0
       },
       {
        "title": "Gen Digital (GEN) Launches Norton Executive, Does The Stock Look Fully Valued?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/gen-digital-gen-launches-norton-151121088.html",
        "publisher": "Simply Wall St.",
-       "age_days": 24,
+       "age_days": 25,
        "sentiment": 0
       },
       {
        "title": "Premium Executive Protection Launch Could Be A Game Changer For Gen Digital (GEN)",
        "link": "https://finance.yahoo.com/markets/stocks/articles/premium-executive-protection-launch-could-141209050.html",
        "publisher": "Simply Wall St.",
-       "age_days": 24,
+       "age_days": 25,
        "sentiment": 0
       }
      ],
@@ -4594,7 +4594,7 @@
    "catalysts": {
     "earnings": {
      "next_date": "2027-02-25",
-     "days_to": 55,
+     "days_to": 54,
      "last_date": "2026-10-27",
      "last_surprise_pct": -2.3
     },
@@ -4604,84 +4604,84 @@
        "title": "GTCR nears deal to acquire Applied Systems from Hellman & Friedman - Reuters",
        "link": "https://finance.yahoo.com/markets/stocks/articles/gtcr-nears-deal-acquire-applied-021320663.html",
        "publisher": "Investing.com",
-       "age_days": 9,
+       "age_days": 10,
        "sentiment": 0
       },
       {
        "title": "Zacks Industry Outlook Highlights AIA, Manulife Financial, Sun Life Financial, Reinsurance Group of America and Baldwin Insurance",
        "link": "https://finance.yahoo.com/healthcare/articles/zacks-industry-outlook-highlights-aia-120800298.html",
        "publisher": "Zacks",
-       "age_days": 39,
+       "age_days": 40,
        "sentiment": 0
       },
       {
        "title": "5 Life Insurance Stocks to Watch Amid Rising Private Credit Risks",
        "link": "https://finance.yahoo.com/healthcare/articles/5-life-insurance-stocks-watch-164400768.html",
        "publisher": "Zacks",
-       "age_days": 42,
+       "age_days": 43,
        "sentiment": 0
       },
       {
        "title": "Baron Small Cap Fund Trimmed its Position in The Baldwin Insurance Group (BWIN) Following Take Private Deal",
        "link": "https://finance.yahoo.com/markets/stocks/articles/baron-small-cap-fund-trimmed-161541043.html",
        "publisher": "Insider Monkey",
-       "age_days": 49,
+       "age_days": 50,
        "sentiment": 0
       },
       {
        "title": "Baldwin Group CEO: The biggest AI disruption in insurance is the advisor",
        "link": "https://finance.yahoo.com/technology/ai/articles/baldwin-group-ceo-biggest-ai-123000657.html",
        "publisher": "Fortune",
-       "age_days": 49,
+       "age_days": 50,
        "sentiment": 0
       },
       {
        "title": "The Baldwin Insurance Group (BWIN) Q3 Earnings and Revenues Miss Estimates",
        "link": "https://finance.yahoo.com/markets/stocks/articles/baldwin-insurance-group-bwin-q3-223503227.html",
        "publisher": "Zacks",
-       "age_days": 53,
+       "age_days": 54,
        "sentiment": -1
       },
       {
        "title": "The Baldwin Insurance Group: Q3 Earnings Snapshot",
        "link": "https://finance.yahoo.com/markets/stocks/articles/baldwin-insurance-group-q3-earnings-220757724.html",
        "publisher": "Associated Press",
-       "age_days": 53,
+       "age_days": 54,
        "sentiment": 0
       },
       {
        "title": "The Baldwin Insurance Group (BWIN) Was Sold by Madison Small Cap Fund Following Takeover Announcement",
        "link": "https://finance.yahoo.com/markets/stocks/articles/baldwin-insurance-group-bwin-sold-135853796.html",
        "publisher": "Insider Monkey",
-       "age_days": 66,
+       "age_days": 67,
        "sentiment": 0
       },
       {
        "title": "3 Value Stocks We’re Skeptical Of",
        "link": "https://finance.yahoo.com/markets/stocks/articles/3-value-stocks-skeptical-103003056.html",
        "publisher": "StockStory",
-       "age_days": 91,
+       "age_days": 92,
        "sentiment": 0
       },
       {
        "title": "Exxon Mobil downgraded, BP upgraded: Wall Street's top analyst calls",
        "link": "https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-downgraded-bp-upgraded-133806114.html",
        "publisher": "The Fly",
-       "age_days": 92,
+       "age_days": 93,
        "sentiment": 0
       },
       {
        "title": "Baldwin (BWIN) Agrees to a $7.7 Billion Buyout. How Much Upside Remains for Shareholders?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/baldwin-bwin-agrees-7-7-003637777.html",
        "publisher": "Insider Monkey",
-       "age_days": 95,
+       "age_days": 96,
        "sentiment": 0
       },
       {
        "title": "Baldwin Insurance Group (BWIN): Buy, Sell, or Hold Post Q2 Earnings?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/baldwin-insurance-group-bwin-buy-134458729.html",
        "publisher": "StockStory",
-       "age_days": 99,
+       "age_days": 100,
        "sentiment": 0
       }
      ],
@@ -4873,7 +4873,7 @@
    "catalysts": {
     "earnings": {
      "next_date": "2027-02-10",
-     "days_to": 40,
+     "days_to": 39,
      "last_date": "2026-11-11",
      "last_surprise_pct": -38.3
     },
@@ -4883,84 +4883,84 @@
        "title": "Commerce.com downgraded, Chagee upgraded: Wall Street's top analyst calls",
        "link": "https://finance.yahoo.com/markets/stocks/articles/commerce-com-downgraded-chagee-upgraded-143858725.html",
        "publisher": "The Fly",
-       "age_days": 4,
+       "age_days": 5,
        "sentiment": 0
       },
       {
        "title": "DoubleDown Q3: Direct Sales Lift EBITDA Margin",
        "link": "https://www.fool.com/earnings/takeaways/2026/12/27/doubledown-3-key-takeaways-for-long-term-investors/",
        "publisher": "Motley Fool",
-       "age_days": 5,
+       "age_days": 6,
        "sentiment": 0
       },
       {
        "title": "Take-Two Stock Trades at 26.93X P/E: Should You Buy, Sell or Hold?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/two-stock-trades-26-93x-150700107.html",
        "publisher": "Zacks",
-       "age_days": 18,
+       "age_days": 19,
        "sentiment": 0
       },
       {
        "title": "The $16.25 Figure Behind Roth Capital’s Call on DoubleDown Interactive (DDI)",
        "link": "https://finance.yahoo.com/markets/stocks/articles/16-25-figure-behind-roth-030454678.html",
        "publisher": "Insider Monkey",
-       "age_days": 46,
+       "age_days": 47,
        "sentiment": 0
       },
       {
        "title": "DoubleDown Interactive (DDI) Stock Sees Fair Value Falls As Analysts Align With Tender Offer",
        "link": "https://finance.yahoo.com/markets/stocks/articles/doubledown-interactive-ddi-stock-sees-151035933.html",
        "publisher": "Simply Wall St.",
-       "age_days": 48,
+       "age_days": 49,
        "sentiment": -1
       },
       {
        "title": "DoubleDown Interactive Co Ltd (DDI) (Q3 2026) Earnings Call Highlights: Record DTC Mix Lifts ...",
        "link": "https://finance.yahoo.com/markets/stocks/articles/doubledown-interactive-co-ltd-ddi-090557215.html",
        "publisher": "GuruFocus.com",
-       "age_days": 50,
+       "age_days": 51,
        "sentiment": 1
       },
       {
        "title": "DoubleDown (DDI) Q3 2026 Earnings Call Transcript",
        "link": "https://www.fool.com/earnings/call-transcripts/2026/11/11/doubledown-ddi-q3-2026-earnings-call-transcript/",
        "publisher": "Motley Fool",
-       "age_days": 50,
+       "age_days": 51,
        "sentiment": 0
       },
       {
        "title": "DoubleDown Interactive Q3 Earnings Call Highlights",
        "link": "https://www.marketbeat.com/instant-alerts/transcript-doubledown-interactive-q3-earnings-call-highlights-2026-11-11/?utm_source=yahoofinance&utm_medium=yahoofinance",
        "publisher": "MarketBeat",
-       "age_days": 51,
+       "age_days": 52,
        "sentiment": 0
       },
       {
        "title": "DoubleDown’s (DDI) Earnings Explode While a Takeover Offer Sits Unresolved",
        "link": "https://finance.yahoo.com/markets/stocks/articles/doubledown-ddi-earnings-explode-while-043404228.html",
        "publisher": "Insider Monkey",
-       "age_days": 114,
+       "age_days": 115,
        "sentiment": 0
       },
       {
        "title": "Wall Street Analysts Think DoubleDown Interactive (DDI) Could Surge 45.96%: Read This Before Placing a Bet",
        "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-doubledown-135504433.html",
        "publisher": "Zacks",
-       "age_days": 141,
+       "age_days": 142,
        "sentiment": 1
       },
       {
        "title": "DoubleDown Interactive Co Ltd (DDI) (Q2 2026) Earnings Call Highlights: Record DTC Milestone ...",
        "link": "https://finance.yahoo.com/markets/stocks/articles/doubledown-interactive-co-ltd-ddi-050209205.html",
        "publisher": "GuruFocus.com",
-       "age_days": 142,
+       "age_days": 143,
        "sentiment": 1
       },
       {
        "title": "DoubleDown Interactive (DDI) Q2 2026 Earnings Call Transcript",
        "link": "https://www.fool.com/earnings/call-transcripts/2026/08/11/doubledown-interactive-ddi-q2-2026-earnings-call-transcript/",
        "publisher": "Motley Fool",
-       "age_days": 142,
+       "age_days": 143,
        "sentiment": 0
       }
      ],
@@ -5154,7 +5154,7 @@
    "catalysts": {
     "earnings": {
      "next_date": "2027-02-18",
-     "days_to": 48,
+     "days_to": 47,
      "last_date": "2026-11-05",
      "last_surprise_pct": 54.5
     },
@@ -5164,84 +5164,84 @@
        "title": "Appian (APPN) Stock Looks Rich Despite Its 67% Run",
        "link": "https://finance.yahoo.com/markets/stocks/articles/appian-appn-stock-looks-rich-091115420.html",
        "publisher": "Simply Wall St.",
-       "age_days": 9,
+       "age_days": 10,
        "sentiment": 0
       },
       {
        "title": "Bahia Metals Corp. (CSE:BMT) Appoints Jürgen Uhlmann to Board of Directors",
        "link": "https://canadianmarkets.news/bahia-metals-corp-csebmt-appoints-jurgen-uhlmann-to-board-of-directors/",
        "publisher": "CanadianMarkets.news",
-       "age_days": 13,
+       "age_days": 14,
        "sentiment": 0
       },
       {
        "title": "Appian Forecasts 20% Revenue Growth as AI Demand Accelerates Cloud Business",
        "link": "https://www.marketbeat.com/instant-alerts/event-appian-forecasts-20-revenue-growth-as-ai-demand-accelerates-cloud-business-2026-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance",
        "publisher": "MarketBeat",
-       "age_days": 20,
+       "age_days": 21,
        "sentiment": 0
       },
       {
        "title": "Appian Sees Strong AI Demand as Cloud Customers Expand Spending 20%",
        "link": "https://www.marketbeat.com/instant-alerts/event-appian-sees-strong-ai-demand-as-cloud-customers-expand-spending-20-2026-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance",
        "publisher": "MarketBeat",
-       "age_days": 20,
+       "age_days": 21,
        "sentiment": 1
       },
       {
        "title": "The Business of Risk: Navigating Cyber, Human and AI Disruption | WSJLI",
        "link": "https://finance.yahoo.com/video/business-risk-navigating-cyber-human-161900457.html",
        "publisher": "WSJ",
-       "age_days": 23,
+       "age_days": 24,
        "sentiment": 0
       },
       {
        "title": "Stock Market Today, Dec. 8: UiPath Edges Higher on Sovereign-Cloud Partnership",
        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-uipath-edges-higher-on-sovereign-cloud-partnership/",
        "publisher": "Motley Fool",
-       "age_days": 24,
+       "age_days": 25,
        "sentiment": 1
       },
       {
        "title": "Stock Market Today, Dec. 2: UiPath Slides Ahead of Earnings as Analysts Cut Price Targets",
        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-uipath-slides-ahead-of-earnings-as-analysts-cut-price-targets/",
        "publisher": "Motley Fool",
-       "age_days": 30,
+       "age_days": 31,
        "sentiment": -1
       },
       {
        "title": "Appian (APPN) Stock May Be 7% Overvalued As New AI Tools Roll Out",
        "link": "https://finance.yahoo.com/markets/stocks/articles/appian-appn-stock-may-7-080920155.html",
        "publisher": "Simply Wall St.",
-       "age_days": 37,
+       "age_days": 38,
        "sentiment": 0
       },
       {
        "title": "Appian (APPN) Unveils New AI Tools, Is The Stock Now Fully Valued?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/appian-appn-unveils-ai-tools-070841420.html",
        "publisher": "Simply Wall St.",
-       "age_days": 37,
+       "age_days": 38,
        "sentiment": 0
       },
       {
        "title": "Learn Why The Bull Case For Appian Stock Could Change Following Agent Management Launch",
        "link": "https://finance.yahoo.com/technology/ai/articles/learn-why-bull-case-appian-061257978.html",
        "publisher": "Simply Wall St.",
-       "age_days": 37,
+       "age_days": 38,
        "sentiment": 0
       },
       {
        "title": "Citi’s software stock picks: AI upside and a new contender enters the spotlight",
        "link": "https://finance.yahoo.com/technology/ai/articles/citi-software-stock-picks-ai-060538183.html",
        "publisher": "Investing.com",
-       "age_days": 45,
+       "age_days": 46,
        "sentiment": 0
       },
       {
        "title": "Here’s Why William Blair Upgraded Appian (APPN) Stock",
        "link": "https://finance.yahoo.com/markets/stocks/articles/why-william-blair-upgraded-appian-171522406.html",
        "publisher": "Insider Monkey",
-       "age_days": 53,
+       "age_days": 54,
        "sentiment": 1
       }
      ],
@@ -5435,7 +5435,7 @@
    "catalysts": {
     "earnings": {
      "next_date": "2027-02-04",
-     "days_to": 34,
+     "days_to": 33,
      "last_date": "2013-01-30",
      "last_surprise_pct": 5.3
     },
@@ -5445,84 +5445,84 @@
        "title": "Chunghwa Telecom: 3 Key Takeaways for Long-Term Investors",
        "link": "https://www.fool.com/earnings/takeaways/2026/12/21/chunghwa-telecom-3-key-takeaways-for-long-term-investors/",
        "publisher": "Motley Fool",
-       "age_days": 11,
+       "age_days": 12,
        "sentiment": 0
       },
       {
        "title": "If a Bear Market Comes, These Telecom Dividend Stocks Are the Safe Place to Be",
        "link": "https://247wallst.com/investing/2026/12/16/if-a-bear-market-comes-these-telecom-dividend-stocks-are-the-safe-place-to-be/",
        "publisher": "24/7 Wall St.",
-       "age_days": 16,
+       "age_days": 17,
        "sentiment": 0
       },
       {
        "title": "MetLife Upgraded, Allstate Downgraded: Updated Rankings on Top Blue-Chip Stocks",
        "link": "https://finance.yahoo.com/markets/stocks/articles/metlife-upgraded-allstate-downgraded-updated-183442629.html",
        "publisher": "InvestorPlace",
-       "age_days": 53,
+       "age_days": 54,
        "sentiment": 0
       },
       {
        "title": "Zacks Industry Outlook Highlights Chunghwa Telecom, Liberty Global and Vivendi",
        "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-chunghwa-094900198.html",
        "publisher": "Zacks",
-       "age_days": 53,
+       "age_days": 54,
        "sentiment": 0
       },
       {
        "title": "Is Chunghwa Telecom (CHT) Stock Outpacing Its Utilities Peers This Year?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/chunghwa-telecom-cht-stock-outpacing-134005863.html",
        "publisher": "Zacks",
-       "age_days": 56,
+       "age_days": 57,
        "sentiment": 0
       },
       {
        "title": "3 Communication Stocks Poised to Tide Over Industry Challenges",
        "link": "https://finance.yahoo.com/markets/stocks/articles/3-communication-stocks-poised-tide-120600679.html",
        "publisher": "Zacks",
-       "age_days": 56,
+       "age_days": 57,
        "sentiment": 0
       },
       {
        "title": "Chunghwa Telecom (CHT) Q3 2026 Earnings Call Transcript",
        "link": "https://www.fool.com/earnings/call-transcripts/2026/11/04/chunghwa-telecom-cht-q3-2026-earnings-call-transcript/",
        "publisher": "Motley Fool",
-       "age_days": 58,
+       "age_days": 59,
        "sentiment": 0
       },
       {
        "title": "Chunghwa Telecom Co Ltd (CHT) (Q3 2026) Earnings Call Highlights: Record Q3 Revenue, EPS and ...",
        "link": "https://finance.yahoo.com/markets/stocks/articles/chunghwa-telecom-co-ltd-cht-150627428.html",
        "publisher": "GuruFocus.com",
-       "age_days": 58,
+       "age_days": 59,
        "sentiment": 1
       },
       {
        "title": "Chunghwa Telecom Q3 Earnings Call Highlights",
        "link": "https://www.marketbeat.com/instant-alerts/transcript-chunghwa-telecom-q3-earnings-call-highlights-2026-11-04/?utm_source=yahoofinance&utm_medium=yahoofinance",
        "publisher": "MarketBeat",
-       "age_days": 58,
+       "age_days": 59,
        "sentiment": 0
       },
       {
        "title": "Chunghwa: Q3 Earnings Snapshot",
        "link": "https://finance.yahoo.com/markets/stocks/articles/chunghwa-q3-earnings-snapshot-080053424.html",
        "publisher": "Associated Press",
-       "age_days": 58,
+       "age_days": 59,
        "sentiment": 0
       },
       {
        "title": "Are Utilities Stocks Lagging  American Electric Power (AEP) This Year?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/utilities-stocks-lagging-american-electric-124003490.html",
        "publisher": "Zacks",
-       "age_days": 72,
+       "age_days": 73,
        "sentiment": 0
       },
       {
        "title": "TELFY or CHT: Which Is the Better Value Stock Right Now?",
        "link": "https://finance.yahoo.com/markets/stocks/articles/telfy-cht-better-value-stock-144002723.html",
        "publisher": "Zacks",
-       "age_days": 95,
+       "age_days": 96,
        "sentiment": 0
       }
      ],
@@ -9537,6 +9537,6 @@
    "avg_dollar_vol": 22997563.55041504
   }
  ],
- "elapsed_sec": 269.3,
- "requested": 3555
+ "elapsed_sec": 315.6,
+ "requested": 3553
 }
